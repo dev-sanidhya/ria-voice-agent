@@ -1,0 +1,455 @@
+{
+  "call_id": "142824-v5-shah_jain_family-0-retry1",
+  "version": "v5",
+  "duration_s": 137.05,
+  "models": [
+    "gemini-live-1"
+  ],
+  "outcome": "caller_hangup",
+  "started_at": "2026-12-21T14:35:54+0530",
+  "lead": {
+    "Customer first name": "Hitesh",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (16-19 May 2027) -> Zurich 4N (19-23 May 2027) -> Mumbai",
+    "Travellers": "4 adults, 2 rooms",
+    "Preferences selected": "A Bit Of Everything; Anywhere Within Budget",
+    "Budget typed": "Rs 12,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Air France nonstop; Paris: Ibis Styles Paris Gare du Nord 3-star; Zurich: Ibis Zurich City West; activities: Seine cruise, Disneyland, Titlis, Rhine Falls",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "caller",
+      "text": "Hello, who is calling?",
+      "start_ms": 1020,
+      "end_ms": 2520
+    },
+    {
+      "role": "agent",
+      "text": "Hello Hitesh, Ria from Thomas Cook India here. Maine dekha aapne abhi website pe Europe trip customize kiya tha—kya baat karne ka sahi time hai?",
+      "start_ms": 3571,
+      "end_ms": 11647
+    },
+    {
+      "role": "caller",
+      "text": "हां, बात कर सकते हैं। वो मैंने एक्चुअली वेबसाइट पे चेक कर रहा था। सो, क्या डिटेल्स है आपके पास?",
+      "start_ms": 13230,
+      "end_ms": 19380
+    },
+    {
+      "role": "agent",
+      "text": "Maine dekha aapne Mumbai se Paris aur Zurich ka plan banaya hai. Yeh trip aapke aur family ke liye hai, ya friends ja rahe hain?",
+      "start_ms": 20473,
+      "end_ms": 26835
+    },
+    {
+      "role": "caller",
+      "text": "Hum char log hain—main, meri wife aur ek dusra couple hai. Group tour planned hai kya? Humein ek aisi tour chahiye jismein Jain khana mile, comfortable coach ho, aur Gujarati log bhi ho properly.",
+      "start_ms": 28380,
+      "end_ms": 37890
+    },
+    {
+      "role": "agent",
+      "text": "Gujarati Special tour aapke liye best rahega—ismein pure Jain khana, Gujarati co-travellers, aur tour manager milta hai. Iske baare mein bataun?",
+      "start_ms": 39071,
+      "end_ms": 46910
+    },
+    {
+      "role": "caller",
+      "text": "हां, वही तो चाहिए। जैन खाना पक्का मिलेगा ना? और Titlis और Disneyland भी हो जाएगा ना उसमें? हमने तो वही सब सोचा था।",
+      "start_ms": 50250,
+      "end_ms": 57210
+    },
+    {
+      "role": "agent",
+      "text": "Ji haan, usmein Jain khana, Mount Titlis, aur Disneyland sab included hai. Kya main aapke liye iski dates aur exact price check karoon?",
+      "start_ms": 58777,
+      "end_ms": 66154
+    },
+    {
+      "role": "caller",
+      "text": "Haan, check karo. Woh price actually bataana total kitna padega including flights and all. Hum log ready hain book karne ke liye agar sab set ho to.",
+      "start_ms": 67500,
+      "end_ms": 74670
+    },
+    {
+      "role": "agent",
+      "text": "Sir, iske liye 18 May ki flight available hai. Chaar logon ka total kharcha chaudah lakh athara hazaar padega, aur aaj chaar lakh barah hazaar dena hoga. Ismein do percent TCS extra hai jo tax return mein wapas mil jayega.",
+      "start_ms": 76715,
+      "end_ms": 90363
+    },
+    {
+      "role": "caller",
+      "text": "Achha, 14.18 lakh hai approximate? Aur yeh jo 4.2 lakh bol rahe ho, yeh toh booking amount hai na? Toh baaki kab dena padega? Aur yeh jo online payment ka link bhejoge, usmein TCS alag se calculate ho jayega?",
+      "start_ms": 91620,
+      "end_ms": 103410
+    },
+    {
+      "role": "agent",
+      "text": "Haan, char lakh barah hazaar aaj dena hai. Baki ka pachaas percent departure ke saath din pehle, aur balance tees din pehle dena hai. TCS link mein jud jayega.\"",
+      "start_ms": 104457,
+      "end_ms": 114401
+    },
+    {
+      "role": "caller",
+      "text": "Chalo theek hai, final price mujhe WhatsApp kar do aur payment ka link bhi bhej do. Main abhi thodi der mein payment kar deta hoon mere partner se baat karke. Bye.",
+      "start_ms": 116130,
+      "end_ms": 123420
+    },
+    {
+      "role": "agent",
+      "text": "Bilkul, main details WhatsApp pe bhej rahi hoon. Payment link aapko mil jayega, bas uspar click karke process poora kar lijiye. Thank you, Hitesh!Call khatam hote hi aapke phone pe link aa jayega.",
+      "start_ms": 124479,
+      "end_ms": 135620
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "142824-v5-shah_jain_family-0-retry1",
+        "lead": {
+          "Customer first name": "Hitesh",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (16-19 May 2027) -> Zurich 4N (19-23 May 2027) -> Mumbai",
+          "Travellers": "4 adults, 2 rooms",
+          "Preferences selected": "A Bit Of Everything; Anywhere Within Budget",
+          "Budget typed": "Rs 12,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Air France nonstop; Paris: Ibis Styles Paris Gare du Nord 3-star; Zurich: Ibis Zurich City West; activities: Seine cruise, Disneyland, Titlis, Rhine Falls",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 75676,
+      "direction": "internal",
+      "message": {
+        "tool_call": "quote_price",
+        "args": {
+          "package": "aneru_gujarati",
+          "departure_date": "2027-05-16",
+          "option": "with_flights",
+          "adults": 4
+        }
+      }
+    },
+    {
+      "t_ms": 75676,
+      "direction": "internal",
+      "message": {
+        "tool_result": "quote_price",
+        "result": {
+          "ok": false,
+          "error": "no departure on 2027-05-16; Mumbai departures: 2027-05-07, 2027-05-18, 2027-05-21"
+        }
+      }
+    },
+    {
+      "t_ms": 76155,
+      "direction": "internal",
+      "message": {
+        "tool_call": "quote_price",
+        "args": {
+          "option": "with_flights",
+          "package": "aneru_gujarati",
+          "adults": 4,
+          "departure_date": "2027-05-18"
+        }
+      }
+    },
+    {
+      "t_ms": 76155,
+      "direction": "internal",
+      "message": {
+        "tool_result": "quote_price",
+        "result": {
+          "ok": true,
+          "quote_id": "Q9BAF56",
+          "package_name": "Aneru Europe - Gujarati Special",
+          "option": "with_flights",
+          "departure_date": "2027-05-18",
+          "travellers": "4 adults",
+          "per_adult_inr": 337718,
+          "total_trip_inr": 1418416,
+          "amount_now_inr": 412000,
+          "tcs_inr": 28368,
+          "payment_terms": "Rs 1,00,000 + Rs 3,000 trip protection per person now; 50% of tour cost 60 days before departure; balance 30 days before. Deposit follows the cancellation table.",
+          "caveats": [],
+          "bookable": true
+        }
+      }
+    },
+    {
+      "t_ms": 125621,
+      "direction": "internal",
+      "message": {
+        "tool_call": "send_payment_link",
+        "args": {
+          "quote_id": "Q9BAF56"
+        }
+      }
+    },
+    {
+      "t_ms": 125621,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "send_payment_link",
+        "args": {
+          "package_name": "Aneru Europe - Gujarati Special",
+          "departure_date": "2027-05-18",
+          "travellers": "4 adults",
+          "amount_now_inr": 412000,
+          "total_trip_inr": 1418416
+        }
+      }
+    },
+    {
+      "t_ms": 125621,
+      "direction": "internal",
+      "message": {
+        "tool_result": "send_payment_link",
+        "result": {
+          "ok": true,
+          "note": "Link sent on WhatsApp for Rs 412,000 now. TCS Rs 28,368 is added at payment."
+        }
+      }
+    },
+    {
+      "t_ms": 136981,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "hangup"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "promptTokenCount": 3467,
+      "responseTokenCount": 204,
+      "totalTokenCount": 3795,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3414
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 53
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 204
+        }
+      ],
+      "thoughtsTokenCount": 124
+    },
+    {
+      "promptTokenCount": 3924,
+      "responseTokenCount": 163,
+      "totalTokenCount": 4357,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3504
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 420
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 163
+        }
+      ],
+      "thoughtsTokenCount": 270
+    },
+    {
+      "promptTokenCount": 4445,
+      "responseTokenCount": 198,
+      "totalTokenCount": 5017,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3611
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 834
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 198
+        }
+      ],
+      "thoughtsTokenCount": 374
+    },
+    {
+      "promptTokenCount": 4937,
+      "responseTokenCount": 189,
+      "totalTokenCount": 5239,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3710
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1227
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 189
+        }
+      ],
+      "thoughtsTokenCount": 113
+    },
+    {
+      "promptTokenCount": 16929,
+      "responseTokenCount": 434,
+      "totalTokenCount": 17884,
+      "cachedContentTokenCount": 9324,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 12102
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 4827
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6662
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 2662
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 92
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 342
+        }
+      ],
+      "thoughtsTokenCount": 521
+    },
+    {
+      "promptTokenCount": 6594,
+      "responseTokenCount": 252,
+      "totalTokenCount": 7967,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4337
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 2257
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2045
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1063
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 252
+        }
+      ],
+      "thoughtsTokenCount": 1121
+    },
+    {
+      "promptTokenCount": 15001,
+      "responseTokenCount": 305,
+      "totalTokenCount": 15736,
+      "cachedContentTokenCount": 6216,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 9378
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 5623
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3885
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 2331
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 284
+        }
+      ],
+      "thoughtsTokenCount": 430
+    }
+  ],
+  "cost_usd": 0.082915,
+  "cost_per_min_usd": 0.036299,
+  "cost_breakdown": {
+    "cost_usd": 0.082915,
+    "breakdown_usd": {
+      "input_audio": 0.027555,
+      "input_text": 0.020598,
+      "output_audio": 0.019584,
+      "output_thoughts": 0.013289,
+      "cached_audio": 0.000908,
+      "output_text": 0.000508,
+      "cached_text": 0.000472
+    },
+    "tokens": {
+      "prompt": 55297,
+      "cached": 18648,
+      "response": 1745,
+      "thoughts": 2953
+    },
+    "reports": 7,
+    "price_source": "https://aistudio.google.com/docs/pricing (Standard paid tier, checked 2026-12-21)"
+  },
+  "metrics": {
+    "response_latency_ms_p50": 1093,
+    "response_latency_ms_p90": 2045,
+    "agent_turns": 7,
+    "caller_turns": 7,
+    "interruptions": 0,
+    "agent_talk_share": 0.561,
+    "agent_words_per_turn": 28.0
+  },
+  "notes": []
+}

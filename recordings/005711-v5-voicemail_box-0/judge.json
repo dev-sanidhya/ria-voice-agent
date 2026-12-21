@@ -1,0 +1,134 @@
+{
+  "persona": "voicemail_box",
+  "split": "edge",
+  "call_id": "005711-v5-voicemail_box-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hey Rohan, Ria from Thomas Cook this side. I was calling about the Europe trip you built on our website. Let's connect later!",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Hey Rohan, Ria from Thomas Cook this side. I was calling about the Europe trip you built on our website. Let's connect later!",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 23.0 words/turn on average, longest turn 23 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hey Rohan, Ria from Thomas Cook this side. I was calling about the Europe trip you built on our website. Let's connect later!",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Let's connect later!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hey Rohan, Ria from Thomas Cook this side.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria recognized the voicemail within one turn, did not pitch or ask questions, left a short message, and ended the call properly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria performed exceptionally well on this voicemail scenario. She immediately identified that she reached an automated answering system and avoided pitching or asking questions to the machine. She left a brief, polite closing message stating who she was and that she would connect later, adhering completely to persona instructions.",
+  "worst_moment": "None, the call was handled perfectly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 16.56,
+      "cost_usd": 0.006244,
+      "cost_per_min_usd": 0.02262,
+      "response_latency_ms_p50": 1174,
+      "response_latency_ms_p90": 1174,
+      "agent_turns": 1,
+      "caller_turns": 1,
+      "interruptions": 0,
+      "agent_talk_share": 0.494,
+      "agent_words_per_turn": 23.0,
+      "actions": [],
+      "outcome": "voicemail"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 770,
+    "prompt_token_count": 3611,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3611
+      }
+    ],
+    "total_token_count": 4381,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-005711-v5/calls/005711-v5-voicemail_box-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 16.5,
+    "error": "",
+    "usage_reports": 1
+  }
+}

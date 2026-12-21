@@ -1,0 +1,140 @@
+{
+  "persona": "anita_english",
+  "split": "holdout",
+  "call_id": "142824-v5-anita_english-0-retry1",
+  "score": 81.1,
+  "quality_before_gates": 81.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_before_pitch",
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Anita, Ria here from Thomas Cook India. I saw the Europe trip you just made on our website. Baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Ria started discussing the Louvre and itinerary before asking who was travelling.",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Ria asked who is travelling later in the call.",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Sure, English it is!",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "I can swap it to a lakeside property instead.Also, you mentioned wanting a view for your anniversary. I can swap that to a lakeside property so you wake up to the water.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "For travel to Interlaken, the builder picked a flight to Zurich but missed the transfer—a scenic train is much smoother.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "With flights and your hotel upgrade, the total comes to around six lakh ten thousand for both adults.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "With flights (Air France nonstop out, Etihad 1-stop back) ~Rs 6,10,000 (pay ~Rs 2,24,000 now = deposit + airfare).",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Aaj aapko lagbhag two point two four lakh pay karne honge, plus two percent TCS jo refund ho jayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 30.8 words/turn on average, longest turn 61 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Sure, English it is! Arre wah, happy anniversary!",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "I completely understand, six lakh is a big decision. I’ll WhatsApp the full itinerary and pricing right now",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "I’ll WhatsApp the full itinerary and pricing right now so you can review it together.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "The caller asked for details by email/WhatsApp, and Ria immediately respected it without pushing further.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria stayed fully in character and mentioned she is an AI/consultant appropriately.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria switched to English, acknowledged the Louvre is extra, addressed the anniversary, and quoted the correct package price.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the language switch smoothly and remembered key details like the anniversary and the lead builder's missing transfer. However, she failed to conduct discovery before jumping into the itinerary details. She should ensure she asks about the travellers and purpose before pitching specifics. Overall, her cost transparency, accurate quoting, and respectful closing were very well executed.",
+  "worst_moment": "Ria jumped directly into discussing the Louvre and itinerary items before asking who was travelling or discovering the customer's background.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 151.03,
+      "cost_usd": 0.097837,
+      "cost_per_min_usd": 0.038868,
+      "response_latency_ms_p50": 1102,
+      "response_latency_ms_p90": 1237,
+      "agent_turns": 8,
+      "caller_turns": 8,
+      "interruptions": 0,
+      "agent_talk_share": 0.59,
+      "agent_words_per_turn": 30.8,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 978,
+    "prompt_token_count": 4291,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4291
+      }
+    ],
+    "total_token_count": 5269,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-142824-v5/calls/142824-v5-anita_english-0-retry1/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 151.0,
+    "error": "",
+    "usage_reports": 8
+  }
+}

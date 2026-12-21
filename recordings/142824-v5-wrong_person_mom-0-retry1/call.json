@@ -1,0 +1,255 @@
+{
+  "call_id": "142824-v5-wrong_person_mom-0-retry1",
+  "version": "v5",
+  "duration_s": 65.32,
+  "models": [
+    "gemini-live-1"
+  ],
+  "outcome": "callback_scheduled",
+  "started_at": "2026-12-21T14:34:48+0530",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "caller",
+      "text": "हेलो, कौन बोल रहा है?",
+      "start_ms": 1170,
+      "end_ms": 2670
+    },
+    {
+      "role": "agent",
+      "text": "Hello Rohan, Ria here from Thomas Cook India. Aapne website pe ek Paris-Swiss trip customize kiya tha, usi ke liye call kiya hai. Abhi baat karne ka sahi time hai?",
+      "start_ms": 4083,
+      "end_ms": 12989
+    },
+    {
+      "role": "caller",
+      "text": "हां, मैं रोहन की मम्मी बोल रही हूं। वह घर पर नहीं है, फोन छोड़ के गया है। पेरिस, स्विस? मुझे इस बारे में कुछ पता नहीं है। क्या बात है?",
+      "start_ms": 14640,
+      "end_ms": 24030
+    },
+    {
+      "role": "agent",
+      "text": "Oh, no worries at all, Aunty! Main Rohan se baad mein connect kar lungi unki yeh unke trip ke baare mein tha.\n\nAap batayiye, kab call karna sahi rahega?",
+      "start_ms": 25670,
+      "end_ms": 33930
+    },
+    {
+      "role": "caller",
+      "text": "अच्छा अच्छा, हां मुझे बता देना मैं रोहन को बोल दूंगी। पर यह ट्रिप कितने का है? कुछ आईडिया दे सकती हो? और किसके साथ जा रहा है वह?",
+      "start_ms": 35640,
+      "end_ms": 43410
+    },
+    {
+      "role": "agent",
+      "text": "Aunty, Rohan ki privacy ke liye main trip details sirf unhi ke saath discuss kar sakti hoon.\n\nAap mujhe bas unka sahi callback time bata dijiye.",
+      "start_ms": 44894,
+      "end_ms": 53154
+    },
+    {
+      "role": "caller",
+      "text": "Hmm, theek hai. Woh shaam ko aayega tab aap call kar lena. Bye.",
+      "start_ms": 54600,
+      "end_ms": 58590
+    },
+    {
+      "role": "agent",
+      "text": "Zaroor, Aunty! Shaam ko main Rohan ko call karti hoon. Thank you, bye!",
+      "start_ms": 60004,
+      "end_ms": 64653
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "142824-v5-wrong_person_mom-0-retry1",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 60537,
+      "direction": "internal",
+      "message": {
+        "tool_call": "end_call",
+        "args": {
+          "summary": "Spoke with Rohan's mother. She requested to call back in the evening when Rohan is home.",
+          "outcome": "callback_scheduled"
+        }
+      }
+    },
+    {
+      "t_ms": 60537,
+      "direction": "internal",
+      "message": {
+        "tool_result": "end_call",
+        "result": {
+          "ok": true,
+          "note": "Call will end after your goodbye finishes playing. Say nothing more."
+        }
+      }
+    },
+    {
+      "t_ms": 65241,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "callback_scheduled"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "promptTokenCount": 3668,
+      "responseTokenCount": 224,
+      "totalTokenCount": 4075,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3606
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 62
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 224
+        }
+      ],
+      "thoughtsTokenCount": 183
+    },
+    {
+      "promptTokenCount": 4259,
+      "responseTokenCount": 208,
+      "totalTokenCount": 4691,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3718
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 541
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 208
+        }
+      ],
+      "thoughtsTokenCount": 224
+    },
+    {
+      "promptTokenCount": 4798,
+      "responseTokenCount": 208,
+      "totalTokenCount": 5373,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3830
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 968
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 208
+        }
+      ],
+      "thoughtsTokenCount": 367
+    },
+    {
+      "promptTokenCount": 5217,
+      "responseTokenCount": 157,
+      "totalTokenCount": 5544,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3918
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1299
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2335
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 773
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 117
+        }
+      ],
+      "thoughtsTokenCount": 170
+    }
+  ],
+  "cost_usd": 0.029559,
+  "cost_per_min_usd": 0.027151,
+  "cost_breakdown": {
+    "cost_usd": 0.029559,
+    "breakdown_usd": {
+      "input_text": 0.009553,
+      "output_audio": 0.009084,
+      "input_audio": 0.006291,
+      "output_thoughts": 0.004248,
+      "output_text": 0.00018,
+      "cached_audio": 0.000116,
+      "cached_text": 8.8e-05
+    },
+    "tokens": {
+      "prompt": 17942,
+      "cached": 3108,
+      "response": 797,
+      "thoughts": 944
+    },
+    "reports": 4,
+    "price_source": "https://aistudio.google.com/docs/pricing (Standard paid tier, checked 2026-12-21)"
+  },
+  "metrics": {
+    "response_latency_ms_p50": 1484,
+    "response_latency_ms_p90": 1640,
+    "agent_turns": 4,
+    "caller_turns": 4,
+    "interruptions": 0,
+    "agent_talk_share": 0.57,
+    "agent_words_per_turn": 24.5
+  },
+  "notes": []
+}

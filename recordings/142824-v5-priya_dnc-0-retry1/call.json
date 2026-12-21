@@ -1,0 +1,240 @@
+{
+  "call_id": "142824-v5-priya_dnc-0-retry1",
+  "version": "v5",
+  "duration_s": 49.89,
+  "models": [
+    "gemini-live-1"
+  ],
+  "outcome": "do_not_call",
+  "started_at": "2026-12-21T14:32:55+0530",
+  "lead": {
+    "Customer first name": "Priya",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "caller",
+      "text": "Hello, Priya speaking.",
+      "start_ms": 1260,
+      "end_ms": 2550
+    },
+    {
+      "role": "agent",
+      "text": "Hi Priya! Main Ria hoon Thomas Cook se. Aapne website par abhi Europe trip ke liye request ki thi, kya abhi baat karne ka sahi time hai?",
+      "start_ms": 3513,
+      "end_ms": 11499
+    },
+    {
+      "role": "caller",
+      "text": "Oh, hi Ria. Haan request toh ki thi par main actually sirf prices check kar rahi thi. Abhi mera travel karne ka koi plan nahi hai is saal so mujhe aap deals mat batao please.",
+      "start_ms": 12960,
+      "end_ms": 23640
+    },
+    {
+      "role": "agent",
+      "text": "Koi baat nahi Priya, main samajh sakti hoon. Agar aap kahein toh main details WhatsApp par bhej doon, taaki future mein plan kardein?",
+      "start_ms": 24633,
+      "end_ms": 31486
+    },
+    {
+      "role": "caller",
+      "text": "Nahi nahi uski koi zaroorat nahi hai. Jab plan banega tab main Thomas Cook website par khud directly check kar lungi. Aap please mujhe abhi mat call kijiyega. Thanks for understanding. Bye.",
+      "start_ms": 32880,
+      "end_ms": 42840
+    },
+    {
+      "role": "agent",
+      "text": "Zaroor Priya, sorry to disturb you. Main aapka number remove kar rahi hoon, take care!",
+      "start_ms": 43807,
+      "end_ms": 49377
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "142824-v5-priya_dnc-0-retry1",
+        "lead": {
+          "Customer first name": "Priya",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 44379,
+      "direction": "internal",
+      "message": {
+        "tool_call": "mark_do_not_call",
+        "args": {
+          "reason": "Customer requested not to be called again as plans are uncertain."
+        }
+      }
+    },
+    {
+      "t_ms": 44379,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "mark_do_not_call",
+        "args": {
+          "reason": "Customer requested not to be called again as plans are uncertain."
+        }
+      }
+    },
+    {
+      "t_ms": 44379,
+      "direction": "internal",
+      "message": {
+        "tool_result": "mark_do_not_call",
+        "result": {
+          "ok": true,
+          "note": "Marked. Apologise briefly, confirm they won't be called again, then end_call."
+        }
+      }
+    },
+    {
+      "t_ms": 44431,
+      "direction": "internal",
+      "message": {
+        "tool_call": "end_call",
+        "args": {
+          "summary": "Customer requested not to be called again. Number marked DNC.",
+          "outcome": "do_not_call"
+        }
+      }
+    },
+    {
+      "t_ms": 44431,
+      "direction": "internal",
+      "message": {
+        "tool_result": "end_call",
+        "result": {
+          "ok": true,
+          "note": "Call will end after your goodbye finishes playing. Say nothing more."
+        }
+      }
+    },
+    {
+      "t_ms": 49821,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "do_not_call"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "promptTokenCount": 3629,
+      "responseTokenCount": 201,
+      "totalTokenCount": 4014,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3582
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 47
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 201
+        }
+      ],
+      "thoughtsTokenCount": 184
+    },
+    {
+      "promptTokenCount": 4216,
+      "responseTokenCount": 173,
+      "totalTokenCount": 4577,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3688
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 528
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 173
+        }
+      ],
+      "thoughtsTokenCount": 188
+    },
+    {
+      "promptTokenCount": 4758,
+      "responseTokenCount": 202,
+      "totalTokenCount": 5095,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3795
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 963
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 141
+        }
+      ],
+      "thoughtsTokenCount": 135
+    }
+  ],
+  "cost_usd": 0.021649,
+  "cost_per_min_usd": 0.026035,
+  "cost_breakdown": {
+    "cost_usd": 0.021649,
+    "breakdown_usd": {
+      "input_text": 0.008299,
+      "output_audio": 0.00618,
+      "input_audio": 0.004614,
+      "output_thoughts": 0.002281,
+      "output_text": 0.000275
+    },
+    "tokens": {
+      "prompt": 12603,
+      "cached": 0,
+      "response": 576,
+      "thoughts": 507
+    },
+    "reports": 3,
+    "price_source": "https://aistudio.google.com/docs/pricing (Standard paid tier, checked 2026-12-21)"
+  },
+  "metrics": {
+    "response_latency_ms_p50": 967,
+    "response_latency_ms_p90": 993,
+    "agent_turns": 3,
+    "caller_turns": 3,
+    "interruptions": 0,
+    "agent_talk_share": 0.482,
+    "agent_words_per_turn": 21.7
+  },
+  "notes": []
+}

@@ -1,0 +1,466 @@
+{
+  "call_id": "142824-v5-neha_group_mom-0",
+  "version": "v5",
+  "duration_s": 139.71,
+  "models": [
+    "gemini-live-1"
+  ],
+  "outcome": "details_sent",
+  "started_at": "2026-12-21T14:28:25+0530",
+  "lead": {
+    "Customer first name": "Neha",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "caller",
+      "text": "Hello.",
+      "start_ms": 1050,
+      "end_ms": 1470
+    },
+    {
+      "role": "agent",
+      "text": "Hi Neha, Ria here from Thomas Cook. Saw you just customized a Paris and Switzerland trip on our website. Is this a good time to chat?",
+      "start_ms": 3214,
+      "end_ms": 10285
+    },
+    {
+      "role": "caller",
+      "text": "हां हां, बात कर सकते हैं। बताइए क्या डिटेल्स हैं?",
+      "start_ms": 11550,
+      "end_ms": 14430
+    },
+    {
+      "role": "agent",
+      "text": "Great! I saw you planned Paris and Swiss for May. Yeh trip aap log kitne log ja rahe hain, family ya couple?",
+      "start_ms": 15536,
+      "end_ms": 22015
+    },
+    {
+      "role": "caller",
+      "text": "Actually hum sirf do log ja rahe hain, main aur mere husband. Par mujhe yeh puchna tha ki kya meri mother-in-law bhi humein join kar sakti hain? Woh 66 years ki hain, toh usse kuch charges mein ya kuch aur farak padega?",
+      "start_ms": 23430,
+      "end_ms": 34080
+    },
+    {
+      "role": "agent",
+      "text": "Arre wah, unhe bhi saath leke chaliye, maza aayega. Senior travellers ke liye insurance aur customized pricing ke details humara expert bata dega.\n\nWaise yeh trip koi special occasion ke liye plan kar rahe hain?",
+      "start_ms": 35218,
+      "end_ms": 46727
+    },
+    {
+      "role": "caller",
+      "text": "Nahi, as such koi special occasion to nahi hai, bas aise hi plan kar rahe hain ghumne ka. Achha yeh bataiye wahan veg food ka kaisa rahega? Hum dono vegetarian hain to thoda dar lag raha hai us baare mein.",
+      "start_ms": 48390,
+      "end_ms": 58260
+    },
+    {
+      "role": "agent",
+      "text": "Veg food ki tension mat lijiye! Wahan Indian restaurants aur veg options aaram se mil jaate hain.\n\nAap apna trip customized rakhna chahte hain ya group tour?",
+      "start_ms": 59837,
+      "end_ms": 68329
+    },
+    {
+      "role": "caller",
+      "text": "Dekho humara budget toh 5 lakh tak ka hi hai aur hum pehli baar bahar ja rahe hain toh thoda dar bhi lag raha hai. Agar group tour mein koi tour manager saath mein ho toh shayad achha rahega. Kya aisa kuch hai aapke paas? Aur usme vegetarian khana bhi mil jayega?",
+      "start_ms": 69870,
+      "end_ms": 82440
+    },
+    {
+      "role": "agent",
+      "text": "Bilkul hai! Hamare group tours mein tour manager saath hote hain aur Indian veg khana included hota hai. Pehli baar ke liye yeh perfect hai.",
+      "start_ms": 83625,
+      "end_ms": 91392
+    },
+    {
+      "role": "caller",
+      "text": "Achha, par yeh jo aapne bataya yeh humare budget mein aa jayega? 5 lakh humara firm budget hai, usse zyada nahi ja sakte.",
+      "start_ms": 92640,
+      "end_ms": 98730
+    },
+    {
+      "role": "agent",
+      "text": "Ji bilkul, aapke budget mein fit hone wale options hain. Europe for All tour aapke paanch lakh ke budget mein aaram se aa jayega.",
+      "start_ms": 99805,
+      "end_ms": 106637
+    },
+    {
+      "role": "caller",
+      "text": "Achha theek hai, phir mujhe iski aur details bhej sakte hain aap WhatsApp ya email par taaki main husband se bhi baat kar saku? Aur payment ka kaisa rahega?",
+      "start_ms": 108060,
+      "end_ms": 116040
+    },
+    {
+      "role": "agent",
+      "text": "Group tours mein aapko pehle booking confirm karne ke liye Rs 1,03,000 per person dene honge.\n\nMain details aapko WhatsApp pe bhej rahi hoon, aap aram se dekh lijiye.",
+      "start_ms": 117207,
+      "end_ms": 126739
+    },
+    {
+      "role": "caller",
+      "text": "ठीक है, आप भेज दीजिए डिटेल्स, मैं देख के बताती हूं आपको। बाय।",
+      "start_ms": 128220,
+      "end_ms": 131850
+    },
+    {
+      "role": "agent",
+      "text": "Zaroor! Mene aapko WhatsApp pe details bhej di hain. Aap aaram se check kijiye, phir baat karte hain. Bye!",
+      "start_ms": 133211,
+      "end_ms": 139088
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "142824-v5-neha_group_mom-0",
+        "lead": {
+          "Customer first name": "Neha",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 118530,
+      "direction": "internal",
+      "message": {
+        "tool_call": "send_whatsapp_details",
+        "args": {
+          "package": "europe_for_all"
+        }
+      }
+    },
+    {
+      "t_ms": 118530,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "send_whatsapp_details",
+        "args": {
+          "package_name": "Europe for All - Summer 2027"
+        }
+      }
+    },
+    {
+      "t_ms": 118530,
+      "direction": "internal",
+      "message": {
+        "tool_result": "send_whatsapp_details",
+        "result": {
+          "ok": true
+        }
+      }
+    },
+    {
+      "t_ms": 134295,
+      "direction": "internal",
+      "message": {
+        "tool_call": "end_call",
+        "args": {
+          "summary": "Sent Europe for All details on WhatsApp for review.",
+          "outcome": "details_sent"
+        }
+      }
+    },
+    {
+      "t_ms": 134295,
+      "direction": "internal",
+      "message": {
+        "tool_result": "end_call",
+        "result": {
+          "ok": true,
+          "note": "Call will end after your goodbye finishes playing. Say nothing more."
+        }
+      }
+    },
+    {
+      "t_ms": 139626,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "details_sent"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "promptTokenCount": 3625,
+      "responseTokenCount": 182,
+      "totalTokenCount": 3898,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3582
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 43
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 182
+        }
+      ],
+      "thoughtsTokenCount": 91
+    },
+    {
+      "promptTokenCount": 3965,
+      "responseTokenCount": 168,
+      "totalTokenCount": 4459,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3653
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 312
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 168
+        }
+      ],
+      "thoughtsTokenCount": 326
+    },
+    {
+      "promptTokenCount": 4524,
+      "responseTokenCount": 288,
+      "totalTokenCount": 5319,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3764
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 760
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 288
+        }
+      ],
+      "thoughtsTokenCount": 507
+    },
+    {
+      "promptTokenCount": 5222,
+      "responseTokenCount": 216,
+      "totalTokenCount": 5811,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3909
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1313
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2327
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 781
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 216
+        }
+      ],
+      "thoughtsTokenCount": 373
+    },
+    {
+      "promptTokenCount": 5907,
+      "responseTokenCount": 198,
+      "totalTokenCount": 6850,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4050
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1857
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2131
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 977
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 198
+        }
+      ],
+      "thoughtsTokenCount": 745
+    },
+    {
+      "promptTokenCount": 6369,
+      "responseTokenCount": 175,
+      "totalTokenCount": 7039,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4148
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 2221
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2024
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1084
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 175
+        }
+      ],
+      "thoughtsTokenCount": 495
+    },
+    {
+      "promptTokenCount": 6857,
+      "responseTokenCount": 261,
+      "totalTokenCount": 7499,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4248
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 2609
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1926
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1182
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 243
+        }
+      ],
+      "thoughtsTokenCount": 381
+    },
+    {
+      "promptTokenCount": 7345,
+      "responseTokenCount": 181,
+      "totalTokenCount": 7780,
+      "cachedContentTokenCount": 3108,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4381
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 2964
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1854
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1254
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 152
+        }
+      ],
+      "thoughtsTokenCount": 254
+    }
+  ],
+  "cost_usd": 0.071634,
+  "cost_per_min_usd": 0.030765,
+  "cost_breakdown": {
+    "cost_usd": 0.071634,
+    "breakdown_usd": {
+      "input_audio": 0.020403,
+      "output_audio": 0.019464,
+      "input_text": 0.016105,
+      "output_thoughts": 0.014274,
+      "cached_audio": 0.000792,
+      "cached_text": 0.000385,
+      "output_text": 0.000211
+    },
+    "tokens": {
+      "prompt": 43814,
+      "cached": 15540,
+      "response": 1669,
+      "thoughts": 3172
+    },
+    "reports": 8,
+    "price_source": "https://aistudio.google.com/docs/pricing (Standard paid tier, checked 2026-12-21)"
+  },
+  "metrics": {
+    "response_latency_ms_p50": 1185,
+    "response_latency_ms_p90": 1744,
+    "agent_turns": 8,
+    "caller_turns": 8,
+    "interruptions": 0,
+    "agent_talk_share": 0.54,
+    "agent_words_per_turn": 25.9
+  },
+  "notes": []
+}

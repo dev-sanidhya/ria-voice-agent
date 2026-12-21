@@ -1,0 +1,213 @@
+{
+  "call_id": "123754-baseline-interrupter-0",
+  "version": "baseline",
+  "duration_s": 92.08,
+  "models": [
+    "gemini-3.1-flash-live-preview"
+  ],
+  "outcome": "caller_hangup",
+  "started_at": "2026-12-21T12:50:23+0530",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "caller",
+      "text": "Ja, hallo.",
+      "start_ms": 1050,
+      "end_ms": 1590
+    },
+    {
+      "role": "agent",
+      "text": "Hello Rohan! Main Ria bol rahi hoon Thomas Cook se. Aapne abhi thomascook.in par trip builder use kiya tha, aur number diya tha price janne ke liye. Sahi hai?",
+      "start_ms": 3232,
+      "end_ms": 11940
+    },
+    {
+      "role": "caller",
+      "text": "हां, किया तो था। वह पेरिस और इंटरलेकन वाला। प्राइस बताओ यह मुझे कितने का पड़ेगा?",
+      "start_ms": 13710,
+      "end_ms": 18300
+    },
+    {
+      "role": "agent",
+      "text": "Haan, toh Paris aur Switzerland ke trip ke liye, agar aap sirf land package lenge, jisme hotels aur sightseeing wagera hota hai, toh woh aapko lagbhag 4 lakh 27 hazar ka padega do logon ke liye. Aur agar aap flights ke saath lenge, toh wahi trip kareeb 6 lakh 10 hazar ka ho jaayega. Isme GST included hai, TCS thoda upar se lagega. Aap kya prefer karenge, land only ya flights ke saath?",
+      "start_ms": 20120,
+      "end_ms": 40986
+    },
+    {
+      "role": "caller",
+      "text": "अरे रुको रुको, इतना महंगा? मैंने जो बजट डाला था उसमें नहीं हो पाएगा क्या? और यह फ्लाइट्स कौन सी है?",
+      "start_ms": 42720,
+      "end_ms": 48360
+    },
+    {
+      "role": "agent",
+      "text": "Aapne budget 5 lakh dala tha, toh flights ke saath wahi trip thoda budget ke upar jaa raha hai standard package mein. Flights humne Air France ki nonstop check ki thi aur Etihad ki connected, best value ke liye. Agar aap land only lenge, toh budget mein aa jaayega. Ya phir hamare paas kuch group tours bhi hain jo budget mein fit ho sakte hain. Kya main aapko unke baare mein bataoon?",
+      "start_ms": 50129,
+      "end_ms": 68859
+    },
+    {
+      "role": "caller",
+      "text": "ग्रुप टूर्स नहीं चाहिए मुझे, कस्टमाइज ही बताओ। अच्छा सुनो, यह डिटेल्स मुझे WhatsApp कर सकती हो और कल कॉल बैक करना तब आगे बात करते हैं।",
+      "start_ms": 70260,
+      "end_ms": 77790
+    },
+    {
+      "role": "agent",
+      "text": "The user wants customized trip details sent to them via WhatsApp and a callback scheduled for tomorrow to continue discussion. They strongly dislike group tours. I should use `send_whatsapp_details` and `request_callback` and then `end_call` with a suitable summary.\n\nOkay, customize details main WhatsApp kar deti hoon. Aur kab call back karoon kal, koi specific time? Phiri main callback schedule kar deti hoon. Goodbye!",
+      "start_ms": 80010,
+      "end_ms": 87861
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "123754-baseline-interrupter-0",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 92003,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "hangup"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "promptTokenCount": 19194,
+      "responseTokenCount": 223,
+      "totalTokenCount": 19417,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 18935
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 30
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 223
+        }
+      ]
+    },
+    {
+      "promptTokenCount": 19676,
+      "responseTokenCount": 526,
+      "totalTokenCount": 20202,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19000
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 389
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 526
+        }
+      ]
+    },
+    {
+      "promptTokenCount": 20623,
+      "responseTokenCount": 474,
+      "totalTokenCount": 21097,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19137
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1077
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 474
+        }
+      ]
+    },
+    {
+      "promptTokenCount": 21556,
+      "responseTokenCount": 202,
+      "totalTokenCount": 21758,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19270
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1763
+        }
+      ],
+      "responseTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 202
+        }
+      ]
+    }
+  ],
+  "cost_usd": 0.08522,
+  "cost_per_min_usd": 0.055533,
+  "cost_breakdown": {
+    "cost_usd": 0.08522,
+    "breakdown_usd": {
+      "input_text": 0.058343,
+      "output_audio": 0.0171,
+      "input_audio": 0.009777
+    },
+    "tokens": {
+      "prompt": 81049,
+      "cached": 0,
+      "response": 1425,
+      "thoughts": 0
+    },
+    "reports": 4,
+    "price_source": "https://aistudio.google.com/docs/pricing (Standard paid tier, checked 2026-12-21)"
+  },
+  "metrics": {
+    "response_latency_ms_p50": 1820,
+    "response_latency_ms_p90": 2220,
+    "agent_turns": 4,
+    "caller_turns": 4,
+    "interruptions": 0,
+    "agent_talk_share": 0.754,
+    "agent_words_per_turn": 59.2
+  },
+  "notes": []
+}
