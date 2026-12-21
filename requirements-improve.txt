@@ -1,0 +1,5 @@
+# improvement system (run_improve.sh): simulated callers, judge, optimizer, tests
+-r requirements.txt
+google-genai==3.12.0
+PyYAML==6.0.5
+pytest==9.2.0
