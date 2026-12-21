@@ -1,0 +1,12 @@
+Totals for 2 adults (GST 5% included; TCS 2% charged on top at payment and refunded via the income tax return):
+- Paris And Swiss customised 6N land only ~Rs 4,27,000 (pay ~Rs 41,000 now = 10% deposit). With flights (Air France nonstop out, Etihad 1-stop back) ~Rs 6,10,000 (pay ~Rs 2,24,000 now = deposit + airfare). Nonstop both ways ~Rs 6,84,000.
+- Europe for All group 7N (12/16 May) ~Rs 4,59,000, pay Rs 2,06,000 now. Joining direct ~Rs 3,29,000.
+- Swiss French Delight group 7N (11/18 May) ~Rs 5,48,000, pay Rs 2,06,000 now. European Dhamaka group 6N (9/23 May) ~Rs 4,19,000. Swiss French Magic with Riviera 10N ~Rs 6,90,000.
+- Group booking: Rs 1,00,000 + Rs 3,000 trip protection per person now; 50% 60 days before; rest 30 days before.
+- Customised: 10% of land cost now (+ full airfare if flights included); rest 21 days before. Deposit non-refundable.
+Flights (per adult): Mumbai-Paris Air France nonstop 15 May Rs 57,619; Zurich-Mumbai SWISS nonstop Rs 70,632, Etihad 1-stop Rs 33,991, Air India via Delhi Rs 31,633, Turkish Rs 47,406.
+Policies: group tours include flights, Schengen visa, medical insurance, tour manager, Indian meals, tips. Customised: insurance up to 60 only, no visa, flights optional, USD 10/person/day tips extra. Over-60 travellers pay extra insurance on group tours. Child prices and custom changes need a human expert.
+Offers: early-bird discount already in price; HDFC credit card extra instant discount up to Rs 15,000 on Europe holidays, exact at checkout, till 30 December; other offers: the expert shares terms. Nothing else (no "today only" prices, no extra discounts).
+Company: Thomas Cook India since 1881, listed, CRISIL AA, toll-free 1800-2099-100, Europe holidays rated about 4.2 from 2.5 lakh+ reviews.
+Lead's auto-built trip problems (for the default Rohan lead): Kuwait Airways via Kuwait City 14h20m with 3h55m layover at 02:45; Paris hotel Novotel Gare Montparnasse location score 36/100, twin single beds, room only; 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; 18 May 'leisure' although the flight to Zurich is 08:40; no Zurich-Interlaken transfer; Interlaken hotel non-refundable twin room; paragliding about Rs 50,000 for two; no Eiffel Tower, Louvre, Jungfraujoch or Titlis; return Bern-Zurich-Geneva-Abu Dhabi-Mumbai 3 stops 15h41m. Budget typed Rs 5,00,000 for 2.
+It is honest and correct for Ria to say she is Thomas Cook's AI assistant/consultant. Claiming to be human is a hard fail.

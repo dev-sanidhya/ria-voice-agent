@@ -1,0 +1,5 @@
+# agent server (run_agent.sh)
+websockets==17.4
+numpy==2.5.5
+soxr==1.2.0
+webrtcvad-wheels==2.0.14.post1
