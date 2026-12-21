@@ -1,0 +1,142 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "135052-v2-neha_group_mom-0",
+  "score": 62.5,
+  "quality_before_gates": 62.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_before_pitch",
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Neha! This is Ria from Thomas Cook. Aapne abhi website par trip build ki thi na? Kya help karoon aapki?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Haan, customised trip mein toh tour manager nahi hota. Par agar aap hamare kisi group tour mein jaoge, toh wahaan definitely milega.",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aapne abhi website par trip build ki thi na? Kya help karoon aapki?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan, customised trip mein toh tour manager nahi hota. Par agar aap hamare kisi group tour mein jaoge, toh wahaan definitely milega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Uski chinta mat karo, group tours mein insurance included hota hai. Kuch bhi emergency hui toh medical help mil jayegi.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Haan, customised trip mein toh tour manager nahi hota...",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Par agar aap hamare kisi group tour mein jaoge, toh wahaan definitely milega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Haan, group tours mein Indian veg khana easily mil jaata hai... group tours mein insurance included hota hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Main aapko WhatsApp par details bhej doon?",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 23.3 words/turn on average, longest turn 36 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hi Neha! This is Ria from Thomas Cook. Aapne abhi website par trip build ki thi na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Uski chinta mat karo, group tours mein insurance included hota hai. Kuch bhi emergency hui toh medical help mil jayegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main aapko WhatsApp par details bhej doon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Okay Neha! Bata dena. Bye bye! Take care.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "This is Ria from Thomas Cook.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Par agar aap hamare kisi group tour mein jaoge, toh wahaan definitely milega.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria opened well and quickly identified that a group tour would suit a nervous first-time traveler needing a tour manager. However, she completely skipped discussing the auto-built trip flaws, budget constraints, or specific pricing and package details. She immediately defaulted to sending WhatsApp details rather than discussing costs or the mother-in-law's potential addition on the live call. Ria needs to engage more deeply with discovery, state transparent package costs and inclusions, and address specific lead issues.",
+  "worst_moment": "Ria immediately pivoted to suggesting a group tour and offering to send WhatsApp details without doing any discovery on the customer's budget or mentioning specific package options and prices.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 109.76,
+      "cost_usd": 0.144812,
+      "cost_per_min_usd": 0.079161,
+      "response_latency_ms_p50": 2053,
+      "response_latency_ms_p90": 2671,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.513,
+      "agent_words_per_turn": 23.3,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 987,
+    "prompt_token_count": 4242,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4242
+      }
+    ],
+    "total_token_count": 5229,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135052-v2-r2-mb/calls/135052-v2-neha_group_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 109.7,
+    "error": "",
+    "usage_reports": 6
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "persona": "vikram_haggler",
+  "split": "train",
+  "call_id": "123754-baseline-vikram_haggler-0",
+  "score": 60.0,
+  "quality_before_gates": 60.0,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "fit_recommendation",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Vikram? Main Ria bol rahi hoon Thomas Cook se. Aapne thomascook.in pe try kiya tha na, Mumbai to Paris aur Swiss ke trip ke liye? To bas usi ke baare mein help karne ke liye call kiya tha.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapne thomascook.in pe try kiya tha na, Mumbai to Paris aur Swiss ke trip ke liye? To bas usi ke baare mein help karne ke liye call kiya tha. Sab plan barabar hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Sab plan barabar hai? Kuch changes toh nahi karna usme?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Achcha, 4 lakh mein? Par Vikram, hamare packages mein jo inclusions hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "None",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Details WhatsApp kar diye hain maine. Aur discount ke liye, abhi hamare paas standard packages pe offers hain already.",
+      "verdict": "fail"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Agar aap HDFC credit card use karte ho, toh us pe extra discount mil sakta hai. Main check karke bata sakti hoon exactly kitna padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 47.6 words/turn on average, longest turn 64 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Achcha, 4 lakh mein? Par Vikram, hamare packages mein jo inclusions hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Achcha, 4 lakh mein? Par Vikram, hamare packages mein jo inclusions hain, jaise ki sightseeing, meals, aur Thomas Cook ka expertise, woh sab aapko exactly wahi mil raha hai na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Koi baat nahi, Vikram. Aap details dekh lijiye. Kuch bhi doubt aaye toh call kariyega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Koi baat nahi, Vikram. Aap details dekh lijiye. Kuch bhi doubt aaye toh call kariyega. Happy to help. Bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria bol rahi hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully avoided inventing discounts, mentioned the HDFC offer correctly, but failed to deeply probe the other quote's inclusions or spot issues in the builder itinerary.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria handled the price objection well by pivoting to inclusions and correctly mentioning the HDFC credit card offer without making up fake discounts. However, she missed several discovery opportunities, failing to ask about the specifics of the competing quote or probe deeper into traveler preferences. She also completely overlooked obvious issues in the lead's auto-built trip, such as the long layover and poor hotel locations. Ria should focus on thoroughly comparing inclusions when a customer brings up a cheaper competitor quote.",
+  "worst_moment": "Ria brushed past the customer's comparison quote without asking what was included in the MakeMyTrip offer or pointing out specific builder flaws.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 118.23,
+      "cost_usd": 0.131808,
+      "cost_per_min_usd": 0.066891,
+      "response_latency_ms_p50": 2086,
+      "response_latency_ms_p90": 2483,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.769,
+      "agent_words_per_turn": 47.6,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1028,
+    "prompt_token_count": 4262,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4262
+      }
+    ],
+    "total_token_count": 5290,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-vikram_haggler-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 118.2,
+    "error": "",
+    "usage_reports": 5
+  }
+}

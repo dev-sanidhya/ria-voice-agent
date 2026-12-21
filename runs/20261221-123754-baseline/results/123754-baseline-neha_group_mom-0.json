@@ -1,0 +1,141 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "123754-baseline-neha_group_mom-0",
+  "score": 78.1,
+  "quality_before_gates": 78.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Neha! main Ria, Thomas Cook se call kar rahi hoon. Aapne thomascook.in par customized trip build kiya tha na? Paris aur Swiss ke liye? Usi ke baarein mein baat karni hai. Sahi time hai baat karne ka?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapne custom plan kiya tha, toh mere paas aapke liye custom options bhi hain aur humaari special group tours bhi hain. Aapko custom plan mein interest hai ya pure group ke saath jaane ka preference hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aapko custom plan mein interest hai ya pure group ke saath jaane ka preference hai?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan, absolutely! Pehli baar travel kar rahe hain, toh tension lene ki zarurat nahi hai. Humaari group tours mein na, tour manager hamesha hota hai...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Baaki, tour manager toh saath mein sab ka dhyaan rakhega hi.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapke plan ke paas ek 'Europe for All' group tour ka option hai regular departure pe...",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Aapke plan ke paas ek 'Europe for All' group tour ka option hai regular departure pe, toh kya uske baarein mein details check karein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Bas, unke liye thoda additional insurance charges lag sakte hain kyunki standard group policies 60 tak hoti hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Main aapko 'Europe for All' group tour ki details WhatsApp kar doon?",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 64.8 words/turn on average, longest turn 88 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre, welcome! Bahut achcha kiya aapne Thomas Cook choose kiya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Haan, main samajh sakti hoon. Group tours mein na, humlog visa documentation aur processing poori madad karte hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main details WhatsApp kar rahi hoon, aap Sanjayji se baat kar lijiye, phir hum aage ka plan discuss kar sakte hain. Chalega?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "हां-हां बिल्कुल। एक्चुअली हम लोग ना पहली बार बाहर जाने का सोच रहे हैं...",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hello, Neha! main Ria, Thomas Cook se call kar rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Aapke plan ke paas ek 'Europe for All' group tour ka option hai regular departure pe, toh kya uske baarein mein details check karein?",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a solid job identifying the customer's nervousness and properly recommending a group tour with a tour manager and vegetarian food. She handled the questions about the elderly mother and visa support accurately according to the guidelines. However, she missed pointing out specific issues from the auto-built trip (such as the bad hotel location or long layovers) and asked fewer than two discovery questions before pivoting. In future calls, Ria should deepen discovery regarding food and interests earlier and mention concrete itinerary highlights to paint a clearer picture.",
+  "worst_moment": "Ria immediately pitched group tours and asked only one preference question instead of exploring discovery depth across interests or travel style.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 178.07,
+      "cost_usd": 0.126959,
+      "cost_per_min_usd": 0.042777,
+      "response_latency_ms_p50": 1915,
+      "response_latency_ms_p90": 2488,
+      "agent_turns": 5,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.616,
+      "agent_words_per_turn": 64.8,
+      "actions": [],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1109,
+    "prompt_token_count": 4501,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4501
+      }
+    ],
+    "total_token_count": 5610,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-neha_group_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 178.0,
+    "error": "",
+    "usage_reports": 6
+  }
+}

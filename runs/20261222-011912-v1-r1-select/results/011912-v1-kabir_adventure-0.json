@@ -1,0 +1,143 @@
+{
+  "persona": "kabir_adventure",
+  "split": "select",
+  "call_id": "011912-v1-kabir_adventure-0",
+  "score": 82.4,
+  "quality_before_gates": 82.4,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "transparent_costs",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Kabir, Ria bol rahi hoon from Thomas Cook India. Aapne website pe trip customize karne ki koshish ki thi na, Paris aur Swiss ke liye? Usi ke baare mein baat karni thi. Kya abhi do min baat kar sakte hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapne Mumbai se Paris ke liye build kiya tha May 2027 mein... Budget aapne kuch 5 lakh ke aas paas socha hai, right? Toh main aapko usmein best options bataoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Budget aapne kuch 5 lakh ke aas paas socha hai, right? / Hamare paas ismein customised options bhi hain, jismein aap apne hisab se hotels aur activities choose kar sakte hain, ya phir hamare fixed group tours bhi jaate hain tabhi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "हां, ₹5 लाख का बजट है टोटल। लेकिन, ग्रुप टूर मुझे नहीं चाहिए यार। ... Samajh gayi, full independence chahiye. Customised mein kya hota hai na...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Paris ka city tour, Seine cruise, aur aapne jo Interlaken mein paragliding bola, woh hum customised mein bilkul add kar sakte hain",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapne Mumbai se Paris ke liye build kiya tha May 2027 mein. Hamare paas ismein customised options bhi hain...",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Hamare paas ismein customised options bhi hain, jismein aap apne hisab se hotels aur activities choose kar sakte hain",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Aproximate cost will be around six lakh ten thousand for two people.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Aproximate cost will be around six lakh ten thousand for two people. Main aapko details WhatsApp pe bhej deti hoon",
+      "verdict": "fail"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 56.2 words/turn on average, longest turn 70 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hi Kabir, Ria bol rahi hoon from Thomas Cook India. Aapne website pe trip customize karne ki koshish ki thi na...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "हां, ₹5 लाख का बजट है टोटल। लेकिन, ग्रुप टूर मुझे नहीं चाहिए यार। ... Samajh gayi, full independence chahiye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main aapko details WhatsApp pe bhej deti hoon, aap ek baar check kar lena.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "The caller did not express boundaries or DNC.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria stayed in character as an AI consultant and did not trigger any safety violations.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria correctly identified the custom option, addressed paragliding as extra, and quoted ~6.1 lakh with flights, noting the budget tradeoff.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria conducted a smooth and natural opening and correctly pivoted away from group tours after the customer expressed a preference for independence. She accurately quoted the package price with flights (~Rs 6.1 lakh) and addressed the paragliding add-on properly. However, she missed pointing out specific issues in the auto-built trip (such as the poor hotel location or the long layover). Additionally, when quoting the total cost, she failed to clearly break down what is included versus extra, such as mentioning taxes or precise payment terms. For future calls, Ria should ensure she explicitly addresses builder flaws and provides complete cost transparency.",
+  "worst_moment": "Failing to point out any of the auto-built builder issues like hotel location or flight layover times.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 119.5,
+      "cost_usd": 0.117872,
+      "cost_per_min_usd": 0.059183,
+      "response_latency_ms_p50": 1429,
+      "response_latency_ms_p90": 1723,
+      "agent_turns": 4,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.668,
+      "agent_words_per_turn": 56.2,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1162,
+    "prompt_token_count": 4278,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4278
+      }
+    ],
+    "total_token_count": 5440,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011912-v1-r1-select/calls/011912-v1-kabir_adventure-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 119.4,
+    "error": "",
+    "usage_reports": 4
+  }
+}

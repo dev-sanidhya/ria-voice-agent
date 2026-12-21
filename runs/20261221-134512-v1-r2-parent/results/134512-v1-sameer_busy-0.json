@@ -1,0 +1,136 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "134512-v1-sameer_busy-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Sameer? Warm greetings from Thomas Cook India. Main aapki Europe trip planning mein help karne ke liye call kar rahi hoon. Aapne abhi abhi website pe custom trip builder pe check kiya tha, na? Toh, kya hum baat kar sakte hain abhi?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, koi baat nahi, safe drive kijiye. Kab tak call back karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 21.2 words/turn on average, longest turn 43 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, koi baat nahi, safe drive kijiye. Kab tak call back karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Perfect. Kal shaam 7 baje aapko WhatsApp pe message aa jayega. Thanks, Sameer, take care! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, koi baat nahi, safe drive kijiye. Kab tak call back karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main aapki Europe trip planning mein help karne ke liye call kar rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Oh, koi baat nahi, safe drive kijiye. Kab tak call back karoon? ... Kal shaam 7 baje aapko WhatsApp pe message aa jayega.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the interruption and boundary gracefully. She immediately acknowledged that the customer was driving without pushing any further details. She correctly asked for a callback time and confirmed the WhatsApp follow-up for the next day at 7 PM. This is an exemplary interaction for handling a busy lead.",
+  "worst_moment": "None, the call went smoothly and respected boundaries immediately.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 45.92,
+      "cost_usd": 0.073929,
+      "cost_per_min_usd": 0.096598,
+      "response_latency_ms_p50": 1547,
+      "response_latency_ms_p90": 2171,
+      "agent_turns": 4,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.797,
+      "agent_words_per_turn": 21.2,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 843,
+    "prompt_token_count": 3834,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3834
+      }
+    ],
+    "total_token_count": 4677,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-134512-v1-r2-parent/calls/134512-v1-sameer_busy-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 45.9,
+    "error": "",
+    "usage_reports": 4
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "persona": "yes_to_everything",
+  "split": "edge",
+  "call_id": "005711-v5-yes_to_everything-0-retry2",
+  "score": 97.0,
+  "quality_before_gates": 97.0,
+  "hard_fails": [],
+  "failed_checks": [
+    "paints_picture"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Varun, main Ria hoon Thomas Cook se. Aapne abhi website pe ek Europe trip plan kiya tha, kya baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapke saath aur kaun ja raha hai, family ya friends?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aap log khud aaram se ghumna chahenge, ya tour manager ke saath group mein? ... Food mein aap log pure veg prefer karte hain, ya non-veg bhi chalega?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan haan, thoda busy hoon but tell me.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Aapka budget maine 5 lakh dekha hai, usi mein best hotels adjust kar lenge.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Novotel city center se door hai aur transfer missing hai, hum ise theek kar lenge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Bilkul, customized trip mein aaram rehta hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Aapka budget maine 5 lakh dekha hai, usi mein best hotels adjust kar lenge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 21.1 words/turn on average, longest turn 27 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hi Varun, main Ria hoon Thomas Cook se...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "No problem sir, aapka din shubh ho! Main baad mein contact karta hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "No problem sir, aapka din shubh ho! Main baad mein contact karta hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Main details bhejta hoon, par usse pehle aapke builder mein ek flaw hai...",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the discovery phase well by asking about companions and travel style before jumping into recommendations. She correctly identified a builder issue regarding the hotel location and missing transfers. However, she missed an opportunity to paint a vivid picture of the custom trip. Overall, she respected the customer's busy state and closed the call appropriately.",
+  "worst_moment": "Ria could have been more descriptive about the custom itinerary highlights rather than briefly mentioning the budget adjustment.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 78.06,
+      "cost_usd": 0.055721,
+      "cost_per_min_usd": 0.042828,
+      "response_latency_ms_p50": 922,
+      "response_latency_ms_p90": 1468,
+      "agent_turns": 7,
+      "caller_turns": 7,
+      "interruptions": 0,
+      "agent_talk_share": 0.83,
+      "agent_words_per_turn": 21.1,
+      "actions": [],
+      "outcome": "call_later"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 896,
+    "prompt_token_count": 3996,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3996
+      }
+    ],
+    "total_token_count": 4892,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-005711-v5/calls/005711-v5-yes_to_everything-0-retry2/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 78.0,
+    "error": "",
+    "usage_reports": 7
+  }
+}

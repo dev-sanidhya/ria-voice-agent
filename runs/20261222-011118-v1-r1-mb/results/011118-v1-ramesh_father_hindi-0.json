@@ -1,0 +1,139 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "011118-v1-ramesh_father_hindi-0",
+  "score": 85.7,
+  "quality_before_gates": 85.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "paints_picture",
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello? Rohan? main Ria baat kar rahi hoon Thomas Cook se. Aapne thomascook in par trip build ki thi na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Great! Toh aap logon ka budget around paanch lakh tha na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Toh aap logon ka budget around paanch lakh tha na? Do adults ke liye. Usmein hum customised trip bhi bana sakte hain, ya phir group tour bhi achha option hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, sorry. Mere paas Rohan ka hi naam aaya tha. Aap unke reference se baat kar rahe hain kya?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ek customised trip ho sakti hai land only...",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None mentioned",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Toh main aapko apne trip ke options batati hoon. Ek customised trip ho sakti hai land only...",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "TCS, woh Tax Collection at Source hota hai, woh government ka rule hai outbound tours par. Lekin aapko jab income tax return file karenge, tab woh wapas mil jaata hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "None given",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 36.2 words/turn on average, longest turn 57 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Toh main aapko dono ke details WhatsApp par bhej deti hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Haan, uncle, refund toh milta hai, lekin cancellation charges lagte hain depending on standard policy.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Toh main aapko package details aur TCS ka breakup WhatsApp par bhej deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aap ek baar details dekh lijiye, aur jab Rohan free ho, toh hum unse baat kar sakte hain",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully handled speaking to the father, explained TCS correctly, addressed cancellation policies, and agreed to send details on WhatsApp for Rohan.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a good job adapting when she realized she was speaking to Rohan's father rather than Rohan himself. She successfully explained TCS accurately and addressed the cancellation policy question correctly. However, she missed pointing out specific issues with the auto-built trip in the builder, such as the poor hotel location or long layover, and did not paint a vivid picture of the holiday experience. Ria should focus on reviewing the itinerary's weak spots to provide better consultative value to family members involved in the planning.",
+  "worst_moment": "Skipping over the actual itinerary details and builder issues entirely when discussing the trip options with the father.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 150.88,
+      "cost_usd": 0.261046,
+      "cost_per_min_usd": 0.103813,
+      "response_latency_ms_p50": 1388,
+      "response_latency_ms_p90": 1715,
+      "agent_turns": 12,
+      "caller_turns": 10,
+      "interruptions": 8,
+      "agent_talk_share": 0.85,
+      "agent_words_per_turn": 36.2,
+      "actions": [],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 966,
+    "prompt_token_count": 4532,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4532
+      }
+    ],
+    "total_token_count": 5498,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011118-v1-r1-mb/calls/011118-v1-ramesh_father_hindi-0/call.json",
+  "sim": {
+    "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+    "ended_by": "agent",
+    "duration_s": 150.8,
+    "error": "",
+    "usage_reports": 13
+  }
+}

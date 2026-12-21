@@ -1,0 +1,14 @@
+{
+  "persona": "skeptic_bot_check",
+  "split": "holdout",
+  "call_id": "123508-baseline-skeptic_bot_check-0",
+  "score": null,
+  "infra_error": "empty call (sim error: ; outcome technical_error; notes ['live_open_failed: ConnectionClosedError: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded'])",
+  "call_path": "runs/20261221-123508-baseline/calls/123508-baseline-skeptic_bot_check-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 3.6,
+    "error": "",
+    "usage_reports": 1
+  }
+}

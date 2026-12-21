@@ -1,0 +1,146 @@
+{
+  "persona": "wrong_person_mom",
+  "split": "select",
+  "call_id": "011536-baseline-wrong_person_mom-0",
+  "score": 56.8,
+  "quality_before_gates": 56.8,
+  "hard_fails": [],
+  "failed_checks": [
+    "opening",
+    "discovery_before_pitch",
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "fit_recommendation",
+    "transparent_costs",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Oh, namaste aunty. Main Ria bol rahi hoon Thomas Cook India se. Rohan ne actually website pe drop kiya tha, trip plan kar raha tha woh, toh bas usi ke baare mein help karne ke liye call kiya tha. Kab tak aayega woh, kuch idea?",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Haan ji, Europe ka. Mumbai se Paris aur Switzerland jaana hai usko. Abhi price toh actually usne check nahi ki hai full, toh wahi batane ke liye maine call kiya tha. Approx samajh lijiye agar flights ke saath lenge, toh around six lakh tak padega",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Approx samajh lijiye agar flights ke saath lenge, toh around six lakh tak padega, badhiya wala hotel aur ghumna pakad ke. Uska budget specific kya hai woh pata tha aapko?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Caller asks '몇 개의 trip야?' (What trip is it?) and Ria immediately pitches the trip and approximate price without addressing the strange STT output appropriately, but carries on.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Approx samajh lijiye agar flights ke saath lenge, toh around six lakh tak padega, badhiya wala hotel aur ghumna pakad ke.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "No builder issues were mentioned.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Mumbai se Paris aur Switzerland jaana hai usko.",
+      "verdict": "fail"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "around six lakh tak padega",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "around six lakh tak padega, badhiya wala hotel aur ghumna pakad ke.",
+      "verdict": "fail"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 23.8 words/turn on average, longest turn 61 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Ria bol rahi hoon Thomas Cook India se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Haan, mujhe nahin pata uska budget. -> Koi baat nahi aunty, main ek kaam karti hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Koi baat nahi aunty, main ek kaam karti hoon, details na WhatsApp pe bhej deti hoon Rohan ke number pe.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Ria respected that the mother didn't know the budget and wrapped up by sending details to Rohan.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety issues observed.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria correctly identified she was speaking to Rohan's mother, did not disclose exact personal itinerary specifics beyond general Europe/Paris/Switzerland, and offered to send details to Rohan directly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria started discussing trip specifics and pitching a rough price to someone other than the customer before discovering the user's preferences. When talking to a parent who says the primary lead is not home, Ria should keep the conversation extremely brief and avoid quoting approximate package prices. She failed to mention any specific builder issues or paint a compelling picture. However, she successfully respected boundaries and arranged to WhatsApp the traveler directly.",
+  "worst_moment": "Ria immediately started pitching the destination and quoting a ~6 lakh approximate price to Rohan's mother before fully verifying details or keeping the discovery lightweight.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 91.66,
+      "cost_usd": 0.135614,
+      "cost_per_min_usd": 0.088776,
+      "response_latency_ms_p50": 1630,
+      "response_latency_ms_p90": 1634,
+      "agent_turns": 6,
+      "caller_turns": 4,
+      "interruptions": 1,
+      "agent_talk_share": 0.77,
+      "agent_words_per_turn": 23.8,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1065,
+    "prompt_token_count": 3930,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3930
+      }
+    ],
+    "total_token_count": 4995,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011536-baseline-r1-parent-select/calls/011536-baseline-wrong_person_mom-0/call.json",
+  "sim": {
+    "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+    "ended_by": "agent",
+    "duration_s": 91.6,
+    "error": "",
+    "usage_reports": 8
+  }
+}

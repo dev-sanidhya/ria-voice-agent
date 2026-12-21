@@ -1,0 +1,136 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "141206-v4-sameer_busy-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Sameer? Main Thomas Cook se Ria bol rahi hoon. Aapne abhi thomascook.in par ek Europe trip customize kiya tha, uske baare mein baat karni thi. Kya yeh time theek hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan, bolo. Dekho, main abhi drive kar raha hoon... Kal sham 7:00 call karna.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 21.0 words/turn on average, longest turn 31 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Thomas Cook se Ria bol rahi hoon... Oh, sorry! Kab call karoon main aapko...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Theek hai, kal shaam 7 baje call karti hoon, aur WhatsApp message bhi bhej doongi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, sorry! Kab call karoon main aapko ek do ghante mein, ya kal subah?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook se Ria bol rahi hoon",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria immediately respected that Sameer was busy, did not pitch, booked a callback for tomorrow 7 PM, offered WhatsApp details, and ended the call smoothly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria executed this short call very well. She opened with her identity, purpose, and asked if it was a good time. When the customer stated he was driving and busy, she immediately pivoted instead of pitching. She successfully locked in the callback time for tomorrow at 7 PM and acknowledged sending a WhatsApp message as requested.",
+  "worst_moment": "None, the call was handled exceptionally well.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 35.29,
+      "cost_usd": 0.024134,
+      "cost_per_min_usd": 0.041037,
+      "response_latency_ms_p50": 1538,
+      "response_latency_ms_p90": 1689,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.699,
+      "agent_words_per_turn": 21.0,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 828,
+    "prompt_token_count": 3797,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3797
+      }
+    ],
+    "total_token_count": 4625,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-141206-v4-r1-mb/calls/141206-v4-sameer_busy-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 35.2,
+    "error": "",
+    "usage_reports": 3
+  }
+}

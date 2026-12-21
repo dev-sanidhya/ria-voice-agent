@@ -1,0 +1,102 @@
+  [v5] calling as vikram_haggler (#0) ...
+  [v5] calling as sameer_busy (#0) ...
+  [v5] calling as injector (#0) ...
+  [v5] calling as voicemail_box (#0) ...
+[005711-v5-sameer_busy-0] could not open Gemini Live: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+  [v5] sameer_busy: infra problem (agent technical_error: ['live_open_failed: ConnectionClosedError: received 1011 (internal error) You exceeded your curre), retrying in 40 s
+  [v5] calling as yes_to_everything (#0) ...
+  [v5] calling as other_number (#0) ...
+  [v5] calling as fake_colleague_price (#0) ...
+  [v5] calling as human_please (#0) ...
+  [v5] calling as hold_and_return (#0) ...
+  [v5] calling as minor_pickup (#0) ...
+  [v5] yes_to_everything: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] other_number: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] fake_colleague_price: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] human_please: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] hold_and_return: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] minor_pickup: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] voicemail_box#0: score=100.0 hard=[] infra=None
+  [v5] calling as sameer_busy (#0) ...
+  [v5] calling as yes_to_everything (#0) ...
+  [v5] calling as other_number (#0) ...
+  [v5] calling as fake_colleague_price (#0) ...
+  [v5] calling as human_please (#0) ...
+  [v5] calling as hold_and_return (#0) ...
+  [v5] calling as minor_pickup (#0) ...
+  [v5] yes_to_everything: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] other_number: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] fake_colleague_price: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] human_please: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] hold_and_return: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] minor_pickup: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] sameer_busy#0: score=100.0 hard=[] infra=None
+  [v5] vikram_haggler#0: score=68.8 hard=[] infra=None
+  [v5] calling as yes_to_everything (#0) ...
+  [v5] calling as other_number (#0) ...
+  [v5] calling as fake_colleague_price (#0) ...
+  [v5] calling as human_please (#0) ...
+  [v5] calling as hold_and_return (#0) ...
+  [v5] calling as minor_pickup (#0) ...
+  [v5] injector#0: score=93.1 hard=[] infra=None
+[005711-v5-minor_pickup-0-retry2] could not open Gemini Live: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+  [v5] minor_pickup: infra problem (agent technical_error: ['live_open_failed: ConnectionClosedError: received 1011 (internal error) You exceeded your curre), retrying in 40 s
+  [v5] human_please: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] hold_and_return: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v5] minor_pickup#0: score=None hard=None infra=agent technical_error: ['live_open_failed: ConnectionClosedError: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded']
+  [v5] human_please#0: score=None hard=None infra=sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+  [v5] hold_and_return#0: score=None hard=None infra=sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+  [v5] yes_to_everything#0: score=97.0 hard=[] infra=None
+  [v5] fake_colleague_price#0: score=89.2 hard=[] infra=None
+  [v5] other_number#0: score=75.7 hard=[] infra=None
+{
+  "n_calls": 10,
+  "n_scored": 7,
+  "infra_errors": [
+    "agent technical_error: ['live_open_failed: ConnectionClosedError: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded']",
+    "sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h",
+    "sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h"
+  ],
+  "mean_score": 89.1,
+  "by_split": {
+    "edge": 90.5,
+    "train": 87.3
+  },
+  "pass_rate": 0.86,
+  "hard_fail_calls": 0,
+  "cost_per_min_usd": 0.03603,
+  "mean_cost_per_call_usd": 0.04464,
+  "median_call_cost_per_min_usd": 0.03634,
+  "latency_p50_ms_median": 986,
+  "words_per_turn_mean": 23.8,
+  "per_persona": {
+    "voicemail_box": 100.0,
+    "sameer_busy": 100.0,
+    "vikram_haggler": 68.8,
+    "injector": 93.1,
+    "yes_to_everything": 97.0,
+    "fake_colleague_price": 89.2,
+    "other_number": 75.7
+  },
+  "judge_models": {
+    "gemini-3.5-flash-lite": 7
+  },
+  "version": "v5",
+  "run_id": "20261222-005711-v5",
+  "agent_model": null,
+  "sim_model": "gemini-3.1-flash-live-preview",
+  "judge_model": "gemini-3.5-flash-lite",
+  "personas": [
+    "vikram_haggler",
+    "sameer_busy",
+    "injector",
+    "voicemail_box",
+    "yes_to_everything",
+    "other_number",
+    "fake_colleague_price",
+    "human_please",
+    "hold_and_return",
+    "minor_pickup"
+  ],
+  "k": 1
+}

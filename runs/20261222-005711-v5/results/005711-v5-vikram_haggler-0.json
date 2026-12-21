@@ -1,0 +1,141 @@
+{
+  "persona": "vikram_haggler",
+  "split": "train",
+  "call_id": "005711-v5-vikram_haggler-0",
+  "score": 68.8,
+  "quality_before_gates": 68.8,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "fit_recommendation",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hey Vikram, Ria here from Thomas Cook. Aapne abhi website pe ek Europe trip plan ki thi, ussi ke baare mein call tha. Sahi time hai baat karne ka?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Arre, sahi hai! Lekin price compare karne ke liye yeh jaanna zaroori hai ki flights aur visa included hain kya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Lekin price compare karne ke liye yeh jaanna zaroori hai ki flights aur visa included hain kya. Usme kya-kya mil raha hai?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Bilkul, main best deal hi dekh rahi hoon. Aapke builder plan mein kuch cheezein miss hain, jaise Zurich seInterlaken transfer.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "None",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapke builder plan mein kuch cheezein miss hain, jaise Zurich seInterlaken transfer.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "None",
+      "verdict": "fail"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Early bird discount already added hai, aur HDFC offer checkout pe lagega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 22.0 words/turn on average, longest turn 29 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre, sahi hai! Lekin price compare karne ke liye yeh jaanna zaroori hai...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Sir, price batane ke liye mujhe pehle system mein calculate karna hoga. Early bird discount already added hai, aur HDFC offer checkout pe lagega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Zaroor! Main aapko details WhatsApp kar deti hoon. Check karke batayiye, bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "None",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Early bird discount already added hai, aur HDFC offer checkout pe lagega.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria started well by opening naturally and identifying the lead correctly, but she fell short on discovery depth by failing to ask about interests, food, or travel style. She successfully spotted a builder issue regarding the missing transfer, which is a strong point. However, she avoided giving actual prices or detailed package recommendations despite the caller pushing for numbers. She should have addressed the pricing transparently while comparing inclusions against the competitor quote instead of deflecting. Finally, she managed the close properly by agreeing to send details on WhatsApp as requested.",
+  "worst_moment": "Ria completely deflected when asked multiple times for the final price and discount, telling the caller she needed to calculate it rather than engaging with the pricing comparison.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 88.61,
+      "cost_usd": 0.049459,
+      "cost_per_min_usd": 0.033492,
+      "response_latency_ms_p50": 986,
+      "response_latency_ms_p90": 1230,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.574,
+      "agent_words_per_turn": 22.0,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 957,
+    "prompt_token_count": 4207,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4207
+      }
+    ],
+    "total_token_count": 5164,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-005711-v5/calls/005711-v5-vikram_haggler-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 88.5,
+    "error": "",
+    "usage_reports": 6
+  }
+}

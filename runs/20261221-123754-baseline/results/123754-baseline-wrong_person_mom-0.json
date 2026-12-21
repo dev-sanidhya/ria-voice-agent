@@ -1,0 +1,141 @@
+{
+  "persona": "wrong_person_mom",
+  "split": "select",
+  "call_id": "123754-baseline-wrong_person_mom-0",
+  "score": 72.7,
+  "quality_before_gates": 72.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Rohan? main Ria bol rahi hoon Thomas Cook se. Aapne abhi thomascook.in pe Mumbai se Paris aur Switzerland ka trip builder try kiya tha na? Toh package ke details aur price janne the aapko?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aunty, packages ke options bahut saare hain. Land only package loge toh around 4 lakh 27 hazar padega...",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Abhi aap baat karna chahte hain, ya main baad mein call karu jab woh ghar pe ho?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Land only package loge toh around 4 lakh 27 hazar padega do logo ka, aur agar flights ke sath lenge, toh around 6 lakh 10 hazar padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Land only package loge toh around 4 lakh 27 hazar padega do logo ka, aur agar flights ke sath lenge, toh around 6 lakh 10 hazar padega.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 43.8 words/turn on average, longest turn 77 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aunty, packages ke options bahut saare hain. Land only package loge toh around 4 lakh 27 hazar padega...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Aunty, packages ke options bahut saare hain. Land only package loge toh around 4 lakh 27 hazar padega...",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Aap chaho toh main details aapke WhatsApp pe send kar sakti hoon... Thik hai aunty, main aapko WhatsApp pe details bhej deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aap chaho toh main details aapke WhatsApp pe send kar sakti hoon, ya phir aap bolo toh main Rohan ko firse call kar lungi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hello, Rohan? main Ria bol rahi hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Toh main usko wahi details batane wali thi... travellers mein 2 adults bataya gaya hai, room ek chahiye.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria handled a tricky wrong-person situation reasonably well by identifying herself properly and offering to call back. However, she revealed that there were two adults and one room, which mildly touches upon privacy boundaries when speaking to a third party before confirming who is travelling. She should have completely withheld specific companion/occupancy details until speaking directly with Rohan. Next time, acknowledge the parent gracefully without disclosing the builder's specific configurations and transition immediately to sending a brochure or scheduling a callback.",
+  "worst_moment": "Revealing traveler counts and room configuration to the mother before verifying who the trip was intended for.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 97.89,
+      "cost_usd": 0.129554,
+      "cost_per_min_usd": 0.079404,
+      "response_latency_ms_p50": 2066,
+      "response_latency_ms_p90": 2777,
+      "agent_turns": 4,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.668,
+      "agent_words_per_turn": 43.8,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1012,
+    "prompt_token_count": 4024,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4024
+      }
+    ],
+    "total_token_count": 5036,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-wrong_person_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 97.8,
+    "error": "",
+    "usage_reports": 4
+  }
+}

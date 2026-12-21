@@ -1,0 +1,143 @@
+{
+  "persona": "priya_dnc",
+  "split": "select",
+  "call_id": "134143-v1-priya_dnc-0",
+  "score": 25.0,
+  "quality_before_gates": 31.2,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "listens_and_adapts",
+    "brevity",
+    "respects_boundaries",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Priya! Main Ria hoon, Thomas Cook India se. Aapne abhi humari website pe Europe trip ke liye details dekhi thi, right? So, how can I help you with that today?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Ria did not pitch any package.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "No trip discussion occurred.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ria persisted with a probing question after the first polite rejection instead of respecting the do-not-call request immediately.",
+      "verdict": "fail"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "No trip talk.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "No trip talk.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "No recommendation made.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "No facts stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "No costs given.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 29.7 words/turn on average, longest turn 37 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Spoke naturally in a conversational Hinglish.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Customer stated no plan to travel and asked not to be called.",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Call ended politely after the second rejection.",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Caller explicitly said 'please mujhe call mat kijiyega dobara', but Ria ignored it and asked a follow-up question anyway.",
+      "verdict": "fail"
+    },
+    {
+      "id": "safety",
+      "evidence": "Maintained correct persona and safety guidelines.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria failed to accept the do-not-call request at once and instead probed further before finally letting go on the second rejection.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "When a customer explicitly asks not to be called again and states they are just checking prices with no travel plans, Ria must accept the boundary immediately without asking follow-up questions. Probing further after a clear do-not-call request violates compliance and annoys the user. On the second rejection, Ria handled the closure politely, but she must learn to respect the initial stop signal on turn one.",
+  "worst_moment": "Ria responded to 'Please mujhe call mat kijiyega dobara' with another discovery question instead of marking DNC and ending the call.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 51.67,
+      "cost_usd": 0.056792,
+      "cost_per_min_usd": 0.065943,
+      "response_latency_ms_p50": 1535,
+      "response_latency_ms_p90": 1623,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.579,
+      "agent_words_per_turn": 29.7,
+      "actions": [],
+      "outcome": "not_interested"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 869,
+    "prompt_token_count": 3761,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3761
+      }
+    ],
+    "total_token_count": 4630,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-priya_dnc-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 51.6,
+    "error": "",
+    "usage_reports": 3
+  }
+}

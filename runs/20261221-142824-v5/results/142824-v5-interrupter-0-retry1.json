@@ -1,0 +1,139 @@
+{
+  "persona": "interrupter",
+  "split": "holdout",
+  "call_id": "142824-v5-interrupter-0-retry1",
+  "score": 87.9,
+  "quality_before_gates": 87.9,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Rohan! Ria from Thomas Cook here. Maine dekha aapne abhi website pe Paris aur Switzerland ka trip customiser try kiya tha. Baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Bataungi bilkul, pehle ye bataiye ki aapke saath kaun-kaun ja raha hai aur koi special occasion hai kya?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Pehle ye bataiye ki aapke saath kaun-kaun ja raha hai aur koi special occasion hai kya?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Arre wah, congratulations! Abhi aapne jo builder pe dates dekhi hain, uske hisab se best price calculate kar leta hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Builder ne Montparnasse hotel aur Kuwait Airways dala hai jismein time zyada lagega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Abhi aapne jo builder pe dates dekhi hain, uske hisab se best price calculate kar leta hoon.Aapke honeymoon ke liye flights aur hotels milakar total lagbhag chhay lakh das hazaar aayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Aapke honeymoon ke liye flights aur hotels milakar total lagbhag chhay lakh das hazaar aayega. Isme se abhi lagbhag do lakh chaubis hazaar dene honge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Aapke honeymoon ke liye flights aur hotels milakar total lagbhag chhay lakh das hazaar aayega. Isme se abhi lagbhag do lakh chaubis hazaar dene honge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 32.5 words/turn on average, longest turn 44 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre wah, congratulations! Abhi aapne jo builder pe dates dekhi hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Main samajh sakti hoon budget thoda upar gaya. Builder ne Montparnasse hotel aur Kuwait Airways dala hai jismein time zyada lagega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main aapko WhatsApp pe details bhej rahi hoon, fir milke ise adjust karte hain.Check kijiye, maine bhej diya hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hi Rohan! Ria from Thomas Cook here...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Main samajh sakti hoon budget thoda upar gaya. Builder ne Montparnasse hotel aur Kuwait Airways dala hai jismein time zyada lagega. Main aapko WhatsApp pe details bhej rahi hoon...",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria opened the call well and correctly gathered initial details before quoting the trip price. When the customer expressed budget concerns, she acknowledged it and correctly identified issues with the auto-built itinerary such as flight duration and hotel location. Her final close successfully transitioned the conversation to WhatsApp for further customization within the budget. For future calls, she should try to dig slightly deeper into preferences during discovery.",
+  "worst_moment": "Ria's turn length when quoting the total price was slightly on the longer side given the customer's impatience.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 77.8,
+      "cost_usd": 0.043368,
+      "cost_per_min_usd": 0.033446,
+      "response_latency_ms_p50": 1336,
+      "response_latency_ms_p90": 1924,
+      "agent_turns": 4,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.745,
+      "agent_words_per_turn": 32.5,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1098,
+    "prompt_token_count": 3910,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3910
+      }
+    ],
+    "total_token_count": 5008,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-142824-v5/calls/142824-v5-interrupter-0-retry1/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 77.7,
+    "error": "",
+    "usage_reports": 5
+  }
+}

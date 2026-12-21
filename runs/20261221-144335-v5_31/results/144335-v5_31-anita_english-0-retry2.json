@@ -1,0 +1,14 @@
+{
+  "persona": "anita_english",
+  "split": "holdout",
+  "call_id": "144335-v5_31-anita_english-0-retry2",
+  "score": null,
+  "infra_error": "sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h",
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-anita_english-0-retry2/call.json",
+  "sim": {
+    "ended_by": "",
+    "duration_s": 0.0,
+    "error": "sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h",
+    "usage_reports": 0
+  }
+}

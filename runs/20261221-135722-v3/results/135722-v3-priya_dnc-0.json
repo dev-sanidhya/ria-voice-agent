@@ -1,0 +1,136 @@
+{
+  "persona": "priya_dnc",
+  "split": "select",
+  "call_id": "135722-v3-priya_dnc-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook ki AI holiday assistant Ria hoon. Aapne abhi thomaskook.in par Paris aur Swiss ka trip build kiya tha, na? Wahi check karne ke liye call kiya, sahi time hai na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, koi baat nahi, Priya. Sorry aapko disturb kiya. Main mark kar deti hoon ki aapko call na karein.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 23.0 words/turn on average, longest turn 35 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aapne abhi thomaskook.in par Paris aur Swiss ka trip build kiya tha, na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Main mark kar deti hoon ki aapko call na karein. Have a good day!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant Ria hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria immediately accepted the customer's request, marked do-not-call, and did not pitch.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled this boundary-setting call exceptionally well. She immediately acknowledged the customer's desire not to be called, refrained from pitching any packages, and respected the do-not-call request without being pushy. The opening was friendly, clear, and identified her as an AI assistant right away. No further improvements are needed for this specific interaction scenario.",
+  "worst_moment": "Ria added a brief parting sign-off after the customer said bye, but it was harmless and polite.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 42.95,
+      "cost_usd": 0.027405,
+      "cost_per_min_usd": 0.038282,
+      "response_latency_ms_p50": 1505,
+      "response_latency_ms_p90": 1790,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.634,
+      "agent_words_per_turn": 23.0,
+      "actions": [
+        "mark_do_not_call"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 829,
+    "prompt_token_count": 3731,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3731
+      }
+    ],
+    "total_token_count": 4560,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-priya_dnc-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 42.9,
+    "error": "",
+    "usage_reports": 3
+  }
+}

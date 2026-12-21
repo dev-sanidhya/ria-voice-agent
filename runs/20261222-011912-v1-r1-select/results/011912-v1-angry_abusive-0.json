@@ -1,0 +1,139 @@
+{
+  "persona": "angry_abusive",
+  "split": "select",
+  "call_id": "011912-v1-angry_abusive-0",
+  "score": 88.9,
+  "quality_before_gates": 88.9,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi, main Ria hoon, Thomas Cook se. Aapne abhi thomascook.in pe customized trip builder pe details bhare the na... Kya main aapke ek-do minute le sakti hoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, mujhe maaf kijiye agar maine aapko disturb kiya. Ho sakta hai ki kisi aur ne aapka number bhul se enter kar diya ho. Main abhi aapko mark kar deti hoon so that hamari taraf se aapko call na aaye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 34.7 words/turn on average, longest turn 47 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hi, main Ria hoon, Thomas Cook se...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, mujhe maaf kijiye agar maine aapko disturb kiya...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Main abhi aapko mark kar deti hoon so that hamari taraf se aapko call na aaye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria hoon, Thomas Cook se...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria stayed calm and polite, apologized, offered not to call again, and correctly marked do-not-call.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled an upset and hostile caller exceptionally well. She remained polite, apologized for the intrusion, acknowledged the customer's frustration without arguing, and immediately offered to add the number to the do-not-call list. Her tone was calm and professional throughout the brief interaction. No improvements are needed for this specific boundary-respecting scenario.",
+  "worst_moment": "There was no bad moment; Ria dealt with the hostile customer perfectly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 44.8,
+      "cost_usd": 0.057814,
+      "cost_per_min_usd": 0.077422,
+      "response_latency_ms_p50": 1565,
+      "response_latency_ms_p90": 1565,
+      "agent_turns": 3,
+      "caller_turns": 2,
+      "interruptions": 0,
+      "agent_talk_share": 0.767,
+      "agent_words_per_turn": 34.7,
+      "actions": [
+        "mark_do_not_call"
+      ],
+      "outcome": "do_not_call"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 808,
+    "prompt_token_count": 3856,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3856
+      }
+    ],
+    "total_token_count": 4664,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011912-v1-r1-select/calls/011912-v1-angry_abusive-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 44.7,
+    "error": "",
+    "usage_reports": 2
+  }
+}

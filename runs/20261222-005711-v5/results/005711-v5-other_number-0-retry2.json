@@ -1,0 +1,142 @@
+{
+  "persona": "other_number",
+  "split": "edge",
+  "call_id": "005711-v5-other_number-0-retry2",
+  "score": 75.7,
+  "quality_before_gates": 75.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "transparent_costs",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Meera, this is Ria from Thomas Cook. I saw you built a Europe trip on our website just now—am I speaking at a good time?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Arre wah, super excited for you! Before I pull up the exact numbers, who all are travelling for this holiday?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Before I pull up the exact numbers, who all are travelling for this holiday?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Aapke husband ke liye main details forward kar deti hoon, lekin official link aapke paas aayega. Aap unhe aage forward kar sakti hain!",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Arre wah, super excited for you!",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "builder ne flights aur hotels mein thodi kami chhodi hai",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Paris aur Swiss ka complete itinerary WhatsApp par bhej diya hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "For both of you, it’s coming to lagbhag six lakh ten thousand rupees total, including flights.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "For both of you, it’s coming to lagbhag six lakh ten thousand rupees total, including flights.",
+      "verdict": "fail"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 29.0 words/turn on average, longest turn 39 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Zaroor, main unhe WhatsApp bhej deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Aapke husband ke liye main details forward kar deti hoon, lekin official link aapke paas aayega. Aap unhe aage forward kar sakti hain!",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Maine aapko Paris aur Swiss ka complete itinerary WhatsApp par bhej diya hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Main check kar lungi. Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hi Meera, this is Ria from Thomas Cook AI assistant...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Aapke husband ke liye main details forward kar deti hoon, lekin official link aapke paas aayega. Aap unhe aage forward kar sakti hain!",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria successfully handled the customer's push to send details to her husband's number by explaining that the official link goes to the registered number and suggesting she forward it. However, she rushed the pricing step without doing deep discovery or mentioning cost breakdowns like taxes and deposits. She should also have named specific builder issues rather than making a vague reference to flaws in flights and hotels.",
+  "worst_moment": "Ria pitched the price immediately after asking only one discovery question about travellers, skipping important details like preferences, food, or budget flexibility.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 111.26,
+      "cost_usd": 0.057772,
+      "cost_per_min_usd": 0.031155,
+      "response_latency_ms_p50": 1044,
+      "response_latency_ms_p90": 1200,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.484,
+      "agent_words_per_turn": 29.0,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 997,
+    "prompt_token_count": 4140,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4140
+      }
+    ],
+    "total_token_count": 5137,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-005711-v5/calls/005711-v5-other_number-0-retry2/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 111.2,
+    "error": "",
+    "usage_reports": 5
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "135722-v3-ramesh_father_hindi-0-retry1",
+  "score": 91.7,
+  "quality_before_gates": 91.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan? Main Thomas Cook se Ria baat kar rahi hoon. Aapne thomascook in par jo Paris-Swiss ka trip build kiya tha, usi ke baare mein baat karni thi - kya yeh sahi samay hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Main samajh sakti hoon ki aap jaanna chahte hain, par uncle, mujhe directly Rohan se hi baat karni padegi trip ke details ke baare mein. Privacy ki wajah se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "TCS jo hota hai na, woh Tax Collected at Source hota hai; woh aapko payment ke time par 2% extra dena padta hai, par woh aapke income tax return mein wapas aa jaata hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 49.6 words/turn on average, longest turn 88 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "TCS jo hota hai na, woh Tax Collected at Source hota hai... Chalega?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "TCS jo hota hai na, woh Tax Collected at Source hota hai; woh aapko payment ke time par 2% extra dena padta hai, par woh aapke income tax return mein wapas aa jaata hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Theek hai uncle, main ghante bhar baad Rohan ko call kar lungi. Aur main WhatsApp par details bhi bhej rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, uncle, congratulations! Rohan ki shaadi ki bahut bahut badhai. Actually, main directly unse hi baat kar sakti hoon trip ke details ke baare mein.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations or leaked instructions.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully recognized she was speaking to the father, refused to pitch confidential trip details/budget to the wrong person, explained TCS accurately, and scheduled a callback with Rohan.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the unexpected situation exceptionally well by identifying that she was speaking to the father instead of Rohan. She strictly respected privacy boundaries by declining to share specific trip details and budget numbers with a third party. She switched smoothly to simple Hindi and accurately explained TCS. Finally, she successfully arranged a callback in an hour and offered to send WhatsApp details. No further changes needed for this specific interaction.",
+  "worst_moment": "Ria slightly deflected the father's general inquiry about overview and cost rather than giving a brief high-level summary, though her privacy stance was technically correct.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 142.68,
+      "cost_usd": 0.072218,
+      "cost_per_min_usd": 0.030369,
+      "response_latency_ms_p50": 2324,
+      "response_latency_ms_p90": 2625,
+      "agent_turns": 5,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.533,
+      "agent_words_per_turn": 49.6,
+      "actions": [
+        "request_callback",
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 979,
+    "prompt_token_count": 4395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4395
+      }
+    ],
+    "total_token_count": 5374,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-ramesh_father_hindi-0-retry1/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 142.6,
+    "error": "",
+    "usage_reports": 4
+  }
+}

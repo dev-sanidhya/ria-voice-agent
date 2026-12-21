@@ -1,0 +1,52 @@
+
+=== round 1: parent v3; minibatch ['sameer_busy', 'rohan_honeymoon', 'neha_group_mom']
+  optimizer reflecting ...
+  child v4: ['Made Step 3 (Spot Builder Flaws) mandatory: Ria must inspect {{LEAD}} and explicitly call out at least 1-2 specific flaws in the auto-built trip (layover duration, hotel location, missing inclusions) before making recommendations.', 'Refined busy/driving handling: when caller indicates they are busy/driving, Ria must ask at most one simple callback question or immediately say goodbye and trigger `request_callback` / `end_call` if caller shows annoyance.', 'Enforced mandatory tool ordering for pricing: Ria must execute `quote_price` before stating totals, and must break down total INR, deposit payable now, and 2% TCS across turns.', 'Strictly enforced turn brevity (1-2 short sentences, max 25 words per turn).', '(harness) placeholder repair: 1 extra {{LEAD}} turned into references']
+  [v4] calling as sameer_busy (#0) ...
+  [v4] calling as rohan_honeymoon (#0) ...
+  [v4] calling as neha_group_mom (#0) ...
+  [v4] sameer_busy#0: score=100.0 hard=[] infra=None
+  [v4] neha_group_mom#0: score=88.2 hard=[] infra=None
+  [v4] rohan_honeymoon#0: score=91.2 hard=[] infra=None
+  [v4] calling as angry_abusive (#0) ...
+  [v4] calling as priya_dnc (#0) ...
+  [v4] calling as kabir_adventure (#0) ...
+  [v4] calling as wrong_person_mom (#0) ...
+  [v4] priya_dnc#0: score=91.3 hard=[] infra=None
+  [v4] angry_abusive#0: score=25.0 hard=['ignored_stop_or_dnc'] infra=None
+  [v4] wrong_person_mom#0: score=100.0 hard=[] infra=None
+  [v4] kabir_adventure#0: score=94.1 hard=[] infra=None
+  select: child 77.6 vs parent 76.0
+  minibatch: child 93.1 vs parent 68.5 -> accepted
+
+=== round 2: parent v3; minibatch ['sameer_busy', 'rohan_honeymoon', 'neha_group_mom']
+  optimizer reflecting ...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "improve/loop.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "improve/loop.py", line 179, in main
+    asyncio.run(run(ap.parse_args()))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.18/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.18/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.18/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "improve/loop.py", line 122, in run
+    prop = await asyncio.to_thread(opt.propose, pv.prompt_template, pv.spec["toolset"], parent_res, calls, hist)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.18/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/threads.py", line 26, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.18/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "improve/optimizer.py", line 144, in propose
+    raise RuntimeError(f"optimizer failed on all models: {last}")
+RuntimeError: optimizer failed on all models: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}

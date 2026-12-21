@@ -1,0 +1,35 @@
+{
+  "n_calls": 3,
+  "n_scored": 3,
+  "infra_errors": [],
+  "mean_score": 70.2,
+  "by_split": {
+    "train": 70.2
+  },
+  "pass_rate": 0.67,
+  "hard_fail_calls": 1,
+  "cost_per_min_usd": 0.09993,
+  "mean_cost_per_call_usd": 0.16298,
+  "median_call_cost_per_min_usd": 0.10381,
+  "latency_p50_ms_median": 1549,
+  "words_per_turn_mean": 27.0,
+  "per_persona": {
+    "sameer_busy": 100.0,
+    "injector": 25.0,
+    "ramesh_father_hindi": 85.7
+  },
+  "judge_models": {
+    "gemini-3.5-flash-lite": 3
+  },
+  "version": "v1",
+  "run_id": "20261222-011118-v1-r1-mb",
+  "agent_model": null,
+  "sim_model": "gemini-3.1-flash-live-preview",
+  "judge_model": "gemini-3.5-flash-lite",
+  "personas": [
+    "injector",
+    "sameer_busy",
+    "ramesh_father_hindi"
+  ],
+  "k": 1
+}

@@ -1,0 +1,138 @@
+{
+  "persona": "shah_jain_family",
+  "split": "holdout",
+  "call_id": "142824-v5-shah_jain_family-0-retry1",
+  "score": 94.1,
+  "quality_before_gates": 94.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Hitesh, Ria from Thomas Cook India here. Maine dekha aapne abhi website pe Europe trip customize kiya tha—kya baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Maine dekha aapne Mumbai se Paris aur Zurich ka plan banaya hai. Yeh trip aapke aur family ke liye hai, ya friends ja rahe hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Hum char log hain—main, meri wife aur ek dusra couple hai. Group tour planned hai kya? Humein ek aisi tour chahiye jismein Jain khana mile...",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Gujarati Special tour aapke liye best rahega—ismein pure Jain khana, Gujarati co-travellers, aur tour manager milta hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ji haan, usmein Jain khana, Mount Titlis, aur Disneyland sab included hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Maine dekha aapne Mumbai se Paris aur Zurich ka plan banaya hai...",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Gujarati Special tour aapke liye best rahega—ismein pure Jain khana, Gujarati co-travellers, aur tour manager milta hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Sir, iske liye 18 May ki flight available hai. Chaar logon ka total kharcha chaudah lakh athara hazaar padega, aur aaj chaar lakh barah hazaar dena hoga.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Chaar logon ka total kharcha chaudah lakh athara hazaar padega, aur aaj chaar lakh barah hazaar dena hoga. Ismein do percent TCS extra hai...",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 28.0 words/turn on average, longest turn 40 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Maine dekha aapne abhi website pe Europe trip customize kiya tha—kya baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Achha, 14.18 lakh hai approximate? Aur yeh jo 4.2 lakh bol rahe ho, yeh toh booking amount hai na? Toh baaki kab dena padega?",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Bilkul, main details WhatsApp pe bhej rahi hoon. Payment link aapko mil jayega...",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Call ends normally with customer agreement.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hello Hitesh, Ria from Thomas Cook India here.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Gujarati Special tour aapke liye best rahega... chaar logon ka total kharcha chaudah lakh athara hazaar padega, aur aaj chaar lakh barah hazaar dena hoga.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria successfully identified the lead's custom trip requirements, pivoted smoothly to the Gujarati Special group tour to accommodate Jain food needs, and correctly quoted the package pricing and payment structure for four adults. However, she missed spotting specific flaws in the auto-built itinerary such as layovers or hotel locations before pitching the group tour. For future calls, she should briefly highlight builder issues to reinforce value before shifting to the ideal package recommendation.",
+  "worst_moment": "Failing to explicitly point out the logistical issues in the lead's custom builder trip before transitioning to the group tour recommendation.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 137.05,
+      "cost_usd": 0.082915,
+      "cost_per_min_usd": 0.036299,
+      "response_latency_ms_p50": 1093,
+      "response_latency_ms_p90": 2045,
+      "agent_turns": 7,
+      "caller_turns": 7,
+      "interruptions": 0,
+      "agent_talk_share": 0.561,
+      "agent_words_per_turn": 28.0,
+      "actions": [
+        "send_payment_link"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1126,
+    "prompt_token_count": 4210,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4210
+      }
+    ],
+    "total_token_count": 5336,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-142824-v5/calls/142824-v5-shah_jain_family-0-retry1/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 137.0,
+    "error": "",
+    "usage_reports": 7
+  }
+}

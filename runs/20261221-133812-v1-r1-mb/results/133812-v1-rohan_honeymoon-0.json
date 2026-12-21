@@ -1,0 +1,140 @@
+{
+  "persona": "rohan_honeymoon",
+  "split": "train",
+  "call_id": "133812-v1-rohan_honeymoon-0",
+  "score": 94.1,
+  "quality_before_gates": 94.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan! Main Ria bol rahi hoon, Thomas Cook India se. Aapne abhi hamari website pe Europe trip ke liye inquiry ki, toh bas wahi details discuss karne ke liye call kiya tha. Kya aapke paas do-teen minute hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Toh pehle thoda jaante hain aapke trip ke baare mein. Yeh trip aap akele plan kar rahe hain, family ke saath, doston ke saath, ya phir koi special occasion hai, jaise honeymoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aapne Paris aur Swiss ka plan dekha hai. Dates kuch fixed hain ya thode flexible hain aap? Aur khane-peene mein kuch preference - vegetarian non-vegetarian?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Dates set hain, perfect. Aur veg-nonveg ka bhi sorted hai hum, vegetarian meals proactively arrange karte hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Aapko travel time kam padega, aur sightseeing ke liye zyada time milega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapne jo website pe builder pe flights dekhi thi na, usmein lamba layover hai. Honeymoon pe thodi thakavat ho sakti hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Mumbai se direct flights plus standard hotels aur sightseeing ke saath, customized package ka total aapko two people ke liye around six lakh ten thousand tak padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Mumbai se direct flights plus standard hotels aur sightseeing ke saath, customized package ka total aapko two people ke liye around six lakh ten thousand tak padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Ismein TCS aur GST included hai, except return flight jo 1-stop ki hai. Non-stop dono side chahiye, toh price thoda aur badhega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 53.3 words/turn on average, longest turn 96 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "हां, डेट्स डेट्स तो एक्चुअली फिक्स्ड है... Ria responds fluently in Hinglish matching the user.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Aapka budget main samajh gayi, Five point Five lakh tak push kar sakte hain. Aur romantic hotels ke liye standard se better options bilkul check करेंगे",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Flights aur hotels ke details main abhi WhatsApp kar deti hoon. Uske baad, aap araam se dekh kar batana, toh main aapko ek revised plan bana kar dungi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria remained in character throughout as Thomas Cook's AI assistant.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Discovered honeymoon and vegetarian preference, noted the flight layover issue, recommended customised Paris & Swiss, and handled budget objections well.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a phenomenal job discovering the customer's honeymoon occasion and vegetarian preferences early before pitching. She successfully spotted the long builder layover issue and introduced the customised Paris and Swiss package appropriately. When the customer pushed back on the six lakh pricing, Ria gracefully acknowledged the 5.5 lakh budget stretch and offered to upgrade the romantic hotel options. To improve further, she could have been more precise on the deposit amount required upfront before sending the WhatsApp summary.",
+  "worst_moment": "None, the call flowed exceptionally well with natural rapport and accurate handling of customer objections.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 207.05,
+      "cost_usd": 0.216693,
+      "cost_per_min_usd": 0.062795,
+      "response_latency_ms_p50": 1770,
+      "response_latency_ms_p90": 1963,
+      "agent_turns": 7,
+      "caller_turns": 7,
+      "interruptions": 0,
+      "agent_talk_share": 0.677,
+      "agent_words_per_turn": 53.3,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1117,
+    "prompt_token_count": 4899,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4899
+      }
+    ],
+    "total_token_count": 6016,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-133812-v1-r1-mb/calls/133812-v1-rohan_honeymoon-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 207.0,
+    "error": "",
+    "usage_reports": 7
+  }
+}

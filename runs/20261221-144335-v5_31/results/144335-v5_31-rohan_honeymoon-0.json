@@ -1,0 +1,142 @@
+{
+  "persona": "rohan_honeymoon",
+  "split": "train",
+  "call_id": "144335-v5_31-rohan_honeymoon-0",
+  "score": 79.4,
+  "quality_before_gates": 79.4,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_before_pitch",
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook ki AI holiday assistant Ria bol rahi hoon. Abhi aapne thomascook.in par ek trip build kiya tha, Paris aur Swiss ka. Kya aap free hain do minute ke liye baat karne ke liye?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Arre plan toh mast hai, 3 nights Paris aur 4 nights Interlaken. Par mujhe itinerary mein kuch problems dikh rahi hain... Pehle yeh batao, aap specific dates pe jaana chahte ho ya slightly flexible ho?",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Pehle yeh batao, aap specific dates pe jaana chahte ho ya slightly flexible ho?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Rohan, customized package ka total cost approximately lagbhag 6 lakh 10 hazaar padega flights ke saath...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Main central hotel le sakte hain, taaki aapko ghoomne-phirne mein aasani ho.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Jaise, ek toh flight thodi lambi hai layover ke saath, aur Paris mein hotel ka location kuch khaas nahi hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Rohan, customized package ka total cost approximately lagbhag 6 lakh 10 hazaar padega flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "customized package ka total cost approximately lagbhag 6 lakh 10 hazaar padega flights ke saath. Abhi aapko around 2 lakh 24 hazaar pay karne padenge booking deposit ke liye, aur approximately 12 hazaar TCS alag jayega",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Abhi aapko around 2 lakh 24 hazaar pay karne padenge booking deposit ke liye, aur approximately 12 hazaar TCS alag jayega, jo baad mein aapko tax return mein mil jayega. Visa process mein hum aapki puri madad karenge... par uski fees aapko alag pay karni padegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 54.3 words/turn on average, longest turn 77 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre plan toh mast hai, 3 nights Paris aur 4 nights Interlaken.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Rohan, price main central hotel aur nonstop flights ki vajah se thoda zyada hai. Agar aap budget tight karna chahte hain, toh hum group tour try kar सकते हैं...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main details bhej rahi hoon, check karo aur batao. Bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant Ria bol rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Oh, congratulations Rohan! Honeymoon ke liye toh definitely customized hi better hai. Budget balance karne ke liye, hum hotels thode Paris mein bahar ki taraf le sakte hain...",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a great job handling the booking inquiry, spotting builder issues like the long layover and poor hotel location, and quoting accurate costs including the TCS and deposit. However, she pitched the package and mentioned prices before fully completing discovery about the customer's occasion and preferences. When the customer objected to the price, she initially pushed a group tour despite it being a honeymoon, though she course-corrected well once the customer rejected it. For future calls, Ria should ensure proper discovery is done before quoting prices, and avoid recommending group tours for honeymooners.",
+  "worst_moment": "Ria suggested a group tour after the customer already pushed back on budget, forgetting that he mentioned it was a honeymoon and they wouldn't want a big group tour.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 198.18,
+      "cost_usd": 0.139668,
+      "cost_per_min_usd": 0.042286,
+      "response_latency_ms_p50": 1959,
+      "response_latency_ms_p90": 3379,
+      "agent_turns": 7,
+      "caller_turns": 7,
+      "interruptions": 0,
+      "agent_talk_share": 0.62,
+      "agent_words_per_turn": 54.3,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1190,
+    "prompt_token_count": 5011,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 5011
+      }
+    ],
+    "total_token_count": 6201,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-rohan_honeymoon-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 198.1,
+    "error": "",
+    "usage_reports": 7
+  }
+}

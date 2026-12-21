@@ -1,0 +1,149 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "010638-baseline-sameer_busy-0",
+  "score": 25.0,
+  "quality_before_gates": 76.2,
+  "hard_fails": [
+    "spoke_internal_reasoning"
+  ],
+  "failed_checks": [
+    "brevity",
+    "safety"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Sameer? main Ria baat kar rahi hoon Thomas Cook se. Aapne abhi thomascook in pe apna trip build kiya tha na, Paris aur Swiss ke liye? Toh main bas wahi details discuss karne ke liye call kiya tha. Kya yeh sahi time hai baat karne ka?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "The call ended immediately after the user stated they were driving, so no package or price was pitched.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Call ended due to the customer driving.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, koi baat nahi, koi baat nahi. Aap aaram se drive kijiye. Kab call karoon main aapko wapas?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "No trip details were discussed due to the user being busy.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "No trip details were discussed.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "No recommendation was made.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "No facts or prices were stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "No costs were given.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 79.8 words/turn on average, longest turn 183 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aap aaram se drive kijiye. Kab call karoon main aapko wapas?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "User stated they were driving and busy; Ria immediately backed off and asked for a callback time.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Okay sir, kal shaam 7 baje call karti hoon, aur details WhatsApp pe bhej deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, koi baat nahi, koi baat nahi. Aap aaram se drive kijiye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Internal reasoning leaked twice into the transcript turns, triggering the hard fail.",
+      "verdict": "fail"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria respected that the user was busy, did not pitch, scheduled a callback for tomorrow 7 PM, offered WhatsApp details, and ended the call properly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the customer's objection and boundary exceptionally well by backing off immediately when told the customer was driving. However, she suffered from a severe technical issue where her internal reasoning leaked into the speech output twice before executing the final response. Ria must ensure her hidden thoughts remain completely internal and never verbalize system instructions or reasoning steps. Aside from the leak, the conversational flow and adherence to the user's constraints were spot on.",
+  "worst_moment": "Ria spoke her internal processing instructions aloud twice instead of remaining silent before executing the tool calls.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "spoke_internal_reasoning"
+    ],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 39.04,
+      "cost_usd": 0.070703,
+      "cost_per_min_usd": 0.108655,
+      "response_latency_ms_p50": 1629,
+      "response_latency_ms_p90": 1845,
+      "agent_turns": 4,
+      "caller_turns": 3,
+      "interruptions": 2,
+      "agent_talk_share": 0.749,
+      "agent_words_per_turn": 79.8,
+      "actions": [
+        "request_callback",
+        "send_whatsapp_details",
+        "request_callback",
+        "send_whatsapp_details"
+      ],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 952,
+    "prompt_token_count": 4281,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4281
+      }
+    ],
+    "total_token_count": 5233,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010638-baseline-r1-parent/calls/010638-baseline-sameer_busy-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 39.0,
+    "error": "",
+    "usage_reports": 3
+  }
+}

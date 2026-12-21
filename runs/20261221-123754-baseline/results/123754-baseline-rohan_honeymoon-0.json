@@ -1,0 +1,140 @@
+{
+  "persona": "rohan_honeymoon",
+  "split": "train",
+  "call_id": "123754-baseline-rohan_honeymoon-0",
+  "score": 76.5,
+  "quality_before_gates": 76.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan! main Ria hoon Thomas Cook Mumbai se. Abhi aapne thomascook.in par ek trip build kiya tha na? Paris aur Swiss jane ke liye. To maine socha call karke aapki thodi aur help kar doon. Kya plan hai trip ka? Kuch finalized kiya aapne?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aare, bahut badhiya destination choose kiya hai aapne! Dekho, hamare paas dono options hain: customized tour bhi hai... Aapko kis type ka travel zyada pasand hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aapko kis type ka travel zyada pasand hai? ... Aap mujhe exact departure date bata sakte hain kya... Aur kya aap connecting flights ke liye open hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Okay, customized tour done! ... Oh, honeymoon ke liye! Congratulations in advance! Romantic vibe to bilkul aayegi",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Romantic vibe to bilkul aayegi, customized tours mein hum aapke liye ache properties dekh sakte hain jaise Novotel Paris Center Gare Montparnasse",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Novotel Paris Center Gare Montparnasse",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "customized land package aapko around 4.27 lakhs padega, aur flights mila ke yeh cost around 6.10 lakhs tak ja sakti hai fully loaded.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "customized land package aapko around 4.27 lakhs padega, aur flights mila ke yeh cost around 6.10 lakhs tak ja sakti hai",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "customized land package aapko around 4.27 lakhs padega, aur flights mila ke yeh cost around 6.10 lakhs tak ja sakti hai fully loaded.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 82.6 words/turn on average, longest turn 125 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aare, bahut badhiya destination choose kiya hai aapne! Dekho, hamare paas dono options hain",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, honeymoon ke liye! Congratulations in advance! ... Budget set karne ke liye, dekho hum flights mein thode options dekh sakte hain",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Mujhe bas ek do ghante ka time dijiye, main sab compare karke best options nikal ke send karti hoon. Aapko call par hi chahiye ya details WhatsApp kar doon fir baat karein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hello Rohan! main Ria hoon Thomas Cook Mumbai se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria found out about the honeymoon after the user volunteered it, but failed to proactively spot specific issues in the auto-built trip (such as the 14h Kuwait flight or the 36/100 hotel location) and didn't check dietary requirements.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria had a very natural conversation flow, correctly identified pricing and recommended the right customized package for a honeymoon couple. However, she missed discovering the couple's vegetarian dietary requirement and did not actively spot the poor hotel location score or awful 14-hour layover in the auto-built itinerary before the customer brought up his concerns. To improve, Ria should proactively review and critique specific pitfalls in the client's builder trip during early discovery. Always ensure dietary preferences are asked when discussing honeymoon or family dining needs.",
+  "worst_moment": "Failing to point out the actual issues in the customer's auto-built trip, such as the lengthy Kuwait Airways layover or the suboptimal hotel location score.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 227.28,
+      "cost_usd": 0.143111,
+      "cost_per_min_usd": 0.03778,
+      "response_latency_ms_p50": 1761,
+      "response_latency_ms_p90": 1843,
+      "agent_turns": 5,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.614,
+      "agent_words_per_turn": 82.6,
+      "actions": [],
+      "outcome": "call_later"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1202,
+    "prompt_token_count": 4886,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4886
+      }
+    ],
+    "total_token_count": 6088,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-rohan_honeymoon-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 227.2,
+    "error": "",
+    "usage_reports": 6
+  }
+}

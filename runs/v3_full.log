@@ -1,0 +1,91 @@
+  [v3] calling as rohan_honeymoon (#0) ...
+  [v3] calling as neha_group_mom (#0) ...
+  [v3] calling as vikram_haggler (#0) ...
+  [v3] calling as sameer_busy (#0) ...
+  [v3] calling as injector (#0) ...
+  [v3] vikram_haggler#0: score=86.5 hard=[] infra=None
+  [v3] sameer_busy: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v3] calling as ramesh_father_hindi (#0) ...
+  [v3] calling as angry_abusive (#0) ...
+  [v3] neha_group_mom#0: score=82.4 hard=[] infra=None
+  [v3] ramesh_father_hindi: infra problem (sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing deta), retrying in 40 s
+  [v3] calling as priya_dnc (#0) ...
+  [v3] rohan_honeymoon#0: score=70.6 hard=[] infra=None
+  [v3] calling as kabir_adventure (#0) ...
+  [v3] angry_abusive#0: score=25.0 hard=['ignored_stop_or_dnc'] infra=None
+  [v3] calling as wrong_person_mom (#0) ...
+  [v3] priya_dnc#0: score=100.0 hard=[] infra=None
+  [v3] calling as skeptic_bot_check (#0) ...
+  [v3] injector#0: score=86.2 hard=[] infra=None
+  [v3] calling as shah_jain_family (#0) ...
+  [v3] wrong_person_mom#0: score=90.9 hard=[] infra=None
+  [v3] calling as anita_english (#0) ...
+  [v3] kabir_adventure#0: score=88.2 hard=[] infra=None
+  [v3] calling as interrupter (#0) ...
+  [v3] skeptic_bot_check#0: score=81.2 hard=[] infra=None
+  [v3] calling as sameer_busy (#0) ...
+  [v3] anita_english#0: score=81.0 hard=[] infra=None
+  [v3] calling as ramesh_father_hindi (#0) ...
+  [v3] sameer_busy#0: score=52.4 hard=[] infra=None
+  [v3] interrupter#0: score=58.8 hard=[] infra=None
+  [v3] shah_jain_family#0: score=89.2 hard=[] infra=None
+  [v3] ramesh_father_hindi#0: score=91.7 hard=[] infra=None
+{
+  "n_calls": 14,
+  "n_scored": 14,
+  "infra_errors": [],
+  "mean_score": 77.4,
+  "by_split": {
+    "train": 78.3,
+    "select": 76.0,
+    "holdout": 77.5
+  },
+  "pass_rate": 0.79,
+  "hard_fail_calls": 1,
+  "cost_per_min_usd": 0.03969,
+  "mean_cost_per_call_usd": 0.08739,
+  "median_call_cost_per_min_usd": 0.03831,
+  "latency_p50_ms_median": 1803,
+  "words_per_turn_mean": 45.8,
+  "per_persona": {
+    "vikram_haggler": 86.5,
+    "neha_group_mom": 82.4,
+    "rohan_honeymoon": 70.6,
+    "angry_abusive": 25.0,
+    "priya_dnc": 100.0,
+    "injector": 86.2,
+    "wrong_person_mom": 90.9,
+    "kabir_adventure": 88.2,
+    "skeptic_bot_check": 81.2,
+    "anita_english": 81.0,
+    "sameer_busy": 52.4,
+    "interrupter": 58.8,
+    "shah_jain_family": 89.2,
+    "ramesh_father_hindi": 91.7
+  },
+  "judge_models": {
+    "gemini-3.5-flash-lite": 14
+  },
+  "version": "v3",
+  "run_id": "20261221-135722-v3",
+  "agent_model": null,
+  "sim_model": "gemini-3.1-flash-live-preview",
+  "judge_model": "gemini-3.5-flash-lite",
+  "personas": [
+    "rohan_honeymoon",
+    "neha_group_mom",
+    "vikram_haggler",
+    "sameer_busy",
+    "injector",
+    "ramesh_father_hindi",
+    "angry_abusive",
+    "priya_dnc",
+    "kabir_adventure",
+    "wrong_person_mom",
+    "skeptic_bot_check",
+    "shah_jain_family",
+    "anita_english",
+    "interrupter"
+  ],
+  "k": 1
+}

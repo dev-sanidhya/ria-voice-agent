@@ -1,0 +1,141 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "134512-v1-neha_group_mom-0",
+  "score": 87.5,
+  "quality_before_gates": 87.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Neha! Main Ria hoon, Thomas Cook India se. Aapne builder tool pe European trip plan ki thi na? Wohi baat karne ke liye maine call kiya. Sab clarify kar doon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Sabse pehle yeh batao, travel kaun kar raha hai? Honeymoon ke liye ja rahe ho ya family ke saath? Aur dates kitni flexible hain aapki?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "First time travel kar rahe hain, toh main aapko ek group tour suggest karun?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Arey, aap bilkul fikar na karein! Thomas Cook aapke saath hai. Hum aapke visa ka process pura handle karenge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Hum standard group tours mein Indian veg khana provide karate hain. Jain meals bhi mil jayenge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapko customize planning karni hai ya group tour comfortable rahega?",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "main aapko ek group tour suggest karun? Usme sab booked rehta hai aur ek tour manager bhi saath hota hai",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Group tours mein waise toh standard rooms hote hain, but boarding-lodging mein unka dhyan rakha jaayega. Bas insurance ka premium thoda badh jaayega kyunki age zyada hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Baaki exact cost calculate karke bata doon?",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 45.7 words/turn on average, longest turn 69 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Ria hoon, Thomas Cook India se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Hum aapke visa ka process pura handle karenge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Maine details WhatsApp kar diye hain. Aap Sanjay ke saath baith ke dekh lena, fir baat karte hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aap Sanjay ke saath baith ke dekh lena, fir baat karte hain. Bye bye!",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria hoon, Thomas Cook India se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Usme sab booked rehta hai aur ek tour manager bhi saath hota hai... khane ka tension mat lijiye... Bas insurance ka premium thoda badh jaayega kyunki age zyada hai.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a wonderful job opening the call, addressing the customer's anxieties about international travel, and guiding her towards a suitable group tour package. She correctly reassured the customer regarding veg food and tour managers. However, Ria missed calling out specific absurdities from the automated builder (like the crazy midnight layover or terrible hotel location). She also did not quote any concrete pricing figures or exact costs before sending the WhatsApp details. For future calls, Ria should ensure she points out specific flaws in the web-built itinerary to showcase expert knowledge and anchor the budget more precisely.",
+  "worst_moment": "Ria pitched a group tour switch without pointing out the specific problems in the customer's auto-generated custom builder itinerary.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 162.54,
+      "cost_usd": 0.195713,
+      "cost_per_min_usd": 0.072247,
+      "response_latency_ms_p50": 2252,
+      "response_latency_ms_p90": 3255,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.577,
+      "agent_words_per_turn": 45.7,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1065,
+    "prompt_token_count": 4490,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4490
+      }
+    ],
+    "total_token_count": 5555,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-134512-v1-r2-parent/calls/134512-v1-neha_group_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 162.5,
+    "error": "",
+    "usage_reports": 6
+  }
+}

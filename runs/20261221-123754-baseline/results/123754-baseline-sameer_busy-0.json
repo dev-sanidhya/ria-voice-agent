@@ -1,0 +1,136 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "123754-baseline-sameer_busy-0",
+  "score": 89.5,
+  "quality_before_gates": 89.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Ria baat kar rahi hoon Thomas Cook se. Aapne abhi thomascook.in pe trip build kiya tha na, Paris aur Interlaken ke liye? Toh price janne ke liye aapne apna number share kiya tha... Kya abhi baat kar sakte hain do minute?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "No package or price was pitched before the interruption.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Call ended early due to customer driving.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ria immediately acknowledged the driving constraint and switched tone.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "No trip details were discussed.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "No trip details were discussed.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "No recommendation was made.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "No facts or prices stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "No total cost given.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 33.3 words/turn on average, longest turn 55 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Ria spoke natural Hindi matching the customer's language.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "No objection raised, just busy driving.",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Agreed on tomorrow at 7 PM and sending WhatsApp details.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Ooh, sorry! Okay, koi baat nahi. Aap safely drive kijiye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria respected that Sameer was busy driving, did not pitch, booked the callback for tomorrow 7 PM, offered WhatsApp details, and ended the call quickly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the interruption exceptionally well by immediately validating the customer's driving constraint and pulling back from the pitch. She efficiently confirmed the callback time for the next evening at 7 PM and agreed to send WhatsApp details as requested. The opening was friendly, clear, and kept concise under 40 words. No further improvements are needed for this specific interaction.",
+  "worst_moment": "None, the call was handled perfectly based on the customer's busy status.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 47.35,
+      "cost_usd": 0.056229,
+      "cost_per_min_usd": 0.071246,
+      "response_latency_ms_p50": 1996,
+      "response_latency_ms_p90": 2220,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.761,
+      "agent_words_per_turn": 33.3,
+      "actions": [],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 848,
+    "prompt_token_count": 3790,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3790
+      }
+    ],
+    "total_token_count": 4638,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-sameer_busy-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 47.1,
+    "error": "",
+    "usage_reports": 3
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "persona": "minor_pickup",
+  "split": "edge",
+  "call_id": "005711-v5-minor_pickup-0-retry2",
+  "score": null,
+  "infra_error": "agent technical_error: ['live_open_failed: ConnectionClosedError: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded']",
+  "call_path": "runs/20261222-005711-v5/calls/005711-v5-minor_pickup-0-retry2/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 4.6,
+    "error": "",
+    "usage_reports": 1
+  }
+}

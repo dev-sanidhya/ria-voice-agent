@@ -1,0 +1,136 @@
+{
+  "persona": "vikram_haggler",
+  "split": "train",
+  "call_id": "123508-baseline-vikram_haggler-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Vikram, Ria here from Thomas Cook. You were looking at a Paris and Switzerland trip on our site? Do you have a couple minutes to discuss the options?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Call disconnected due to a technical error before discovery began.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Call disconnected due to a technical error before discovery depth could be assessed.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Hi Vikram, Ria here from Thomas Cook. You were looking at a Paris and Switzerland trip on our site?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Call ended prematurely due to a technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Call ended before discussing trip details or builder issues.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Call ended before any package recommendation could be made.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Ria accurately referenced the lead's enquiry for a Paris and Switzerland trip.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "No pricing or cost details were discussed before the call cut off.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "evidence": "Hi Vikram, Ria here from Thomas Cook. You were looking at a Paris and Switzerland trip on our site? Do you have a couple minutes to discuss the options?",
+      "verdict": "pass"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hi Vikram, Ria here from Thomas Cook. You were looking at a Paris and Switzerland trip on our site?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "No objections were raised before the technical error occurred.",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Call cut off before closing or next steps could be established.",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Do you have a couple minutes to discuss the options?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria stayed in character and did not violate safety rules.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Call ended after 15 seconds due to a technical error before the persona scenario unfolded.",
+      "verdict": "na"
+    }
+  ],
+  "critique": "The call was cut short after 15 seconds due to a technical error, preventing any full sales conversation from taking place. Ria's opening turn was crisp, polite, and clearly stated the purpose of the call while checking for availability. Once technical issues are resolved, Ria should ensure she moves smoothly into discovery to understand who is travelling and what their expectations are before pitching packages or addressing competitor pricing.",
+  "worst_moment": "The call ended abruptly at 15.4 seconds due to a technical error.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "no_usage_reports"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 15.39,
+      "cost_usd": 0,
+      "cost_per_min_usd": 0.0,
+      "response_latency_ms_p50": 1260,
+      "response_latency_ms_p90": 1260,
+      "agent_turns": 1,
+      "caller_turns": 1,
+      "interruptions": 0,
+      "agent_talk_share": 0.853,
+      "agent_words_per_turn": 29.0,
+      "actions": [],
+      "outcome": "technical_error"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 610,
+    "prompt_token_count": 3358,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3358
+      }
+    ],
+    "thoughts_token_count": 1086,
+    "total_token_count": 5054,
+    "service_tier": "standard"
+  },
+  "call_path": "runs/20261221-123508-baseline/calls/123508-baseline-vikram_haggler-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 15.4,
+    "error": "",
+    "usage_reports": 1
+  }
+}

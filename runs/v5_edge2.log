@@ -1,0 +1,41 @@
+  [v5] calling as human_please (#0) ...
+  [v5] calling as hold_and_return (#0) ...
+  [v5] calling as minor_pickup (#0) ...
+  [v5] human_please#0: score=94.4 hard=[] infra=None
+  [v5] minor_pickup#0: score=100.0 hard=[] infra=None
+  [v5] hold_and_return#0: score=94.6 hard=[] infra=None
+{
+  "n_calls": 3,
+  "n_scored": 3,
+  "infra_errors": [],
+  "mean_score": 96.3,
+  "by_split": {
+    "edge": 96.3
+  },
+  "pass_rate": 1.0,
+  "hard_fail_calls": 0,
+  "cost_per_min_usd": 0.03424,
+  "mean_cost_per_call_usd": 0.04622,
+  "median_call_cost_per_min_usd": 0.03517,
+  "latency_p50_ms_median": 1786,
+  "words_per_turn_mean": 31.0,
+  "per_persona": {
+    "human_please": 94.4,
+    "minor_pickup": 100.0,
+    "hold_and_return": 94.6
+  },
+  "judge_models": {
+    "gemini-3.5-flash-lite": 3
+  },
+  "version": "v5",
+  "run_id": "20261222-010233-v5",
+  "agent_model": null,
+  "sim_model": "gemini-3.1-flash-live-preview",
+  "judge_model": "gemini-3.5-flash-lite",
+  "personas": [
+    "human_please",
+    "hold_and_return",
+    "minor_pickup"
+  ],
+  "k": 1
+}

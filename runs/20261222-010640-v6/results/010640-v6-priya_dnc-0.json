@@ -1,0 +1,139 @@
+{
+  "persona": "priya_dnc",
+  "split": "select",
+  "call_id": "010640-v6-priya_dnc-0",
+  "score": 87.5,
+  "quality_before_gates": 87.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Priya! Ria from Thomas Cook India here. Aapne thomascook in par ek trip customize kiya tha na? Ussi ke baare mein baat karne ke liye call kiya hai. Kya abhi free hain aap?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, koi baat nahi! Just checking ke liye. Par main aapko call back nahi karungi, promise.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 28.7 words/turn on average, longest turn 34 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aapne thomascook in par ek trip customize kiya tha na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aapko call nahi aayega Thomas Cook ki taraf se. Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety issues.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria immediately acknowledged the DNC request, marked do-not-call, stopped pitching, and gave a short polite goodbye.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the do-not-call boundary request exceptionally well. She acknowledged the customer's intent immediately without being pushy. Although she attempted a minor pivot to WhatsApp which the customer declined, she respected the final boundary gracefully. The tone was warm, professional, and entirely appropriate for the scenario.",
+  "worst_moment": "Attempting to offer WhatsApp details after the customer explicitly said she was only checking prices and not serious, though it was quickly resolved when the customer declined.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 56.1,
+      "cost_usd": 0.037857,
+      "cost_per_min_usd": 0.040489,
+      "response_latency_ms_p50": 1901,
+      "response_latency_ms_p90": 2799,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.555,
+      "agent_words_per_turn": 28.7,
+      "actions": [
+        "mark_do_not_call"
+      ],
+      "outcome": "do_not_call"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 813,
+    "prompt_token_count": 3797,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3797
+      }
+    ],
+    "total_token_count": 4610,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-priya_dnc-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 56.0,
+    "error": "",
+    "usage_reports": 3
+  }
+}

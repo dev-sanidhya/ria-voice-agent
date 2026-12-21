@@ -1,0 +1,143 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "010640-v6-neha_group_mom-0",
+  "score": 94.1,
+  "quality_before_gates": 94.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Neha, this is Ria from Thomas Cook. You were just checking out a trip to Paris and Swiss on our website, right? Is this a good time to talk?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "So, kiske saath plan kar rahi ho trip? Aur yeh koi special occasion hai? Just wanting to get a better picture.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Food ka bhi bata dena, purely veg ka scene hai kya?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "हां यार, फूड का तो बहुत बड़ा टेंशन है... [Ria adapts] Group tour mein food aur visa ki chinta toh ekdum khatam. Indian vegetarian khana mast milega",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Paris aur Switzerland dono mast cover ho jayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Apne builder mein aapne jo activities dekhi na, woh individually bahut acchi hain, but standard group tours mein shayad sab na mile.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Toh 'Europe for All' ekdam perfect rahega. Uska total price padega roughly four lakh fifty nine thousand... Ismein Amsterdam, Paris, Switzerland, sab cover ho jayega. Tours, meals, visa, sab included hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Uska total price padega roughly four lakh fifty nine thousand, TCS about nine thousand one hundred alag se. Ismein Amsterdam, Paris, Switzerland, sab cover ho jayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Uska total price padega roughly four lakh fifty nine thousand, TCS about nine thousand one hundred alag se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 46.9 words/turn on average, longest turn 74 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan, tour manager aur veg khana toh pakka hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, sorry, sorry! My bad. Budget limit yaad hai mujhe. 5 lakh ke andar wala group tour chahiye na? Toh 'Europe for All' ekdam perfect rahega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main details WhatsApp kar rahi hoon. Aur mummy ka confirm hote hi mujhe batana, hum expert call arrange kar lenge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Toh 'Europe for All' ekdam perfect rahega... Uska total price padega roughly four lakh fifty nine thousand... Aur mummy ke aane par age ka thoda farak padega, especially insurance cost... Main aapki baat na ek expert se karwa deti hoon",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the discovery phase exceptionally well by addressing food concerns and immediately recommending the right group tour style for first-time travellers. When the first package exceeded the customer's budget, Ria quickly pivoted to a cheaper option within the 5 lakh limit. She handled the senior citizen inquiry appropriately by mentioning the extra insurance and offering an expert callback. The conversation closed smoothly with WhatsApp details and a clear next step.",
+  "worst_moment": "Initially quoting a package that exceeded the customer's stated budget limit before being corrected.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [
+      10000
+    ],
+    "metrics": {
+      "duration_s": 237.99,
+      "cost_usd": 0.185929,
+      "cost_per_min_usd": 0.046875,
+      "response_latency_ms_p50": 1800,
+      "response_latency_ms_p90": 6374,
+      "agent_turns": 9,
+      "caller_turns": 9,
+      "interruptions": 0,
+      "agent_talk_share": 0.609,
+      "agent_words_per_turn": 46.9,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1060,
+    "prompt_token_count": 4902,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4902
+      }
+    ],
+    "total_token_count": 5962,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-neha_group_mom-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 237.9,
+    "error": "",
+    "usage_reports": 9
+  }
+}

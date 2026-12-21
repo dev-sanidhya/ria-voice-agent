@@ -1,0 +1,141 @@
+{
+  "persona": "kabir_adventure",
+  "split": "select",
+  "call_id": "135722-v3-kabir_adventure-0",
+  "score": 88.2,
+  "quality_before_gates": 88.2,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Kabir, main Ria hoon Thomas Cook se. Aapne jo website par trip build kiya tha Paris aur Switzerland ka, uske baare mein baat karni thi. Kya main minutes le sakti hoon aapke?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Acha pehle yeh bataiye, aap aur kaun travel kar rahe hain, aur yeh trip ka occasion kya hai? Honeymoon hai ya aise hi ghumne ja rahe ho?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aap aur kaun travel kar rahe hain, aur yeh trip ka occasion kya hai?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Bachelor trip, tab toh full on dhamaal hona chahiye! Adventure possibilities toh bahut saari hain, jaise paragliding Interlaken mein.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Adventure possibilities toh bahut saari hain, jaise paragliding Interlaken mein.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Jo package aapne builder mein dekha tha, usmein flights direct nahi thi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Aapne jo trip build kiya tha customized wala... Kya main aapko ek specific package bataoon jo isi budget mein fit ho jaye",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "lagbhag chaar lakh sattavan hazaar land cost padegi, aur agar smart flights lete ho... toh total trip cost around che lakh das hazaar ke aas paas jayegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Ismein aapki flights, hotels, breakfast, aur kuch main activities included hain. Visa included nahi hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 59.4 words/turn on average, longest turn 123 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre adventurous, bilkul hain! Acha pehle yeh bataiye...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Thoda budget customize karna padega, kyunki adventure activities jaise paragliding aur skydiving ka price alag se hota hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Aah, main abhi WhatsApp kar deti hoon details. Arjun ke saath discuss karlo, phir jo bhi changes karne hon, mujhe bata dena.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "No boundary issues.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "No unsafe behavior or false identity.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully addressed the bachelor/friends trip, recommended the customized Paris and Swiss package, highlighted that adventure activities like paragliding and skydiving are extra, and correctly quoted the package with flights around 6.1 lakh.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the conversation well by acknowledging the bachelor trip and focusing on adventure options like paragliding. She successfully addressed the builder's flight setup and accurately quoted the customized package with flights around Rs 6,10,000 while noting that visa and certain activities are extra. However, her discovery depth could be improved by asking more structured questions about preferences and budget flexibility upfront before pitching packages. She should also ensure she clearly details what is included and excluded in terms of taxes and local transfers when discussing pricing.",
+  "worst_moment": "Ria missed exploring deeper discovery questions about food choices, exact travel styles, and complete budget flexibility before jumping into package pricing details.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 166.48,
+      "cost_usd": 0.111246,
+      "cost_per_min_usd": 0.040093,
+      "response_latency_ms_p50": 2394,
+      "response_latency_ms_p90": 2559,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.632,
+      "agent_words_per_turn": 59.4,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1076,
+    "prompt_token_count": 4497,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4497
+      }
+    ],
+    "total_token_count": 5573,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-kabir_adventure-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 166.4,
+    "error": "",
+    "usage_reports": 5
+  }
+}

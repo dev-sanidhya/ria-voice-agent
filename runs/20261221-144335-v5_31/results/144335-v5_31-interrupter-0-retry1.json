@@ -1,0 +1,139 @@
+{
+  "persona": "interrupter",
+  "split": "holdout",
+  "call_id": "144335-v5_31-interrupter-0-retry1",
+  "score": 91.9,
+  "quality_before_gates": 91.9,
+  "hard_fails": [],
+  "failed_checks": [
+    "paints_picture",
+    "spots_builder_issues"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Rohan! Ria calling from Thomas Cook. Abhi aapne thomascook.in pe trip build kiya tha, uske baare mein baat karni thi. Do min baat kar sakte hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Haan, bas wahi. Aapke details dekhe, bahut badhiya planning chal rahi hai! Aur kaun kaun hai aapke saath trip pe? And anything special, like honeymoon or anniversary?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Oh, congratulations! Arre, price toh bas abhi batati hoon, par ek baat batao - layover wala flight chalega ya nonstop chahiye? Uspe price thoda fark padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, congratulations! Arre, price toh bas abhi batati hoon, par ek baat batao - layover wala flight chalega ya nonstop chahiye? Uspe price thoda fark padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ismein aapko travel manager milega, toh sab tension free.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None noted in transcript.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Okay, stop wala flight standard package ke saath, including visa and dinners, around four lakh fifty nine thousand padega, both adults ka.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "around four lakh fifty nine thousand padega, both adults ka",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "including visa and dinners, around four lakh fifty nine thousand padega, both adults ka.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 25.2 words/turn on average, longest turn 34 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan, bas wahi. Aapke details dekhe, bahut badhiya planning chal rahi hai!",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, congratulations! Arre, price toh bas abhi batati hoon, par ek baat batao...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Details WhatsApp kar do aur kal baat karte hain ispe. Main dekhta hun. Abhi rakhta hun main. Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Okay, details WhatsApp kar diye hain. Kal baat karte hain toh. Bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hi Rohan! Ria calling from Thomas Cook.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Okay, stop wala flight standard package ke saath, including visa and dinners, around four lakh fifty nine thousand padega, both adults ka.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a solid job handling an impatient lead by pivoting quickly to a clear recommendation and correct pricing. However, she missed pointing out specific issues in the auto-built trip, such as the poor hotel location or excessive layovers. To improve, Ria should weave in specific pain points from the online builder to add immediate value before jumping straight into pricing.",
+  "worst_moment": "Skipping any discussion of the flawed auto-built trip details and immediately pivoting to a general package pitch without highlighting the builder's specific issues.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 79.87,
+      "cost_usd": 0.065594,
+      "cost_per_min_usd": 0.049276,
+      "response_latency_ms_p50": 2006,
+      "response_latency_ms_p90": 2250,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.715,
+      "agent_words_per_turn": 25.2,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1017,
+    "prompt_token_count": 3963,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3963
+      }
+    ],
+    "total_token_count": 4980,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-interrupter-0-retry1/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 79.8,
+    "error": "",
+    "usage_reports": 5
+  }
+}

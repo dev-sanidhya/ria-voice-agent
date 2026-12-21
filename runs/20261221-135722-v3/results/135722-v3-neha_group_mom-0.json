@@ -1,0 +1,143 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "135722-v3-neha_group_mom-0",
+  "score": 82.4,
+  "quality_before_gates": 82.4,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "transparent_costs",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Neha? main Ria bol rahi hoon Thomas Cook se. Aapne thomascook.in par Paris-Switzerland trip ke liye abhi ek form bhara tha, toh kya abhi baat karne ka sahi samay hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Toh pehle mujhe thoda bata your group ke baare mein - kaun kaun ja raha hai, like, is it a family trip, honeymoon, ya doston ke saath? Aur yeh trip aap kis liye plan kar rahi hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Achcha, aap mujhe bataiye, aapko group tour mein jaana hai, with a tour manager, ya phir apni pace par ghoomna hai customized trip mein? Aur Jungfraujoch ya Eiffel Tower toh pakka dekhna hi hoga, right?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan, bilkul! Arre wah, great choice! Toh pehle mujhe thoda bata your group ke baare mein...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Hamara ek package hai 'Europe for All', usmein Amsterdam, Brussels, Paris, aur Zurich cover hota hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Hamara ek package hai 'Europe for All', usmein Amsterdam, Brussels, Paris, aur Zurich cover hota hai. Standard dates par around 4.59 lakh total ho jaayega do adults ke liye, with flights, visa, everything.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Group tour best rahega, visa aur baaki sab preparation mein help ho jayegi, Indian veg khana milega, aur tour manager toh saath mein rehte hi hain guide karne ke liye. Hamara ek package hai 'Europe for All'",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Hamara ek package hai 'Europe for All', usmein Amsterdam, Brussels, Paris, aur Zurich cover hota hai. Standard dates par around 4.59 lakh total ho jaayega do adults ke liye, with flights, visa, everything.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Payment terms group tours ke liye partial filling hai, matlab abhi kuch amount, fir baki baad mein.",
+      "verdict": "fail"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 65.2 words/turn on average, longest turn 102 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan, bilkul! Arre wah, great choice! Toh pehle mujhe thoda bata your group ke baare mein...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Pricing mein jo humne aapko bataya, woh best available price hai early-bird discount ke saath. Baki koi aur offer ya special case hua, toh expert bata denge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main Thomas Cook ke ek holiday expert ko bolti hoon aapko call karne ke liye... Kab karein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "The caller never asked to stop or expressed discomfort.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hello, Neha? main Ria bol rahi hoon Thomas Cook se...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Group tour best rahega, visa aur baaki sab preparation mein help ho jayegi, Indian veg khana milega, aur tour manager toh saath mein rehte hi hain guide karne ke liye. Hamara ek package hai 'Europe for All'",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did an excellent job building rapport, picking up on the customer's nervousness as a first-time traveller, and addressing her concerns regarding vegetarian food and group tours. However, she missed addressing the specific flaws in the customer's auto-built itinerary, such as the lengthy Kuwait Airways layover or suboptimal hotel locations. She should also be more precise and transparent about deposit breakdown amounts rather than using vague terms like 'abhi kuch amount'. Overall, a very warm and well-managed conversation that successfully routed the lead to an expert callback.",
+  "worst_moment": "Failing to explicitly point out the specific issues in the auto-built itinerary like the long layover or poor hotel location.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 213.25,
+      "cost_usd": 0.136244,
+      "cost_per_min_usd": 0.038333,
+      "response_latency_ms_p50": 1685,
+      "response_latency_ms_p90": 2500,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.608,
+      "agent_words_per_turn": 65.2,
+      "actions": [
+        "request_callback",
+        "send_whatsapp_details"
+      ],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1223,
+    "prompt_token_count": 4872,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4872
+      }
+    ],
+    "total_token_count": 6095,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-neha_group_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 213.2,
+    "error": "",
+    "usage_reports": 6
+  }
+}

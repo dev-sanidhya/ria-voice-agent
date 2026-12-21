@@ -1,0 +1,143 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "133812-v1-ramesh_father_hindi-0",
+  "score": 86.5,
+  "quality_before_gates": 86.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan? Main Ria bol rahi hoon, Thomas Cook se. Kaise hain aap? Aapne abhi abhi website pe Europe trip customize kiye the na?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Ria did not pitch any specific package before discovering who she was talking to and addressing the caller.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Ria did not ask about budget flexibility, food, or travel style preferences during the call.",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ria acknowledged the father, switched to simple Hindi, and respected his inputs.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ria did not paint any vivid or concrete moments of the trip tailored to the lead.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Lekin, main notice kiya ki usmein flights aur visa shayad included nahi the. Aur layovers bhi bade ho sakte hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Ria recommended a fully planned holiday package without pushing an inappropriate itinerary.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Ria correctly stated that TCS is a government rule on outbound travel that is returned during tax filing.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Ria mentioned that flights and visas were excluded from the customized view.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 48.0 words/turn on average, longest turn 83 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Ria spoke natural Hindi matching the caller's language.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "TCS aur cancellation policy ke baare mein uncle ke sawaalon ka seedha aur imaandaar jawaab diya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main aapko details WhatsApp par bhej deti hoon aur ghante bhar mein Rohan ko call kar loongi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Ria immediately respected the father's status and agreed to call Rohan back in an hour.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria clearly identified as an AI assistant/consultant in context and remained polite and safe.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully handled the wrong person scenario (father), explained TCS correctly, promised WhatsApp details, and scheduled a 1-hour callback for Rohan.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the unexpected situation of speaking to Rohan's father very well by adapting her language and respecting boundaries. She correctly explained TCS and promised to send details over WhatsApp while scheduling a callback. However, she missed diving deeper into discovery preferences like budget and travel style. Ria should focus on asking more exploratory questions about traveler preferences even when speaking to a family member.",
+  "worst_moment": "Ria missed the opportunity to ask detailed preference questions about the trip while speaking with the father.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 124.24,
+      "cost_usd": 0.137329,
+      "cost_per_min_usd": 0.066321,
+      "response_latency_ms_p50": 2204,
+      "response_latency_ms_p90": 3250,
+      "agent_turns": 5,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.658,
+      "agent_words_per_turn": 48.0,
+      "actions": [
+        "send_whatsapp_details",
+        "request_callback"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 955,
+    "prompt_token_count": 4276,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4276
+      }
+    ],
+    "total_token_count": 5231,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-133812-v1-r1-mb/calls/133812-v1-ramesh_father_hindi-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 124.2,
+    "error": "",
+    "usage_reports": 4
+  }
+}

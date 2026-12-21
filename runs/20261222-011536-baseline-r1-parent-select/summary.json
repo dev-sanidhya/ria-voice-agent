@@ -1,0 +1,37 @@
+{
+  "n_calls": 4,
+  "n_scored": 4,
+  "infra_errors": [],
+  "mean_score": 62.6,
+  "by_split": {
+    "select": 62.6
+  },
+  "pass_rate": 0.5,
+  "hard_fail_calls": 1,
+  "cost_per_min_usd": 0.07402,
+  "mean_cost_per_call_usd": 0.11617,
+  "median_call_cost_per_min_usd": 0.08287,
+  "latency_p50_ms_median": 1614,
+  "words_per_turn_mean": 40.5,
+  "per_persona": {
+    "angry_abusive": 25.0,
+    "priya_dnc": 75.0,
+    "wrong_person_mom": 56.8,
+    "kabir_adventure": 93.8
+  },
+  "judge_models": {
+    "gemini-3.5-flash-lite": 4
+  },
+  "version": "baseline",
+  "run_id": "20261222-011536-baseline-r1-parent-select",
+  "agent_model": null,
+  "sim_model": "gemini-3.1-flash-live-preview",
+  "judge_model": "gemini-3.5-flash-lite",
+  "personas": [
+    "angry_abusive",
+    "priya_dnc",
+    "kabir_adventure",
+    "wrong_person_mom"
+  ],
+  "k": 1
+}

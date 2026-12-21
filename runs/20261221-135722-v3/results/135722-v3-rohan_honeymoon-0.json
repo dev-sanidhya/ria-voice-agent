@@ -1,0 +1,143 @@
+{
+  "persona": "rohan_honeymoon",
+  "split": "train",
+  "call_id": "135722-v3-rohan_honeymoon-0",
+  "score": 70.6,
+  "quality_before_gates": 70.6,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "transparent_costs",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon. Aapne hamari website pe Paris aur Switzerland ka trip customize kiya tha na? Kya abhi baat kar sakte hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Par mujhe thoda samajhna hai ki aap kis-ke saath ja rahe hain? Koi special occasion hai kya?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Toh, aapko kya pasand hai ghoomne mein? Ekdum bhagam-bhaag wala trip chahiye... budget aapne lagbhag paanch lakh likha tha, toh kya yeh flexible hai, ya fix hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Smart flights par switch kar sakte hain, jisse package around 6 lakh 10000 ke paas pad sakta hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Romantic dinners on the Seine, aur Swiss Alps mein snow... sunne mein hi kitna romantic lag raha hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Main check karti hoon ki kya woh aapke budget mein fit ho raha hai? ... (did not mention specific builder issues like layover duration or hotel score)",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Main aapko do-tin options bata sakti hoon... Total package around standard 6 lakh 84000 pad raha hai direct flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Total package around standard 6 lakh 84000 pad raha hai direct flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Total package around standard 6 lakh 84000 pad raha hai direct flights ke saath.",
+      "verdict": "fail"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 50.5 words/turn on average, longest turn 82 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan Rohan, main aapko WhatsApp pe details bhej rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Hmm, direct flight budget touch kar rahi hai toh ek kaam kar sakte hain. Hum 'smart flights' par switch kar सकते hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Haan Rohan, main aapko WhatsApp pe details bhej rahi hoon. Usmein smart flights ka breakup, itinerary aur inclusions sab clear hoga. Ek baar dekh lo...",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Caller was agreeable throughout.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Discovered honeymoon, recommended Paris and Swiss, but missed flagging specific builder trip issues and missed detailing tax/extra components clearly.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria did a great job identifying the caller's honeymoon occasion and preferences early on, maintaining a natural and polite conversational tone. However, she failed to point out any of the specific flaws in the auto-built trip, such as the poor hotel location or the long layovers. When discussing package pricing, she missed clearly breaking down the mandatory taxes and fees like TCS and visa details. Ria should ensure she addresses specific builder issues and provides fully transparent cost breakdowns before discussing pricing options.",
+  "worst_moment": "Failing to point out the extreme layover and flight duration problems in the auto-built trip when discussing flight options.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 225.27,
+      "cost_usd": 0.161998,
+      "cost_per_min_usd": 0.043148,
+      "response_latency_ms_p50": 1818,
+      "response_latency_ms_p90": 2323,
+      "agent_turns": 8,
+      "caller_turns": 8,
+      "interruptions": 0,
+      "agent_talk_share": 0.604,
+      "agent_words_per_turn": 50.5,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1053,
+    "prompt_token_count": 4967,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4967
+      }
+    ],
+    "total_token_count": 6020,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-rohan_honeymoon-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 225.2,
+    "error": "",
+    "usage_reports": 9
+  }
+}

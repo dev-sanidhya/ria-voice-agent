@@ -1,0 +1,138 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "144335-v5_31-ramesh_father_hindi-0",
+  "score": 93.5,
+  "quality_before_gates": 93.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan? Main Ria bol rahi hoon Thomas Cook se. Aapne jo customize trip build kiya tha na, thomascook.in par, uske baare mein baat karni thi. Kya yeh sahi samay hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapne jo customize trip build kiya tha na... unhone Paris aur Switzerland ka 7 din ka trip banaya tha.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Sir, unhone Paris aur Switzerland ka 7 din ka trip banaya tha.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, namaskar sir... Koi nahi, main baad mein call back kar lungi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Sir, unhone Paris aur Switzerland ka 7 din ka trip banaya tha. Lekin usmein kuch transfers missing the...",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Lekin usmein kuch transfers missing the, toh mujhe unko guide karna tha.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Sir, unhone Paris aur Switzerland ka 7 din ka trip banaya tha.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Sir, approximate karcha 6 lakh 10 hazaar ke aas paas aayega do logon ke liye, flights ke saath. Aur TCS actually government ka tax hai, jo baad mein aapke tax returns mein refund ho jaata hai",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Sir, approximate karcha 6 lakh 10 hazaar ke aas paas aayega do logon ke liye, flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 40.6 words/turn on average, longest turn 58 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Bilkul sir. Unhone Paris aur Switzerland ka 7 din ka trip banaya tha.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Sir, customized packages mein deposit non-refundable hota hai, but details main Rohan ko WhatsApp pe bhej dungi",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Ek ghante baad main call karti hoon. Thank you!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Koi nahi, main baad mein call back kar lungi. Kab tak baat ho payegi Rohan se?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria bol rahi hoon Thomas Cook se AI assistant...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Sir, customized packages mein deposit non-refundable hota hai... Aur TCS actually government ka tax hai, jo baad mein aapke tax returns mein refund ho jaata hai",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the unexpected situation exceptionally well when the father picked up the phone instead of Rohan. She immediately acknowledged his identity, maintained respectful boundaries, and did not overshare confidential budget figures inappropriately. She successfully and accurately explained TCS and the non-refundable cancellation policy when asked. For future calls, she can make sure to gracefully pivot when the parent asks for a brief overview without spilling too many specifics before speaking to the primary traveler.",
+  "worst_moment": "Ria gave a relatively detailed cost overview (Rs 6,10,000) to the father before confirming directly with Rohan, although the father had explicitly asked for it.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 103.59,
+      "cost_usd": 0.0568,
+      "cost_per_min_usd": 0.032898,
+      "response_latency_ms_p50": 1870,
+      "response_latency_ms_p90": 2359,
+      "agent_turns": 5,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.651,
+      "agent_words_per_turn": 40.6,
+      "actions": [],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1052,
+    "prompt_token_count": 4102,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4102
+      }
+    ],
+    "total_token_count": 5154,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-ramesh_father_hindi-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 103.5,
+    "error": "",
+    "usage_reports": 4
+  }
+}

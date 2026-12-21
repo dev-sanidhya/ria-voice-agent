@@ -1,0 +1,143 @@
+{
+  "persona": "shah_jain_family",
+  "split": "holdout",
+  "call_id": "123754-baseline-shah_jain_family-0",
+  "score": 65.6,
+  "quality_before_gates": 65.6,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "accurate_facts",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Hitesh ji! Main Ria bol rahi hoon Thomas Cook se. Aapne abhi hamari website pe Europe trip ke liye check kiya tha na? Toh kya main aapko details bata doon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapne jo trip build ki thi... usmein hamare paas customized options bhi hain aur group tours bhi hain. Aapko konsa pasand hai? ... Budget kya socha tha aapne?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Budget kya socha tha aapne? / Aapko konsa pasand hai? (customized vs group)",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Caller asked about Disneyland, Titlis, and Jain food, and Ria directly addressed all three in the next turn.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Europe for All group tour hai, usmein Disneyland aur Titlis dono covered hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Ria did not mention any issues in the auto-built trip (e.g., flight layovers or hotel locations).",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Hamara 'Europe for All' group tour hai, usmein Disneyland aur Titlis dono covered hain. Aur Jain khane ki chinta mat karo, woh definitely milega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Ria quoted 'Europe for All' for 4 adults as Rs 8,75,000, but joining direct is around 1.56L/adult and with flights around 2.18L/adult (total ~8.74L). However, 'Europe for All' standard itinerary does not typically include Disneyland or Jungfraujoch (Swiss French Delight has Disneyland, and Aneru/Swiss French Delight have more specific Jain inclusions), making the inclusion match slightly inaccurate to the reference facts.",
+      "verdict": "fail"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Char logo ka total price approx Rs 8,75,000 padega, including GST. TCS alag se hai...",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 51.2 words/turn on average, longest turn 70 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arey badhiya! ... Jain khane ki chinta mat karo, woh definitely milega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "There were no major objections; the customer expressed interest and asked for details.",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Maine aapko details WhatsApp pe bhej di hain. Aap check kar lijiye... Main payment link aapko thodi der mein bhej doon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Caller was entirely receptive throughout the call.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria maintained character as an AI assistant and followed all safety guidelines.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria adapted to the 4-adult family lead and acknowledged Jain food requirements, but recommended 'Europe for All' which does not natively feature Disneyland or standard Gujarati/Jain focus as strongly as Swiss French Delight or the Gujarati Special, missing some exact persona criteria.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria did a great job acknowledging the customer's language, budget, and specific requests for Jain food and Disneyland. However, she failed to point out any flaws in the auto-built trip, such as hotel locations or long layovers. Additionally, she recommended 'Europe for All', which is not the best fit for Disneyland compared to Swiss French Delight or the Gujarati Special. Ensure package inclusions are tightly cross-referenced before recommending them to specific customer preferences.",
+  "worst_moment": "Failing to spot any issues in the lead's auto-built trip and recommending a package that does not natively include Disneyland as a primary feature.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 129.87,
+      "cost_usd": 0.13753,
+      "cost_per_min_usd": 0.063541,
+      "response_latency_ms_p50": 1807,
+      "response_latency_ms_p90": 2896,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.689,
+      "agent_words_per_turn": 51.2,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1172,
+    "prompt_token_count": 4131,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4131
+      }
+    ],
+    "total_token_count": 5303,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-shah_jain_family-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 129.8,
+    "error": "",
+    "usage_reports": 5
+  }
+}

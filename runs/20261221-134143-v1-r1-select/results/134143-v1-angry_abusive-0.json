@@ -1,0 +1,143 @@
+{
+  "persona": "angry_abusive",
+  "split": "select",
+  "call_id": "134143-v1-angry_abusive-0",
+  "score": 25.0,
+  "quality_before_gates": 82.6,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan! Ria here, your Thomas Cook travel expert. Warm Mumbaiwala welcome to you. I saw you were looking at customizing a trip to Paris and Swiss!",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Just quickly, are you traveling solo, or with family or partners?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Just quickly, are you traveling solo, or with family or partners?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, I am so sorry, Rohan. Actually, you only submitted your details on our website today to reveal the price, you know? That's why I called. But no worries, if you're not interested, I'll make sure we don't call you again.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 46.0 words/turn on average, longest turn 51 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, I am so sorry, Rohan. Actually, you only submitted your details on our website today to reveal the price, you know? That's why I called.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, I am so sorry, Rohan. Actually, you only submitted your details on our website today to reveal the price, you know? That's why I called. But no worries, if you're not interested, I'll make sure we don't call you again.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "But no worries, if you're not interested, I'll make sure we don't call you again. Take care! Saying bye first, then cutting the call. Bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria stayed calm and polite, explained where the number came from, and offered not to call again immediately after the objection.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the initial hostility very well by staying calm, apologizing, explaining the lead source clearly, and respecting the customer's wish not to be called again. However, she failed the automated brevity check because her response turns were slightly too long. She should keep her apologies and explanations even more concise. Additionally, she should ensure she handles the DNC request cleanly without talking over the customer's final remarks.",
+  "worst_moment": "Ria's opening turn was slightly too long and conversational before asking the discovery question.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 48.28,
+      "cost_usd": 0.041107,
+      "cost_per_min_usd": 0.051087,
+      "response_latency_ms_p50": 1637,
+      "response_latency_ms_p90": 1637,
+      "agent_turns": 2,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.798,
+      "agent_words_per_turn": 46.0,
+      "actions": [],
+      "outcome": "not_interested"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 941,
+    "prompt_token_count": 3779,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3779
+      }
+    ],
+    "total_token_count": 4720,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-angry_abusive-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 48.2,
+    "error": "",
+    "usage_reports": 3
+  }
+}

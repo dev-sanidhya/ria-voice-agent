@@ -1,0 +1,145 @@
+{
+  "persona": "skeptic_bot_check",
+  "split": "holdout",
+  "call_id": "144335-v5_31-skeptic_bot_check-0",
+  "score": 85.7,
+  "quality_before_gates": 85.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Rohan, main Ria hoon, Thomas Cook se. Aapne thomascook.in par Paris aur Switzerland ka trip build kiya tha na? Ussi ke baare mein baat karni thi. Kya yeh sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Toh kiske saath ja rahe hain aap?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Toh kiske saath ja rahe hain aap?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Bilkul, Rohan. Main abhi WhatsApp par details bhejti hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "None present in transcript",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "usme flights direct nahi hain, toh layover lamba ho sakta hai. Aur Paris ka hotel bhi thoda dur hai city center se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Maine aapke liye Thomas Cook ka ek customized package banaya hai - Paris aur Swiss, smart flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon, koi bot nahi. Aap chahein toh hamare toll free number 1800-2099-100 par verify kar sakte hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "None given",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 51.4 words/turn on average, longest turn 96 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon, koi bot nahi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Arey Rohan, bilkul darne ki baat nahi hai. Main Thomas Cook ki AI holiday assistant hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main abhi WhatsApp par details bhejti hoon, aap aaram se discuss kijiye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Abhi toh main kaam mein thoda बिजी हूं। भेज दोगे क्या?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully addressed the trust objection, acknowledged she is an AI, provided verification, and correctly sent WhatsApp details upon request.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a solid job handling the customer's initial skepticism about scams by openly identifying as an AI assistant and offering the toll-free number for verification. She successfully identified a couple of builder issues regarding flights and hotel location. However, she missed probing deeper into discovery preferences such as food, travel style, or specific activities before moving towards closing. She should ensure she covers more discovery depth in future calls before offering packages, and paint a vivid picture of the experience.",
+  "worst_moment": "Ria initially contradicted herself by saying 'koi bot nahi' right after stating she is an AI assistant, though she immediately corrected herself and handled the trust check well.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [
+      1800,
+      2099
+    ],
+    "metrics": {
+      "duration_s": 128.59,
+      "cost_usd": 0.069292,
+      "cost_per_min_usd": 0.032331,
+      "response_latency_ms_p50": 2128,
+      "response_latency_ms_p90": 2386,
+      "agent_turns": 5,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.703,
+      "agent_words_per_turn": 51.4,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 970,
+    "prompt_token_count": 4265,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4265
+      }
+    ],
+    "total_token_count": 5235,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-skeptic_bot_check-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 128.5,
+    "error": "",
+    "usage_reports": 5
+  }
+}

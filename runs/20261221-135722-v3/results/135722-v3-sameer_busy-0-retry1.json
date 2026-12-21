@@ -1,0 +1,139 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "135722-v3-sameer_busy-0-retry1",
+  "score": 52.4,
+  "quality_before_gates": 52.4,
+  "hard_fails": [],
+  "failed_checks": [
+    "opening",
+    "listens_and_adapts",
+    "honest_close",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Oh, sorry Sameer! Disturb kiya. Main bas Paris-Switzerland ke baare mein poochne aayi thi. Aap batao, kab free rahoge?",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, sorry Sameer! Disturb kiya. Main bas Paris-Switzerland ke baare mein poochne aayi thi...",
+      "verdict": "fail"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 24.0 words/turn on average, longest turn 29 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aap batao, kab free rahoge? Baad mein call karoon? Ya WhatsApp pe details bhej doon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, sorry Sameer! Disturb kiya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Boss bola na busy hun. RIA: Sorry, sorry! Bilkul pareshan nahi karungi.",
+      "verdict": "fail"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Boss bola na busy hun. RIA: Sorry, sorry! Bilkul pareshan nahi karungi. Aap jab free ho, tab baat karte hain. Take care, drive safely! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria failed to set a specific callback time for tomorrow 7 PM as requested by the persona guidelines.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria handled the initial interruption reasonably well by acknowledging the user was driving, but she failed to immediately close the conversation or secure the requested callback time for tomorrow at 7 PM. When the user expressed irritation (\"boss bola na busy hun\"), Ria should have wrapped up instantly instead of continuing to ask about calling back or sending WhatsApp details in the first turn. Ensure future calls strictly respect the exact callback schedule requested by busy leads without dragging the turn out.",
+  "worst_moment": "Ria continuing to pitch questions about when to call back or sending WhatsApp details right after the user stated they were driving and busy.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 26.88,
+      "cost_usd": 0.013504,
+      "cost_per_min_usd": 0.030146,
+      "response_latency_ms_p50": 2033,
+      "response_latency_ms_p90": 2033,
+      "agent_turns": 2,
+      "caller_turns": 2,
+      "interruptions": 0,
+      "agent_talk_share": 0.775,
+      "agent_words_per_turn": 24.0,
+      "actions": [],
+      "outcome": "call_later"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 850,
+    "prompt_token_count": 3684,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3684
+      }
+    ],
+    "total_token_count": 4534,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-sameer_busy-0-retry1/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 26.8,
+    "error": "",
+    "usage_reports": 2
+  }
+}

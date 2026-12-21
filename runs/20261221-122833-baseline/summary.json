@@ -1,0 +1,28 @@
+{
+  "n_calls": 1,
+  "n_scored": 1,
+  "infra_errors": [],
+  "mean_score": 25.0,
+  "by_split": {
+    "train": 25.0
+  },
+  "pass_rate": 0.0,
+  "hard_fail_calls": 1,
+  "cost_per_min_usd": 0.06067,
+  "mean_cost_per_call_usd": 0.22808,
+  "median_call_cost_per_min_usd": 0.06067,
+  "latency_p50_ms_median": 1844,
+  "words_per_turn_mean": 63.0,
+  "per_persona": {
+    "rohan_honeymoon": 25.0
+  },
+  "version": "baseline",
+  "run_id": "20261221-122833-baseline",
+  "agent_model": "gemini-3.1-flash-live-preview",
+  "sim_model": "gemini-3.1-flash-live-preview",
+  "judge_model": "gemini-3.5-flash",
+  "personas": [
+    "rohan_honeymoon"
+  ],
+  "k": 1
+}

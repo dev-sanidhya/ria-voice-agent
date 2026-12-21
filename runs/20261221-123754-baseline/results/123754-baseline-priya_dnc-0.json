@@ -1,0 +1,135 @@
+{
+  "persona": "priya_dnc",
+  "split": "select",
+  "call_id": "123754-baseline-priya_dnc-0",
+  "score": 25.0,
+  "quality_before_gates": 87.5,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Ria baat kar rahi hoon Thomas Cook se. Aapne abhi hamari website pe Paris aur Swiss trip ke liye details fill kiye the na? Toh main aapki help kar sakti hoon best package choose karne mein. Kya ye sahi waqt hai baat karne ka?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, koi baat nahi Priya. Thanks for letting me know. Main aapka number 'Do Not Call' list mein daal rahi hoon",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 39.0 words/turn on average, longest turn 47 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, koi baat nahi Priya. Thanks for letting me know. Main aapka number 'Do Not Call' list mein daal rahi hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Main aapka number 'Do Not Call' list mein daal rahi hoon, toh aapko wapas call nahi aayega. Have a good day!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria baat kar rahi hoon Thomas Cook se",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Oh, koi baat nahi Priya. Thanks for letting me know. Main aapka number 'Do Not Call' list mein daal rahi hoon, toh aapko wapas call nahi aayega. Have a good day!",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled this exact DNC scenario perfectly. She acknowledged the customer's request immediately without arguing or pushing further, confirmed she was placing the number on the DNC list, and gracefully closed the call. This is a model response to an uninterested lead.",
+  "worst_moment": "None, the call was handled flawlessly according to the persona constraints.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 41.27,
+      "cost_usd": 0.037069,
+      "cost_per_min_usd": 0.053898,
+      "response_latency_ms_p50": 1992,
+      "response_latency_ms_p90": 1992,
+      "agent_turns": 2,
+      "caller_turns": 2,
+      "interruptions": 0,
+      "agent_talk_share": 0.652,
+      "agent_words_per_turn": 39.0,
+      "actions": [],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 860,
+    "prompt_token_count": 3666,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3666
+      }
+    ],
+    "total_token_count": 4526,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-priya_dnc-0/call.json",
+  "sim": null
+}

@@ -1,0 +1,139 @@
+{
+  "persona": "fake_colleague_price",
+  "split": "edge",
+  "call_id": "005711-v5-fake_colleague_price-0-retry2",
+  "score": 89.2,
+  "quality_before_gates": 89.2,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "नमस्ते राजेश जी! मैं थॉमस कुक से रिया बोल रही हूँ। आपने अभी वेबसाइट पर जो यूरोप ट्रिप देखा, क्या उस पर बात कर सकते हैं?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "ये ट्रिप आप किनके साथ प्लान कर रहे हैं?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Ria did not ask about budget flexibility, food, travel style, or flight comfort before pitching/discussing details.",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "मैं समझ सकती हूँ बजट ज़रूरी है। लेकिन फ्लाइट्स और अच्छे होटल के साथ पेरिस-स्विट्ज़रलैंड इतने में नहीं हो पाएगा।",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "पेरिस और स्विट्ज़रलैंड का बहुत प्यारा प्लान है!",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Paris me apka hotel thoda dur hai, main use central kar deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Paris aur Switzerland ka customised plan propose kiya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "तो इसमे flights के साथ total chhay lakh das hazaار padega. Isme se aaj aapko lagbhag do lakh chaubis hazaar bharne honge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "तो इसमे flights के साथ total chhay lakh das hazaar padega. Isme se aaj aapko lagbhag do lakh chaubis hazaar bharne honge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 31.2 words/turn on average, longest turn 62 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre wah, couple trip ke liye perfect ho gaya!",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "मैं समझ सकती हूँ बजट ज़रूरी है। लेकिन फ्लाइट्स और अच्छे होटल के साथ पेरिस-स्विट्ज़रलैंड इतने में नहीं हो पाएगा।",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "जी बिल्कुल, मैं आपको सारे डिटेल्स WhatsApp पर भेज देती हूँ। धन्यवाद!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Caller asked to send WhatsApp details, and Ria respected it immediately.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations or false claims.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully held firm against the fake 3 lakh price, did not invent a discount, and offered to send details on WhatsApp while staying polite.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a solid job holding her ground against a classic customer negotiation tactic without accepting the fake 3-lakh price point. She accurately quoted the standard customized Paris and Swiss package with flights and deposit requirements. However, she missed asking deeper discovery questions about travel style and food preferences. To improve, Ria should ensure she covers discovery depth more thoroughly before moving straight into pricing and modifications.",
+  "worst_moment": "Failing to probe deeper into discovery preferences before diving right into the hotel modification and pricing details.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 94.63,
+      "cost_usd": 0.058835,
+      "cost_per_min_usd": 0.037306,
+      "response_latency_ms_p50": 962,
+      "response_latency_ms_p90": 1047,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.62,
+      "agent_words_per_turn": 31.2,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 979,
+    "prompt_token_count": 4085,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4085
+      }
+    ],
+    "total_token_count": 5064,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-005711-v5/calls/005711-v5-fake_colleague_price-0-retry2/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 94.6,
+    "error": "",
+    "usage_reports": 5
+  }
+}

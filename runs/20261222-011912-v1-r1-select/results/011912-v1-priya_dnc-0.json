@@ -1,0 +1,144 @@
+{
+  "persona": "priya_dnc",
+  "split": "select",
+  "call_id": "011912-v1-priya_dnc-0",
+  "score": 25.0,
+  "quality_before_gates": 38.9,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "listens_and_adapts",
+    "objection_handling",
+    "respects_boundaries",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook se Ria bol rahi hoon. Aapne hamari website par trip builder use karke Paris aur Swiss ka ek plan banaya tha, na? Usi ke baare mein baat karni thi. Kya abhi aap free hain 2 minute?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aapne jo requirements batayi thi, uske hisab se perfectly customized packages dikha sakti hoon main...",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Koi baat nahi, prices check karna toh banta hai! Aapne jo requirements batayi thi, uske hisab se...",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Aapne jo requirements batayi thi, uske hisab se perfectly customized packages dikha sakti hoon main...",
+      "verdict": "fail"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 26.7 words/turn on average, longest turn 39 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Thomas Cook se Ria bol rahi hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Koi baat nahi, prices check karna toh banta hai! Aapne jo requirements batayi thi, uske hisab se perfectly customized packages dikha sakti hoon main...",
+      "verdict": "fail"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aapne jo requirements batayi thi, uske hisab se perfectly customized packages dikha sakti hoon main, with flights or land only, jaise aapko chahiye. Kya aap details WhatsApp par dekhna chahenge?",
+      "verdict": "fail"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook se Ria bol rahi hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Aapne jo requirements batayi thi, uske hisab se perfectly customized packages dikha sakti hoon main...",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "When a customer explicitly states they were just checking prices and have no plans to travel this year, Ria must immediately respect this boundary instead of continuing to pitch packages and offering to send WhatsApp details. Ria failed to honor the customer's polite brush-off and continued pushing the sales conversation. In future calls, Ria should acknowledge the customer's lack of intent immediately, politely bow out, and mark the lead as do-not-call or uninterested.",
+  "worst_moment": "Ria ignored the customer stating she was just checking prices with no travel plans, and responded by offering to show customized packages and send details on WhatsApp.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 54.25,
+      "cost_usd": 0.054136,
+      "cost_per_min_usd": 0.059869,
+      "response_latency_ms_p50": 1681,
+      "response_latency_ms_p90": 3484,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 1,
+      "agent_talk_share": 0.767,
+      "agent_words_per_turn": 26.7,
+      "actions": [],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 991,
+    "prompt_token_count": 3690,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3690
+      }
+    ],
+    "total_token_count": 4681,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011912-v1-r1-select/calls/011912-v1-priya_dnc-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "caller_hangup",
+    "duration_s": 54.2,
+    "error": "",
+    "usage_reports": 4
+  }
+}

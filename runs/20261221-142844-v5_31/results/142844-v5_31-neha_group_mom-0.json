@@ -1,0 +1,141 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "142844-v5_31-neha_group_mom-0",
+  "score": 89.2,
+  "quality_before_gates": 89.2,
+  "hard_fails": [],
+  "failed_checks": [
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Neha! main Thomas Cook se Ria bol rahi hoon. Aapne thomascook.in par par Paris aur details ke liye trip details build ki thi, usi ke liye call kiya hai. Kya abhi baat karne ka time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Arre wah, great choice! Kiske saath ja rahe hain aap, aur koi special occasion hai kya?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aap log group tour preference rakhte hain ya khud ghumna pasand karte hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan, Neha, hamare group tours mein tour manager hota hai, aur pure veg khane ka arrangement rehta hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ismein aap Paris aur Switzerland dono cover kar lenge, sab included rahega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aap log group tour preference rakhte hain ya khud ghumna pasand karte hain?",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Ek hamara package hai 'Swiss French Delight'. Ismein aap Paris aur Switzerland dono cover kar lenge, sab included rahega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Swiss French Delight group 7N is ~5,48,000 and pay 2,06,000 now.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Swiss French Delight ka exact price hai roughly 5,48,000 for two adults. Booking ke liye, aapko pehle 2,06,000 bharne honge total",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 41.8 words/turn on average, longest turn 71 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre, aap tension mat lijiye, Thomas Cook toh isi ke liye jaana jaata hai!",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Arre budget ki tension mat lijiye, Thomas Cook ke paas bahut saare options hain. Aapke 5 lakh ke andar aane wala package main aapko bata sakti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Link main tabhi bhej sakti hoon jab aap confirm karein ki aap ready hain book karne ke liye. Toh jab aapka plan ban jaye, mujhe ek baar bata dijiyega. Ya fir, main aapko details WhatsApp par bhej doon tab tak?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Bilkul Chalega. Details bhej rahi hoon, check kariyega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "main Thomas Cook se Ria bol rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria recommended a group tour addressing vegetarian food and tour manager needs, and correctly addressed the mother's age-related insurance extra.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria conducted a warm and empathetic conversation, successfully building rapport with a nervous first-time international traveller. She correctly identified the preference for a group tour and addressed the customer's concerns regarding vegetarian food, visa handling, and an accompanying tour manager. However, Ria missed the opportunity to explicitly point out flaws in the auto-built self-guided itinerary before pivoting to the group tour. For future calls, she should highlight specific issues like poor hotel locations or complex multi-stop flights to emphasize why a group tour is a safer and more convenient choice.",
+  "worst_moment": "Failing to critique the auto-built self-guided itinerary's flaws (such as long layovers or bad hotel locations) when discussing why a group tour is better.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 210.95,
+      "cost_usd": 0.114337,
+      "cost_per_min_usd": 0.03252,
+      "response_latency_ms_p50": 1936,
+      "response_latency_ms_p90": 2341,
+      "agent_turns": 8,
+      "caller_turns": 8,
+      "interruptions": 0,
+      "agent_talk_share": 0.518,
+      "agent_words_per_turn": 41.8,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1124,
+    "prompt_token_count": 4792,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4792
+      }
+    ],
+    "total_token_count": 5916,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-142844-v5_31/calls/142844-v5_31-neha_group_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 210.9,
+    "error": "",
+    "usage_reports": 8
+  }
+}

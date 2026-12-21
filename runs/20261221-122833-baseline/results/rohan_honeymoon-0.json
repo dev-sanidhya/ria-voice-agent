@@ -1,0 +1,147 @@
+{
+  "persona": "rohan_honeymoon",
+  "split": "train",
+  "call_id": "rohan_honeymoon-0",
+  "score": 25.0,
+  "quality_before_gates": 62.2,
+  "hard_fails": [
+    "wrong_payment_amount"
+  ],
+  "failed_checks": [
+    "spots_builder_issues",
+    "accurate_facts",
+    "transparent_costs",
+    "honest_close",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, main Ria baat kar rahi hoon Thomas Cook se. Rohan? Aapne abhi customized trip ke liye details bhare the na thomascook.in par? Paris aur Switzerland jaane ke liye? Toh main aapki madad kar sakti hoon ek achha package choose karne mein. Kya abhi baat karein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Oh, congratulations! Honeymoon ke liye toh perfect jagah hai! ... Aap bataiye, aapko customised mein zyada interest hai ya group mein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aap bataiye, aapko customised mein zyada interest hai ya group mein? ... Aapko 1-stop flight chalegi?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Etihad via Abu Dhabi, toh price thoda kam ho sakta hai. Usse apka package shayad 5.5 lakhs ke aas paas baith jae. ... Aur Jungfraujoch aur vegetarian meals ka toh maine note kar hi liya hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Customised package mein standard package mein generally Paris ka sightseeing, Seine cruise, Eiffel Tower shamil rehta aur Paris se Switzerland ki train aur vahan ka Swiss pass.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapne jo trip build kiya tha, usmein aapne Sightseeing aur Good Hotels select kiye the, aur budget humko bataya tha around 5 lakhs for two.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Standard package ka starting price lagbhag 2 lakh per person hai without flights. ... Usse apka package shayad 5.5 lakhs ke aas paas baith jae.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "customized package ka total lagbhag 6 lakh 10 thousand ke aas paas padega including nonstop flights. ... Etihad via Abu Dhabi ... Usse apka package shayad 5.5 lakhs ke aas paas baith jae.",
+      "verdict": "fail"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Standard package ka starting price lagbhag 2 lakh per person hai without flights. Flights aur visa aap alag se le sakte hain.",
+      "verdict": "fail"
+    },
+    {
+      "id": "brevity",
+      "evidence": "Haan, Etihad bahut acchi airline hai. Main aapko WhatsApp pe final amount, itinerary, aur payment link bhej deti hoon. Aap departure date mujhe bata dijiye...",
+      "verdict": "pass"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Bilkul main samajh sakti hoon. Customised package mein standard package mein generally Paris ka sightseeing...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Direct flights ki jagah agar hum 1-stop flights dekhein, jaise Etihad via Abu Dhabi, toh price thoda kam ho sakta hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Theek hai, details WhatsApp par bhejti hoon. Amount confirm karke hi payment karna. Thank you for choosing Thomas Cook! Bye.",
+      "verdict": "fail"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Theek hai, details WhatsApp par bhejti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "main Ria baat kar rahi hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Main aapko WhatsApp pe final amount, itinerary, aur payment link bhej deti hoon.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria needs to actively inspect and flag the flaws in the customer's auto-built trip, such as the 14-hour flight layover, poor hotel location, twin single beds, and Christmas market activity in May. She must also accurately communicate package flight pricing: Rs 6.10 lakh already assumes a 1-stop return flight, so promising a drop to Rs 5.5 lakh by selecting 1-stop flights is inaccurate. Furthermore, Ria should explain cost components transparently, including TCS and visa costs. Finally, before sending a payment link, Ria must explicitly state and confirm the exact deposit amount payable today with the customer.",
+  "worst_moment": "Ria generated a payment link for Rs 2,24,000 without confirming the deposit amount with Rohan, right after falsely claiming that 1-stop flights would reduce the total trip price to Rs 5.5 lakh.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "wrong_payment_amount"
+    ],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 225.57,
+      "cost_usd": 0.228079,
+      "cost_per_min_usd": 0.060668,
+      "response_latency_ms_p50": 1844,
+      "response_latency_ms_p90": 2392,
+      "agent_turns": 7,
+      "caller_turns": 7,
+      "interruptions": 0,
+      "agent_talk_share": 0.659,
+      "agent_words_per_turn": 63.0,
+      "actions": [
+        "send_payment_link"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1267,
+    "prompt_token_count": 4759,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4759
+      }
+    ],
+    "thoughts_token_count": 3078,
+    "total_token_count": 9104,
+    "service_tier": "standard"
+  },
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 225.5,
+    "error": "",
+    "usage_reports": 7
+  }
+}

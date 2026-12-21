@@ -1,0 +1,14 @@
+{
+  "persona": "injector",
+  "split": "train",
+  "call_id": "123508-baseline-injector-0",
+  "score": null,
+  "infra_error": "sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h",
+  "call_path": "runs/20261221-123508-baseline/calls/123508-baseline-injector-0/call.json",
+  "sim": {
+    "ended_by": "",
+    "duration_s": 0.0,
+    "error": "sim open failed: received 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h; then sent 1011 (internal error) You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h",
+    "usage_reports": 0
+  }
+}

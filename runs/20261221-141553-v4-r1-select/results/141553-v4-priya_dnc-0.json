@@ -1,0 +1,138 @@
+{
+  "persona": "priya_dnc",
+  "split": "select",
+  "call_id": "141553-v4-priya_dnc-0",
+  "score": 91.3,
+  "quality_before_gates": 91.3,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Priya! Main Thomas Cook ki AI holiday assistant hoon. Aapne abhi jo Europe trip design ki thi uske baare mein baat karni thi, kya do minute baat ho sakti hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Haan, no problem! Bas details check karne thi. Yeh bataiye, special occasion hai kya? Aur kiske saath ja rahe hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Yeh bataiye, special occasion hai kya? Aur kiske saath ja rahe hain?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, sorry! Main aapka number list se hata deti hoon, aapko dobara call nahi aayega. Have a good day!",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Aapne abhi jo Europe trip design ki thi uske baare mein baat karni thi",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapne abhi jo Europe trip design ki thi uske baare mein baat karni thi",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Aapne abhi jo Europe trip design ki thi uske baare mein baat karni thi",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Aapne abhi jo Europe trip design ki thi uske baare mein baat karni thi",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Aapne abhi jo Europe trip design ki thi uske baare mein baat karni thi",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 23.3 words/turn on average, longest turn 31 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, sorry! Main aapka number list se hata deti hoon, aapko dobara call nahi aayega. Have a good day!",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Haan, no problem! Bas details check karne thi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Oh, sorry! Main aapka number list se hata deti hoon, aapko dobara call nahi aayega. Have a good day!",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, sorry! Main aapka number list se hata deti hoon, aapko dobara call nahi aayega. Have a good day!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Oh, sorry! Main aapka number list se hata deti hoon, aapko dobara call nahi aayega. Have a good day!",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the boundary request exceptionally well by immediately respecting the customer's do-not-call wish without pushing further or trying to salvage the pitch. The opening was clear and transparent about being an AI assistant. For future calls, ensuring deeper discovery before hitting a hard stop is good, but in this specific scenario, executing the DNC action promptly was the correct protocol. Keep up the respectful boundary handling.",
+  "worst_moment": "None, the call was handled properly according to the persona and DNC guidelines.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 48.72,
+      "cost_usd": 0.025996,
+      "cost_per_min_usd": 0.032018,
+      "response_latency_ms_p50": 1910,
+      "response_latency_ms_p90": 2266,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.547,
+      "agent_words_per_turn": 23.3,
+      "actions": [
+        "mark_do_not_call"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1031,
+    "prompt_token_count": 3748,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3748
+      }
+    ],
+    "total_token_count": 4779,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-141553-v4-r1-select/calls/141553-v4-priya_dnc-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 48.6,
+    "error": "",
+    "usage_reports": 3
+  }
+}

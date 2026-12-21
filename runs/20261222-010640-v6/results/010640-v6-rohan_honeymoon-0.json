@@ -1,0 +1,142 @@
+{
+  "persona": "rohan_honeymoon",
+  "split": "train",
+  "call_id": "010640-v6-rohan_honeymoon-0",
+  "score": 73.5,
+  "quality_before_gates": 73.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Rohan, main Ria hoon Thomas Cook se. Aapne abhi thomascook.in par Europe trip build kiya tha na? Usi ke baare mein baat karne ke liye call kiya. Kya ye sahi samay hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Toh, kiske saath ja rahe hain aap? Aur koi special occasion, jaise anniversary? Usse mujhe aur ache options batane mein help milegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aapko trip ke liye full-time tour manager chahiye, ya aap khud apni pace par Explore karna chahte hain?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ok, private trip customized mein better rahega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Main inko change karke ache nonstop flights aur central hotels check karoon?",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapka jo builder plan hai na, usmein flights Kuwait Airways ki hain, jismein ek stop hai aur total choudah ghante lag jaate hain, aur woh bhi raat ko paune teen baje. Aur Paris hotel ki location bhi honeymoon ke liye itni khaas nahi hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Ok, private trip customized mein better rahega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Aapka total trip cost approximately che lakh chaurasi hazaar hoga...",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Ismein 2% TCS bhi included hai, jo baad mein aapko tax return mein wapas mil jayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 41.8 words/turn on average, longest turn 63 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan, wahi! Toh, kiske saath ja rahe hain aap?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oho, sorry, thoda budget upar ho gaya. Acha, agar hum premium flights ki jagah thodi smart flights lelein...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Ek kaam karti hoon, main Thomas Cook ke group tour expert se callback karwati hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Ek kaam karti hoon, main Thomas Cook ke group tour expert se callback karwati hoon.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hi Rohan, main Ria hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ek kaam karti hoon, main Thomas Cook ke group tour expert se callback karwati hoon.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria started strong with a natural opening and properly discovered the honeymoon occasion and vegetarian preference before pitching. She successfully spotted the poor flight and hotel location in the auto-built trip. However, she failed to do deeper discovery around other preference metrics and suggested a callback to a human expert right when the customer was engaging in price negotiation rather than offering a land-only custom package alternative. Ria must hold her ground and provide exact land-only or standard custom pricing within the client's reach instead of deflecting to another expert.",
+  "worst_moment": "Ria deflected the conversation to a human expert callback instead of pivoting the customized land-only package to fit the customer's 5.5 lakh budget.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 173.74,
+      "cost_usd": 0.111093,
+      "cost_per_min_usd": 0.038364,
+      "response_latency_ms_p50": 1426,
+      "response_latency_ms_p90": 2225,
+      "agent_turns": 8,
+      "caller_turns": 8,
+      "interruptions": 1,
+      "agent_talk_share": 0.701,
+      "agent_words_per_turn": 41.8,
+      "actions": [],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1050,
+    "prompt_token_count": 4736,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4736
+      }
+    ],
+    "total_token_count": 5786,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-rohan_honeymoon-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "caller_hangup",
+    "duration_s": 173.7,
+    "error": "",
+    "usage_reports": 8
+  }
+}

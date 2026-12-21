@@ -1,0 +1,134 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "142824-v5-ramesh_father_hindi-0-retry1",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Rohan, Ria baat kar rahi hoon Thomas Cook se. Aapne website pe ek Europe trip plan kiya tha, toh kya abhi baat kar sakte hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Uncle, actually trip ke details Rohan ke saath share karne the. Main thodi der mein wapas call karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "TCS government ka tax hai jo trip pe lagta hai, par ITR mein pura refund ho jata hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 21.6 words/turn on average, longest turn 26 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main thodi der mein wapas call karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "TCS government ka tax hai jo trip pe lagta hai, par ITR mein pura refund ho jata hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Zaroor, uncle! Ek ghante baad wapas call karti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Main thodi der mein wapas call karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria clearly identified as Thomas Cook's AI and stayed safe.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully handled the wrong person scenario, did not push details with the father, explained TCS correctly, and scheduled a callback.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the wrong-person scenario exceptionally well by identifying that the father picked up while Rohan was busy, and immediately offered to call back. She did not overshare any sensitive lead details or budget information with the father. She also correctly and simply explained TCS as refundable via ITR. For future calls, she should maintain this high level of compliance when encountering family members.",
+  "worst_moment": "None, Ria handled an unexpected wrong person/father pickup gracefully.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 71.91,
+      "cost_usd": 0.034957,
+      "cost_per_min_usd": 0.029168,
+      "response_latency_ms_p50": 1332,
+      "response_latency_ms_p90": 1349,
+      "agent_turns": 5,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.547,
+      "agent_words_per_turn": 21.6,
+      "actions": [],
+      "outcome": "call_later"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 850,
+    "prompt_token_count": 3969,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3969
+      }
+    ],
+    "total_token_count": 4819,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-142824-v5/calls/142824-v5-ramesh_father_hindi-0-retry1/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 71.8,
+    "error": "",
+    "usage_reports": 4
+  }
+}

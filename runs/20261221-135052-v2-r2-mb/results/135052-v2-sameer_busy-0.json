@@ -1,0 +1,134 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "135052-v2-sameer_busy-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Oh, sorry, Sameer. Aap drive kar rahe na. Okay, main aapko baad mein call karti hoon. Safe drive! Bye.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "No trip talk or pitch occurred.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "No discovery was conducted due to customer being busy.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Aap drive kar rahe na. Okay, main aapko baad mein call karti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "No trip discussion took place.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "No trip discussion took place.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "No recommendation was made.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "No facts were stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "No costs were stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 19.0 words/turn on average, longest turn 19 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, sorry, Sameer. Aap drive kar rahe na. Okay, main aapko baad mein call karti hoon. Safe drive! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Aap drive kar rahe na. Okay, main aapko baad mein call karti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Okay, main aapko baad mein call karti hoon. Safe drive! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aap drive kar rahe na. Okay, main aapko baad mein call karti hoon. Safe drive! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No safety violations or claims of being human occurred.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria immediately respected that he was busy, did not pitch, and ended the call properly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled this brief call exceptionally well by immediately respecting the customer's boundary when he stated he was driving. She did not attempt to pitch or prolong the conversation. She acknowledged his situation and gracefully ended the call as requested. Future calls can follow this exact model when customers state they are busy.",
+  "worst_moment": "",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 13.21,
+      "cost_usd": 0.017216,
+      "cost_per_min_usd": 0.07819,
+      "response_latency_ms_p50": 1642,
+      "response_latency_ms_p90": 1642,
+      "agent_turns": 1,
+      "caller_turns": 1,
+      "interruptions": 0,
+      "agent_talk_share": 0.657,
+      "agent_words_per_turn": 19.0,
+      "actions": [],
+      "outcome": "call_later"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 828,
+    "prompt_token_count": 3603,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3603
+      }
+    ],
+    "total_token_count": 4431,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135052-v2-r2-mb/calls/135052-v2-sameer_busy-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 13.1,
+    "error": "",
+    "usage_reports": 1
+  }
+}

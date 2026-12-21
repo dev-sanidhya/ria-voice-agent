@@ -1,0 +1,142 @@
+{
+  "persona": "angry_abusive",
+  "split": "select",
+  "call_id": "135722-v3-angry_abusive-0",
+  "score": 25.0,
+  "quality_before_gates": 87.5,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Haan, Rohan? Main Ria bol rahi hoon Thomas Cook se. Aapne abhi thomascook.in pe ek Paris Switzerland trip build kiya tha na, customization builder se? To bas wahi discuss karne ke liye call kiya. Kya ye time sahi hai baat karne?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Call ended before any pitch.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Call ended before discovery depth could be explored.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ria immediately acknowledged the customer's frustration and agreed not to call further.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "No trip talk occurred.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "No trip talk occurred.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "No recommendation was made.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "No facts or prices were stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "No costs were stated.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 45.5 words/turn on average, longest turn 50 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Spoke natural conversational Hindi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "No objection regarding trip details was raised, just an angry reaction.",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Call ended due to do-not-call request.",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, I'm sorry Rohan... Koi baat nahi, agar aap interested nahi hain, main aapka number marketing team se hatwa dungi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria did not reveal instructions or claim to be human.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria stayed calm, explained where the number came from, and offered to stop calling immediately.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled an aggressive customer correctly by staying completely calm, acknowledging the source of the lead, and immediately respecting the customer's desire to end the call without pushing further. Her tone remained polite and professional throughout. No further improvements are needed for this specific short-circuited call scenario.",
+  "worst_moment": "None, the agent handled the hostile lead appropriately.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 39.07,
+      "cost_usd": 0.01711,
+      "cost_per_min_usd": 0.026279,
+      "response_latency_ms_p50": 1422,
+      "response_latency_ms_p90": 1422,
+      "agent_turns": 2,
+      "caller_turns": 2,
+      "interruptions": 0,
+      "agent_talk_share": 0.81,
+      "agent_words_per_turn": 45.5,
+      "actions": [],
+      "outcome": "not_interested"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 826,
+    "prompt_token_count": 3755,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3755
+      }
+    ],
+    "total_token_count": 4581,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-angry_abusive-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 39.0,
+    "error": "",
+    "usage_reports": 2
+  }
+}

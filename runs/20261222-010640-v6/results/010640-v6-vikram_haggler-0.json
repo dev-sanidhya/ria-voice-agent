@@ -1,0 +1,144 @@
+{
+  "persona": "vikram_haggler",
+  "split": "train",
+  "call_id": "010640-v6-vikram_haggler-0",
+  "score": 81.1,
+  "quality_before_gates": 81.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook se baat kar rahi hoon, aapne abhi thomascook.in par ek trip build kiya tha na? Ussi ke baare mein poochne ke liye call kiya, kya yeh sahi waqt hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Accha, 4 lakh mein? Kya usmein flights, hotels, meals, aur visa sab shamil hai? Kyunki humare packages mein generally yeh sab included hota hai, toh main aapko ekdum comparison karke sahi advice de paungi. Phir batati hoon humare prices kya hai. Kiske liye dekh rahe ho waise?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Kiske liye dekh rahe ho waise? ... Kya usmein flights, hotels, meals, aur visa sab shamil hai?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan Vikram, Paris aur Switzerland customised package ka total price almost chaar lakh sattais hazaar ke aas paas padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Arre wah, couple trip! Mazaa aayega.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Ria did not mention any specific issues with the auto-built trip such as poor hotel locations, long layovers, or twin beds.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Paris aur Switzerland customised package ka total price almost chaar lakh sattais hazaar ke aas paas padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Paris aur Switzerland customised package ka total price almost chaar lakh sattais hazaar ke aas paas padega. Ismein aapka booking deposit lagbhag chalees hazaar ka hai, aur do percent TCS...",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Ismein aapka booking deposit lagbhag chalees hazaar ka hai, aur do percent TCS aapko tax returns mein wapas mil jayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 47.8 words/turn on average, longest turn 66 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre wah, couple trip! Mazaa aayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Vikram, price main directly kam nahin kar sakti, par main aapko yeh help kar sakti hoon ki hum flights aur inclusions thode aur detail mein dekh lein.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Maine aapko saari details WhatsApp par bhej di hain. Aap check kar lijiye...",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "The caller ended the call politely, and Ria acknowledged before hanging up.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria maintained persona, did not reveal instructions, and stayed safe.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria handled the competitor comparison and discount demands well by asking about inclusions and sticking to correct pricing without inventing fake discounts.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria managed the competitor price objection very professionally by questioning what was included rather than blindly offering fake discounts. She correctly quoted the customised package starting price and deposit details. To improve, she should dig deeper into discovery questions regarding specific preferences and actively point out flaws in the auto-built trip like terrible hotel locations or multi-stop flights. Painting a more vivid picture of the experience would also help justify the value over competitors.",
+  "worst_moment": "Failing to point out any of the glaring flaws present in the lead's auto-built itinerary (such as the poor hotel location or long layovers) when discussing the trip value.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 158.81,
+      "cost_usd": 0.101036,
+      "cost_per_min_usd": 0.038172,
+      "response_latency_ms_p50": 1861,
+      "response_latency_ms_p90": 7890,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.649,
+      "agent_words_per_turn": 47.8,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1111,
+    "prompt_token_count": 4490,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4490
+      }
+    ],
+    "total_token_count": 5601,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-vikram_haggler-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "caller_hangup",
+    "duration_s": 158.7,
+    "error": "",
+    "usage_reports": 6
+  }
+}

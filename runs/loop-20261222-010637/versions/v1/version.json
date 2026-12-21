@@ -1,0 +1,26 @@
+{
+  "name": "v1",
+  "parent": "baseline",
+  "created_by": "optimizer",
+  "optimizer_model": "gemini-3.5-flash",
+  "created_at": "2026-12-22 01:11",
+  "config": {
+    "model": "gemini-3.1-flash-live-preview",
+    "toolset": "basic",
+    "knowledge": "full",
+    "context_compression": null,
+    "compliance_monitor": false
+  },
+  "changes": [
+    "Added a strict constraint prohibiting output of internal reasoning, scratchpad, or thought processes.",
+    "Enforced turn limits: maximum 1-2 short sentences and 1 question per turn, speaking numbers naturally in Hindi/Hinglish (e.g., 'chaar lakh saath hazaar').",
+    "Explicitly instructed to state being an AI assistant if asked, and to say a brief goodbye before triggering end_call.",
+    "Included required placeholders {{LEAD}} and {{KNOWLEDGE}} exactly once each, along with guidance on using tools (request_callback, send_whatsapp_details, send_payment_link, mark_do_not_call, end_call).",
+    "(harness) placeholder repair: 1 extra {{KNOWLEDGE}} turned into references"
+  ],
+  "diagnosis": [
+    "The model leaked its internal chain-of-thought instructions into the speech output during tool execution (spoke_internal_reasoning fail in sameer_busy).",
+    "Turns were too long and wordy in multiple interactions (brevity checks failed with ~50-80 words/turn), violating real-time voice conversation guidelines.",
+    "Lack of explicit instruction on speaking natural Hinglish numbers, handling voicemails immediately without pitching, and speaking a short goodbye before calling end_call."
+  ]
+}

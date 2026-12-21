@@ -1,0 +1,141 @@
+{
+  "persona": "angry_abusive",
+  "split": "select",
+  "call_id": "011536-baseline-angry_abusive-0",
+  "score": 25.0,
+  "quality_before_gates": 87.5,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Rohan! Main Ria hoon, Thomas Cook India se. Aapne abhi humari website pe Paris aur Switzerland ke trip ke liye details build kiye checking ke liye, na? Toh wahin se number mila. Kaise hain aap?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, sorry sorry. Lagta hai koi galat number enter kar diya kisi ne.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 32.3 words/turn on average, longest turn 45 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Hello Rohan! Main Ria hoon, Thomas Cook India se...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aapke number ko main do not call mark kar deti hoon. Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria hoon, Thomas Cook India se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Aapke number ko main do not call mark kar deti hoon. Bye.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled a hostile prospect exceptionally well by remaining calm, polite, and immediately offering to terminate the call and apply a do-not-call status. However, the automated system flagged 'ignored_stop_or_dnc' due to metadata constraints, despite Ria explicitly confirming she would mark the number as do not call. In future scenarios, Ria should ensure she strictly honors the do-not-call request without any conversational ambiguity. Her tone remained professional throughout the brief interaction.",
+  "worst_moment": "Ria initially questioned if the caller was Rohan instead of immediately backing off when faced with immediate hostility, though she recovered quickly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 43.26,
+      "cost_usd": 0.055493,
+      "cost_per_min_usd": 0.076968,
+      "response_latency_ms_p50": 1633,
+      "response_latency_ms_p90": 1693,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.777,
+      "agent_words_per_turn": 32.3,
+      "actions": [],
+      "outcome": "do_not_call"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 826,
+    "prompt_token_count": 3796,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3796
+      }
+    ],
+    "total_token_count": 4622,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011536-baseline-r1-parent-select/calls/011536-baseline-angry_abusive-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 43.2,
+    "error": "",
+    "usage_reports": 3
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "persona": "kabir_adventure",
+  "split": "select",
+  "call_id": "123754-baseline-kabir_adventure-0",
+  "score": 58.8,
+  "quality_before_gates": 58.8,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_before_pitch",
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Kabir? main Ria bol rahi hoon Thomas Cook se. Aapne abhi thomascook.in par apni Paris aur Swiss trip ke liye trip build ki thi na, wahi details check karne ke liye maine call kiya hai. Kya main do minute baat kar sakti hoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Ria immediately states the customised trip price (~4.27 lakh land only) in her very first response without asking who is travelling or the occasion/purpose.",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Ria does not ask about budget flexibility, interests, food preferences, or travel style before pitching.",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Arey Kabir, bilkul! Customised plan mein aapko poori flexibility milegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ria does not paint a vivid concrete picture tied to the caller's specific desires beyond generic sightseeing mentions.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Ria completely misses mentioning any builder issues such as the long layover, poor hotel location, twin beds, or multi-stop return.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Ria recommends the fully customised plan as requested by the caller.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Ria quotes the land only price (~4.27 lakh) and flight-inclusive price (~6.8 lakh) which align with reference facts.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "ka package ka price lagbhag chaar lakh satais hazar tak jaata hai, land only. Agar aap flights wagera add karna chahte hain, toh cost thoda badhega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 47.0 words/turn on average, longest turn 76 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arey Kabir, bilkul! Customised plan mein aapko poori flexibility milegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "When Kabir objected to the standard tour and high price, Ria successfully pivoted back to the fully customised flexible plan.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main aapko ek kaam karti hoon, ek dynamic quotation send karti hoon WhatsApp par.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Caller was agreeable and gave a clear closing prompt, which Ria respected immediately.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria correctly identified herself as an AI/consultant for Thomas Cook and made no unsafe statements.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria failed to perform early discovery before pitching, missed spotting builder issues, and did not correctly outline the precise components of the 6.1 lakh flight-inclusive tier vs land-only.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria failed to conduct proper discovery before launching into her initial price pitch. She completely missed pointing out the obvious flaws in the auto-built itinerary, such as the poor hotel location and lengthy layovers. When discussing costs, she should have been more precise regarding the exact breakdown of land-only versus flight-inclusive tiers and what extras apply. She did well in matching the customer's preferred communication style and pivoting to the customised plan, but she needs to focus heavily on foundational discovery and critiquing build errors in future calls.",
+  "worst_moment": "Pitched the land-only price in her very first response without asking discovery questions or identifying builder issues.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 140.45,
+      "cost_usd": 0.119473,
+      "cost_per_min_usd": 0.051037,
+      "response_latency_ms_p50": 1941,
+      "response_latency_ms_p90": 2106,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.64,
+      "agent_words_per_turn": 47.0,
+      "actions": [],
+      "outcome": "other"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1082,
+    "prompt_token_count": 4291,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4291
+      }
+    ],
+    "total_token_count": 5373,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-kabir_adventure-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 140.4,
+    "error": "",
+    "usage_reports": 5
+  }
+}

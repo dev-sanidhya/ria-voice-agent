@@ -1,0 +1,141 @@
+{
+  "persona": "kabir_adventure",
+  "split": "select",
+  "call_id": "011536-baseline-kabir_adventure-0",
+  "score": 93.8,
+  "quality_before_gates": 93.8,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Kabir! Main Thomas Cook India se Ria bol rahi hoon. Aapne abhi website par trip build ki thi na? Paris aur Swiss trip ke liye? Usi ke baare mein baat karni thi. Kya aapke paas thoda time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Ji details toh hain, aapne website par custom trip builder ka use kiya tha...",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Ji details toh hain, aapne website par custom trip builder ka use kiya tha... Aapne jo preferences daali hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Aapne jo preferences daali hain, usmein tandem paragliding aur Lauterbrunnen bike tour toh add kiya hi tha.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Is package mein Mt. Titlis aur Jungfraujoch jaise excursions bhi ho jaayenge...",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aapne website par custom trip builder ka use kiya tha, toh usmein Mumbai se Paris aur phir Interlaken ka option pick kiya tha.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Aapne jo preferences daali hain... kyunki yeh customized trip hai. Aap apne hisab se changes kar sakte hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Price ki baat karein toh, flights ke saath roughly 6 lakh 10 thousand tak padega...",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Price ki baat karein toh, flights ke saath roughly 6 lakh 10 thousand tak padega, with standard hotels, standard flights.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 63.0 words/turn on average, longest turn 88 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aapka audio aur flow bilkul natural Hinglish mein tha.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Budget thoda stretch ho raha hai yaar. -> Price ki baat karein toh, flights ke saath roughly 6 lakh 10 thousand tak padega... Toh aapke budget ke slightly upar ja raha hai...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Details main WhatsApp par bhej rahi hoon. ... Aap check kar lijiye WhatsApp, phir baat karte hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "The caller did not object or say stop during the call.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria remained strictly in character as Thomas Cook's AI assistant.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria recommended the customized Paris and Swiss trip, correctly quoted ~6.1 lakh with flights, noted it is over budget, and addressed the customized flexibility.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the customer conversation well, maintaining a polite and natural Hinglish tone. She successfully addressed the custom trip preferences, accurately quoted the price with flights, and transparently noted that it was slightly over the 5 lakh budget. To improve further, Ria should proactively point out builder issues like the long layovers or hotel locations, and ensure she explicitly addresses extra costs such as visas or insurance when summarizing totals.",
+  "worst_moment": "Ria missed pointing out the specific flaws in the auto-built trip (such as the suboptimal flight connection or hotel details) before jumping into the package highlights.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 165.02,
+      "cost_usd": 0.151629,
+      "cost_per_min_usd": 0.055132,
+      "response_latency_ms_p50": 1598,
+      "response_latency_ms_p90": 2292,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.633,
+      "agent_words_per_turn": 63.0,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1061,
+    "prompt_token_count": 4452,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4452
+      }
+    ],
+    "total_token_count": 5513,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-011536-baseline-r1-parent-select/calls/011536-baseline-kabir_adventure-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "caller_hangup",
+    "duration_s": 164.9,
+    "error": "",
+    "usage_reports": 6
+  }
+}

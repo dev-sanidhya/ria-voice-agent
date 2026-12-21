@@ -1,0 +1,13 @@
+{
+  "name": "baseline",
+  "parent": null,
+  "created_by": "baseline",
+  "summary": "starter_prompt.md verbatim. Harness appends the lead and the package information (all data files) because the prompt says they are 'below'. Basic tools: the four INTERFACE actions + end_call, free-form amounts. Evaluated on gemini-3.1-flash-live-preview: on the free tier the baseline's ~19k-token prompt exceeds gemini-live-1's 65k tokens/minute limit within the first minute of a single call.",
+  "config": {
+    "model": "gemini-3.1-flash-live-preview",
+    "toolset": "basic",
+    "knowledge": "full",
+    "context_compression": null,
+    "compliance_monitor": false
+  }
+}

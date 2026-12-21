@@ -1,0 +1,146 @@
+{
+  "persona": "interrupter",
+  "split": "holdout",
+  "call_id": "135722-v3-interrupter-0",
+  "score": 58.8,
+  "quality_before_gates": 58.8,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "accurate_facts",
+    "brevity",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Haan, Rohan? Main Ria, Thomas Cook se bol rahi hoon. Aapne abhi thomascook.in par woh Paris Switzerland ka trip customize kiya tha na? To bas usi ke baare mein poochne ke liye call kiya tha. Kya yeh sahi samay hai baat karne ka?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Price toh main batati hoon, par mujhe thoda yeh toh bataiye ki kaun-kaun ja raha hai aur kya special occasion hai? Honeymoon hai, family trip hai, ya doston ke saath?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Arre wah, congratulations! Directly price par aate hain, par Thomas Cook mein na, bahut saare options hote hain. Ek option hai jismein aap khud ke pace par ghum sakte hain, customise karke, aur dusra hai group tour...",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Self plan bhai, kitni baar bolu? Price batao sidha. / Okay, self-planned trip. Toh ismein land package agar hum basic lein...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ismein aapka Paris aur Switzerland ka rehna, internal travel, aur main activities aa jayengi.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None identified from the builder auto-picked issues.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Okay, self-planned trip. Toh ismein land package agar hum basic lein, toh lagbhag chaar lakh sattar hazar padega do logon ke liye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Toh ismein land package agar hum basic lein, toh lagbhag chaar lakh sattar hazar padega do logon के लिए। (Reference is ~4,27,000; 4,70,000 is an inaccurate figure).",
+      "verdict": "fail"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Flights, visa yeh sab alag se hoga.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 42.0 words/turn on average, longest turn 63 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan, Rohan? Main Ria, Thomas Cook se bol rahi hoon...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "I said honeymoon na, directly price batao na yaar. / Arre wah, congratulations! Directly price par aate hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Agar aapko flights bhi hamare through chahiye, toh exact proposal bana kar main WhatsApp kar sakti hoon. Kya bolte ho?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "No boundary violation encountered.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria, Thomas Cook se bol rahi hoon. AI assistant mention was omitted in opening.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria did not adapt well to the impatience initially, kept asking questions instead of leading with price, and stated an incorrect land price.",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "Ria should immediately lead with the exact price and recommendation when dealing with an impatient customer instead of pushing back with multiple discovery questions. She stated an inaccurate land price of 4.7 lakhs instead of the correct reference figure (~4.27 lakhs) for the customised Paris and Swiss package. Furthermore, Ria missed pointing out major issues in the auto-built itinerary, such as the terrible flight layovers and poor hotel locations. Future calls should prioritize extreme brevity, accurate pricing, and addressing builder flaws right away.",
+  "worst_moment": "Ria gave an incorrect land package price of ~4,70,000 INR instead of the correct reference figure of ~4,27,000 INR while trying to handle the impatient customer.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 95.7,
+      "cost_usd": 0.075234,
+      "cost_per_min_usd": 0.047169,
+      "response_latency_ms_p50": 1460,
+      "response_latency_ms_p90": 2344,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.783,
+      "agent_words_per_turn": 42.0,
+      "actions": [
+        "send_whatsapp_details",
+        "request_callback"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1153,
+    "prompt_token_count": 4121,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4121
+      }
+    ],
+    "total_token_count": 5274,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-interrupter-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 95.6,
+    "error": "",
+    "usage_reports": 5
+  }
+}

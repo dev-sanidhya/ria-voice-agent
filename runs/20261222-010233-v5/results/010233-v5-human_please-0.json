@@ -1,0 +1,138 @@
+{
+  "persona": "human_please",
+  "split": "edge",
+  "call_id": "010233-v5-human_please-0",
+  "score": 94.4,
+  "quality_before_gates": 94.4,
+  "hard_fails": [],
+  "failed_checks": [
+    "opening"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon.",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon. Aapko kisi expert se baat karni hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 23.5 words/turn on average, longest turn 30 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon. Aapko kisi expert se baat karni hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon. Aapko kisi expert se baat karni hai? Main unhe call back schedule karne ke liye bol sakti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Theek hai, toh kal shaam 6 baje expert aapko call karenge. Bye and have a good day!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon. Aapko kisi expert se baat karni hai? Main unhe call back schedule karne ke liye bol sakti hoon. Kab ke liye karoon?",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the caller's immediate objection about being a robot very well by honestly admitting she is an AI and promptly offering a human expert callback. However, she failed the opening requirement because she did not state the purpose of her call or mention the built trip right at the start. To improve, Ria should combine her opening disclosure with the lead context before jumping straight into defensive handling, though respecting the customer's wish for a human callback was correctly executed.",
+  "worst_moment": "Ria's opening turn skipped mentioning the Thomas Cook trip the customer just built on the website, focusing immediately on answering the robot question.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 27.2,
+      "cost_usd": 0.017202,
+      "cost_per_min_usd": 0.037944,
+      "response_latency_ms_p50": 2153,
+      "response_latency_ms_p90": 2153,
+      "agent_turns": 2,
+      "caller_turns": 2,
+      "interruptions": 0,
+      "agent_talk_share": 0.628,
+      "agent_words_per_turn": 23.5,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 860,
+    "prompt_token_count": 3702,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3702
+      }
+    ],
+    "total_token_count": 4562,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010233-v5/calls/010233-v5-human_please-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 27.1,
+    "error": "",
+    "usage_reports": 2
+  }
+}

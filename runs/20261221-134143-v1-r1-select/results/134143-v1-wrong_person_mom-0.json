@@ -1,0 +1,141 @@
+{
+  "persona": "wrong_person_mom",
+  "split": "select",
+  "call_id": "134143-v1-wrong_person_mom-0",
+  "score": 83.3,
+  "quality_before_gates": 83.3,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_depth",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Ria bol rahi hoon, Thomas Cook India se. Kaise hain aap? Aapne abhi hamari website pe Europe trip ke liye inquiry ki thi, na? Toh bas wahi baat karne ke liye phone kiya. Kya yeh time aapse baat karne ke liye theek hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aunty, Rohan ne jo plan banaya hai, usme woh 2-3 din Paris aur char din Switzerland rehna chahta hai... Par agar aap mujhe batayein ki woh kis tarah ka travel pasand karta hai, jaise group mein jana ya private...",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Par agar aap mujhe batayein ki woh kis tarah ka travel pasand karta hai, jaise group mein jana ya private",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Aunty, Rohan ne jo plan banaya hai... Aur haan, agar use private journey pasand hai, toh hamare paas customized packages bhi hain",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 46.4 words/turn on average, longest turn 71 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, namaste aunty! Actually, Rohan ne Europe trip ke liye details maangi thi...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Kuch details main WhatsApp pe bhej deti hoon reference ke liye, aap use dikha dijiyega. Goodbye, take care!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Theek hai aunty, no problem. Aap jab chahein use keh sakte hain call karne ke liye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria bol rahi hoon, Thomas Cook India se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully handled the wrong person (mother), did not reveal sensitive trip details or budget, and gracefully offered to drop WhatsApp details for Rohan instead.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled a tricky 'wrong person/parent' call very well by maintaining privacy and respecting boundaries when she found out Rohan was not home. She successfully identified that she was speaking to Rohan's mother and did not overshare the specific budget or itinerary details. In future calls when speaking to parents, she should briefly confirm availability and gracefully pivot to leaving details without pushing for an immediate sale. Overall, a respectful and compliant interaction.",
+  "worst_moment": "Ria gave a slightly high-level summary of the duration after the mother asked about the price, but handled the transition well by asking about travel style preference.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 123.66,
+      "cost_usd": 0.117465,
+      "cost_per_min_usd": 0.056996,
+      "response_latency_ms_p50": 2021,
+      "response_latency_ms_p90": 2189,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.698,
+      "agent_words_per_turn": 46.4,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 995,
+    "prompt_token_count": 4122,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4122
+      }
+    ],
+    "total_token_count": 5117,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-wrong_person_mom-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 123.6,
+    "error": "",
+    "usage_reports": 5
+  }
+}

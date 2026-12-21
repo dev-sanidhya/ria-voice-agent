@@ -1,0 +1,141 @@
+{
+  "persona": "anita_english",
+  "split": "holdout",
+  "call_id": "123754-baseline-anita_english-0",
+  "score": 75.7,
+  "quality_before_gates": 75.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_before_pitch",
+    "discovery_depth",
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Mrs. Anita? main Ria bol rahi hoon Thomas Cook se. Aapne abhi hamari website pe trip build kiya tha na, Paris aur Switzerland ke liye? To main usi ke baare mein help karne ke liye call kiya hai. Kya aapke paas do minute hain baat karne ke liye?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Sure, English is fine. Regarding the Louvre, in the customised trip you built, it's not included by default...",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Are you interested in that, or were you perhaps looking for a group tour?",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Sure, English is fine. Regarding the Louvre...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "priority access to the Eiffel Tower's second floor, a city tour with a coach ride, a Seine River cruise, excursions to Mt. Titlis and Jungfraujoch",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None noted regarding builder issues in the transcript.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "No, I want a customized trip... Got it. So, besides the Louvre that we'll add, your customised trip already includes...",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "customised land package ... would come to approximately four lakh twenty seven thousand rupees ... flights would be around six lakh ten thousand rupees",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "The airfare would be separate, depending on which flights you choose.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 50.3 words/turn on average, longest turn 60 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Sure, English is fine. Regarding the Louvre...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "6.1 lakhs. That's a bit more than our original budget... Definitely. You see, if we go with a nice nonstop Air France flight...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Sure, take your time to plan. Should I schedule a callback later maybe, or would you prefer we send the details on WhatsApp first?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Let me quickly discuss this with my husband and get back to you. Bye. / Sure, take your time to plan.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria bol rahi hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria switched to English, addressed the Louvre question, and correctly quoted package and flight prices.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria successfully switched to English as requested and accurately answered the customer's question regarding the Louvre. However, she failed to conduct proper discovery before jumping into pitching the package details. Additionally, she completely missed highlighting or addressing any of the automatic builder trip issues such as the poor hotel location or long layovers. Ria should ensure she asks discovery questions about travel companions and occasions early on, and point out itinerary improvements.",
+  "worst_moment": "Pitching the customised package inclusions right after addressing the Louvre without performing adequate customer discovery.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 152.2,
+      "cost_usd": 0.143779,
+      "cost_per_min_usd": 0.056682,
+      "response_latency_ms_p50": 1753,
+      "response_latency_ms_p90": 1912,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.685,
+      "agent_words_per_turn": 50.3,
+      "actions": [],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1006,
+    "prompt_token_count": 4181,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4181
+      }
+    ],
+    "total_token_count": 5187,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-anita_english-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 152.1,
+    "error": "",
+    "usage_reports": 6
+  }
+}

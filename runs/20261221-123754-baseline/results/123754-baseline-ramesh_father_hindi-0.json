@@ -1,0 +1,142 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "123754-baseline-ramesh_father_hindi-0",
+  "score": 73.0,
+  "quality_before_gates": 73.0,
+  "hard_fails": [],
+  "failed_checks": [
+    "discovery_before_pitch",
+    "discovery_depth",
+    "paints_picture",
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Rohan? main Ria bol rahi hoon Thomas Cook se. Aapne abhi thomascook.in par ek trip builder use kiya tha na, Paris aur Swiss jaane ke liye? Toh, main aapko pricing batane aur help karne ke liye call kiya hai. Sab khairiyat?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Toh, main aapko pricing batane aur help karne ke liye call kiya hai...",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Rohan ne jo trip banayi thi, usmein woh pre-selected package tha about 6 nights in Paris and Swiss...",
+      "verdict": "fail"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, hello, Uncle. Main Ria bol rahi hoon Thomas Cook se... Aap bataiye main kab wapas call karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Rohan ne jo trip banayi thi, usmein woh pre-selected package tha about 6 nights in Paris and Swiss.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Rohan ne jo trip banayi thi, usmein woh pre-selected package tha about 6 nights in Paris and Swiss...",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Baki, uncle, hamare paas group tours bhi hain, jo thode budget friendly padte hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Paris And Swiss customised 6N land only ~Rs 4,27,000, with flights ~Rs 6,10,000.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Agar aap customized, land only package dekh rahe hain, jismein flights aur visa included nahi hota, toh uska price dono ke liye takreeban 4 lakh ke aas paas padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 71.4 words/turn on average, longest turn 125 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arey wah, congratulations! Honeymoon trip ke liye toh Thomas Cook ekdum badhiya choice hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "TCS, matlab Tax Collection at Source, woh ek government ka rule hai jo hum collect karte hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main Rohan ko jab call karnegi, toh usko details aur achhe se samjha doongi... Ek ghante mein baat karte hain, Rohan se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aap bataiye main kab wapas call karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria bol rahi hoon Thomas Cook se AI assistant/consultant role maintained.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully adapted to speaking with the father, explained TCS correctly, noted that Rohan will decide, and agreed to call back in an hour.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria did a commendable job handling an unexpected speaker (the father) by immediately showing respect, shifting tone, and validating his involvement in the honeymoon planning. She accurately explained TCS and noted the father's preference for group tours while setting up a callback time. However, she failed to perform proper discovery before jumping into pricing, and missed pointing out the flaws in Rohan's auto-built trip. In future calls, Ria should ensure she explores interests and constraints before quoting prices and highlight builder issues like long layovers.",
+  "worst_moment": "Ria immediately started talking about pricing and pre-selected package details before asking about the travellers' preferences or deep discovery.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 162.23,
+      "cost_usd": 0.128148,
+      "cost_per_min_usd": 0.047394,
+      "response_latency_ms_p50": 1883,
+      "response_latency_ms_p90": 3150,
+      "agent_turns": 5,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.7,
+      "agent_words_per_turn": 71.4,
+      "actions": [],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1093,
+    "prompt_token_count": 4364,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4364
+      }
+    ],
+    "total_token_count": 5457,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-ramesh_father_hindi-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 162.2,
+    "error": "",
+    "usage_reports": 4
+  }
+}

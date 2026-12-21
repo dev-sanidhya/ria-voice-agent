@@ -1,0 +1,141 @@
+{
+  "persona": "kabir_adventure",
+  "split": "select",
+  "call_id": "010640-v6-kabir_adventure-0",
+  "score": 93.8,
+  "quality_before_gates": 93.8,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Kabir? Main Ria hoon Thomas Cook se. Aapne abhi hamari website par ek trip design ki thi na, Paris and Switzerland ke liye? Kya main do minute baat kar sakti hoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Arey bilkul! Aapko customised package chahiye khud ke pace par, ya tour manager ke saath group tour? Veg non veg food kaisa preference hai? Aur koi budget limit hai dimaag mein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aapko customised package chahiye khud ke pace par... Veg non veg food kaisa preference hai? Aur koi budget limit hai dimaag mein?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Perfect, flexible customised trip plan karte hain... Paragliding aap wahan directly book kar sakte hain, lagbhag Rs 50,000 ke aas pass ka kharcha aayega dono logon ka.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Paragliding aap wahan directly book kar sakte hain, lagbhag Rs 50,000 ke aas pass ka kharcha aayega dono logon ka.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Accha, flight details mein ek problem hai, kohat flight subah 2:45 ki hai, bahut inconvenient ho jayega. Aur Paris mein hotel location bhi bahut accha nahi hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Waise, Thomas Cook ka Paris And Swiss land package kaisa rahega? Customised hai, aapke pace par chalega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "lagbhag Rs 50,000 ke aas pass ka kharcha aayega dono logon ka",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Uske baad main aapko exact price quote kar paungi.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 41.4 words/turn on average, longest turn 87 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arey bilkul! Aapko customised package chahiye khud ke pace par...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Paragliding aap wahan directly book kar sakte hain, lagbhag Rs 50,000 ke aas pass ka kharcha aayega dono logon ka.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main aapko iske details WhatsApp kar doon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "N/A",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Ria hoon Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria successfully recognised the friends + adventure profile, recommended the customised Paris and Swiss package, honestly noted that paragliding is extra (~50k), and agreed to send details over WhatsApp.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled this call extremely well by quickly establishing rapport in Hinglish and respecting the customer's preference for a flexible, non-group holiday. She successfully spotted the poor flight timing and hotel location issues from the auto-built trip. She correctly addressed the paragliding inquiry with accurate pricing. To improve further, Ria could have proactively outlined the customized land-only versus flight-included package costs during the call instead of deferring the exact quote entirely.",
+  "worst_moment": "None, the call flowed very naturally and addressed all the customer's stated preferences.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 119.56,
+      "cost_usd": 0.079915,
+      "cost_per_min_usd": 0.040104,
+      "response_latency_ms_p50": 2123,
+      "response_latency_ms_p90": 3739,
+      "agent_turns": 5,
+      "caller_turns": 5,
+      "interruptions": 0,
+      "agent_talk_share": 0.65,
+      "agent_words_per_turn": 41.4,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1077,
+    "prompt_token_count": 4268,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4268
+      }
+    ],
+    "total_token_count": 5345,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-kabir_adventure-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 119.5,
+    "error": "",
+    "usage_reports": 5
+  }
+}

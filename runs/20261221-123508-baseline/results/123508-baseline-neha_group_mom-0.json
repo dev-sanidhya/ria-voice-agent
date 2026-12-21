@@ -1,0 +1,139 @@
+{
+  "persona": "neha_group_mom",
+  "split": "train",
+  "call_id": "123508-baseline-neha_group_mom-0",
+  "score": 37.5,
+  "quality_before_gates": 37.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "opening",
+    "persona_success"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Neha, main",
+      "verdict": "fail"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Call disconnected due to technical error.",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hi Neha, main",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "EVENT: {\"type\": \"end\", \"outcome\": \"technical_error\"}",
+      "verdict": "fail"
+    }
+  ],
+  "critique": "The call disconnected almost immediately due to a technical error after Ria uttered 'Hi Neha, main'. Ria did not get a chance to state the company name, reason for calling, or check if it was a good time to speak. Ensure system stability so calls are not dropped mid-sentence. Upon reconnecting, complete a full, warm opening introducing Thomas Cook India and confirming caller availability.",
+  "worst_moment": "Hi Neha, main [Call dropped abruptly due to technical error]",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "no_usage_reports"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 8.16,
+      "cost_usd": 0,
+      "cost_per_min_usd": 0.0,
+      "response_latency_ms_p50": 1815,
+      "response_latency_ms_p90": 1815,
+      "agent_turns": 1,
+      "caller_turns": 1,
+      "interruptions": 0,
+      "agent_talk_share": 0.447,
+      "agent_words_per_turn": 3.0,
+      "actions": [],
+      "outcome": "technical_error"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 761,
+    "prompt_token_count": 3317,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3317
+      }
+    ],
+    "thoughts_token_count": 358,
+    "total_token_count": 4436,
+    "service_tier": "standard"
+  },
+  "call_path": "runs/20261221-123508-baseline/calls/123508-baseline-neha_group_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 8.2,
+    "error": "",
+    "usage_reports": 2
+  }
+}

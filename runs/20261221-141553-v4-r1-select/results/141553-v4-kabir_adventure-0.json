@@ -1,0 +1,138 @@
+{
+  "persona": "kabir_adventure",
+  "split": "select",
+  "call_id": "141553-v4-kabir_adventure-0",
+  "score": 94.1,
+  "quality_before_gates": 94.1,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello Kabir! Main Thomas Cook ki AI holiday assistant hoon. Aapne abhi hamari website par Europe trip plan ki thi na? Uske baare mein baat karne ke liye phone kiya tha. Kya abhi correct time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "So, aap aur aapke dost kab tak travel karna chahte hain? Aur koi specific dates ya occasion?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Paragliding Interlaken mein toh must hai. Waise, aap customized trip chahte hain jismein aapko zyada freedom mile, ya group tour jismein sab kuch managed ho?",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Haan, customised plan mein paragliding hum alag se add kar denge.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Paragliding Interlaken mein toh must hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Waise, maine aapke builder details dekhe, usmein jo hotel auto-pick hua hai na, woh city center se kaafi door hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Main aapko Paris aur Switzerland ka direct package bhejti hoon, flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Do logon ke liye yeh lagbhag pachaas hazaar tak aa jayega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Usmien mostly sab include ho jayega, bas para-gliding aapko alag se karni padegi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 37.3 words/turn on average, longest turn 69 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Arre wah, great! So, aap aur aapke dost kab tak travel karna chahte hain?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Haan, 3 nights Paris bilkul possible hai. Aur main aapko Paris aur Switzerland ka direct package bhejti hoon, flights ke saath.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Done Kabir! Whatsapp par details aa gayi hain. Arjun ke saath check kijiye...",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "na",
+      "verdict": "na"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Main aapko Paris aur Switzerland ka direct package bhejti hoon, flights ke saath. Usmien mostly sab include ho jayega, bas para-gliding aapko alag se karni padegi.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled this call exceptionally well. She recognized the caller and his friend's preferences immediately, correctly recommended the customized Paris and Swiss itinerary, and accurately addressed the builder's hotel location issue. She was transparent about paragliding being an extra cost and successfully sent the WhatsApp details as requested. For future calls, she can provide a more explicit breakdown of the total package cost versus flights when discussing the 5 lakh budget constraint.",
+  "worst_moment": "None, the call flowed very naturally and addressed all the customer's needs.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 141.7,
+      "cost_usd": 0.103823,
+      "cost_per_min_usd": 0.043963,
+      "response_latency_ms_p50": 1708,
+      "response_latency_ms_p90": 2712,
+      "agent_turns": 6,
+      "caller_turns": 6,
+      "interruptions": 0,
+      "agent_talk_share": 0.582,
+      "agent_words_per_turn": 37.3,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 1029,
+    "prompt_token_count": 4383,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4383
+      }
+    ],
+    "total_token_count": 5412,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-141553-v4-r1-select/calls/141553-v4-kabir_adventure-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 141.6,
+    "error": "",
+    "usage_reports": 6
+  }
+}

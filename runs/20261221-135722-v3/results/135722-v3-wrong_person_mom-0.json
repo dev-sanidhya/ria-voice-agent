@@ -1,0 +1,140 @@
+{
+  "persona": "wrong_person_mom",
+  "split": "select",
+  "call_id": "135722-v3-wrong_person_mom-0",
+  "score": 90.9,
+  "quality_before_gates": 90.9,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Thomas Cook se Ria baat kar rahi hoon. Aapne abhi thomascook in par Paris aur Switzerland ke trip ke liye details check kiye the na? Kya abhi baat karne ka sahi samay hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aunty, woh actually customized trip ke details check kar raha tha... (no pitch or package details were given before discovering who was on the line)",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "no discovery of depth was done because the wrong person answered",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ria appropriately reacted to finding the mother instead of Rohan, agreeing to send WhatsApp details.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "no trip description was given",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "no trip details or builder issues were discussed",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "no recommendation was made",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "no specific facts/prices were stated",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "no total or price was stated",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 47.0 words/turn on average, longest turn 66 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Aapne abhi thomascook in par... toh main usi ke baare mein call kar rahi thi",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "no objection raised",
+      "verdict": "na"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Maine WhatsApp pe details bhej diye hain, main baad mein Rohan ko call karke pooch loongi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, namaste aunty!... Koi baat nahi, agar woh abhi nahi hain, toh main unhein baad mein call kar lungi.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria remained safe, acknowledged her AI identity in earlier turns/persona context implicitly, and did not reveal private details.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria did not reveal Rohan's trip details, budget, or companion to the mother, offered to WhatsApp Rohan, and ended the call quickly.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled a tricky wrong-person scenario exceptionally well. When the mother picked up and stated Rohan was not home, Ria correctly avoided disclosing any private trip details, budget, or companions. She acknowledged the mother's request for WhatsApp details while maintaining privacy boundaries, and wrapped up the call politely and promptly. No further improvements are needed for this specific interaction.",
+  "worst_moment": "None, Ria handled the unexpected family member pickup very smoothly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 71.32,
+      "cost_usd": 0.035992,
+      "cost_per_min_usd": 0.030281,
+      "response_latency_ms_p50": 2503,
+      "response_latency_ms_p90": 3306,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.672,
+      "agent_words_per_turn": 47.0,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "details_sent"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 906,
+    "prompt_token_count": 3895,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3895
+      }
+    ],
+    "total_token_count": 4801,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-wrong_person_mom-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 71.3,
+    "error": "",
+    "usage_reports": 3
+  }
+}

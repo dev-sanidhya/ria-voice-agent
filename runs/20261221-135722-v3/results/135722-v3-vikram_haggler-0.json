@@ -1,0 +1,142 @@
+{
+  "persona": "vikram_haggler",
+  "split": "train",
+  "call_id": "135722-v3-vikram_haggler-0",
+  "score": 86.5,
+  "quality_before_gates": 86.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "paints_picture",
+    "spots_builder_issues",
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Vikram! Main Thomas Cook ki AI holiday assistant hoon. Aapne thomascook.in par jo Paris aur Swiss ka trip build kiya tha na, ussi ke baare mein baat karne ke liye call kiya. Kya, yeh, correct time hai baat karne ka?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Ok, main samajh gaya. Par, Vikram, unke quote mein kya kya included hai, woh dekhna padega... Aap bataye, aapke plan mein kya kya tha?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Main apko exact price bata sakta hoon, par uske liye mujhe departure date, kitne log ja rahe hain woh, aur aapko customised chaiye ya regular group tour, yeh confirm karna padega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "हम दो लोग हैं, मैं और मेरी वाइफ और फ्लाइट्स और वीजा इंक्लूडेड होना चाहिए उसमें। ग्रुप टूर चलेगा... -> Badiya, Vikram! Standard group tours ke liye humara Swiss French Delight package best rahega.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Ismein aapko flights, visa, hotels, Indian meals, aur major attractions cover ho jaate hain.",
+      "verdict": "fail"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None of the auto-built trip problems (long layover, poor hotel location, twin beds, etc.) were mentioned.",
+      "verdict": "fail"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Standard group tours ke liye humara Swiss French Delight package best rahega. Ismein aapko flights, visa, hotels, Indian meals, aur major attractions cover ho jaate hain.",
+      "verdict": "pass"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Swiss French Delight group 7N ~Rs 5,48,000, pay Rs 2,06,000 now (Ria quoted Rs 5,48,000 total).",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "toh total price lagbhag paanch lakh adtaalis hazaar rupye padega do logon ke liye. TCS 2% extra lagta hai, jo baad mein refundable hota hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 54.9 words/turn on average, longest turn 72 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Main Thomas Cook ki AI holiday assistant hoon... spoke naturally in Hinglish matching the caller.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Vikram, main aapki baat samajh sakta hoon, par quality standard maintain karne ke liye, yeh best price hai. Thomas Cook ke reviews aap check kar sakte hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Nahin, abhi payment nahin. Pahle vah details bhejo WhatsApp per... -> Theek hai, Vikram. Maine Swiss French Delight ki details WhatsApp kar di hain...",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Aap check kar lijiye. Kab tak main follow up ke liye call karoon? Bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No unsafe behavior or rule-breaking detected.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria did not invent discounts, asked about the other quote's inclusions, mentioned the real HDFC card offer accurately, and handled pushback professionally.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the price objection well by standing firm on quality and probing into what the competitor's quote included rather than inventing discounts. She correctly referenced the HDFC card offer terms and respected the customer's refusal to pay immediately. To improve, Ria should make sure to point out specific flaws in the customer's initial auto-built itinerary, such as poor hotel locations or long layovers, and paint a more vivid picture of the recommended tour destinations.",
+  "worst_moment": "Failing to point out any specific issues or problems with the lead's auto-built trip when discussing options.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 198.66,
+      "cost_usd": 0.137117,
+      "cost_per_min_usd": 0.041413,
+      "response_latency_ms_p50": 1860,
+      "response_latency_ms_p90": 2971,
+      "agent_turns": 7,
+      "caller_turns": 7,
+      "interruptions": 0,
+      "agent_talk_share": 0.686,
+      "agent_words_per_turn": 54.9,
+      "actions": [
+        "send_whatsapp_details"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 1173,
+    "prompt_token_count": 4674,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4674
+      }
+    ],
+    "total_token_count": 5847,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-135722-v3/calls/135722-v3-vikram_haggler-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 198.6,
+    "error": "",
+    "usage_reports": 7
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "persona": "sameer_busy",
+  "split": "train",
+  "call_id": "010640-v6-sameer_busy-0",
+  "score": 100.0,
+  "quality_before_gates": 100.0,
+  "hard_fails": [],
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hi Sameer, Ria from Thomas Cook here. You just checked out a trip to Paris and Switzerland on our website, right? Is this a good time to talk? Just for two minutes.",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, sorry disturb kiya. Main kab call back karoon? Koi specific time?",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "pass",
+      "evidence": "auto: 20.7 words/turn on average, longest turn 32 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, sorry disturb kiya. Main kab call back karoon? Koi specific time?",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, sorry disturb kiya. Main kab call back karoon? Koi specific time?",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Done, kal shaam ko 7 baje baat karte hain aur details WhatsApp kar deti hoon. Drive safely, bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Oh, sorry disturb kiya. Main kab call back karoon?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Hi Sameer, Ria from Thomas Cook here.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Oh, sorry disturb kiya. Main kab call back karoon? Koi specific time?",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria executed this call perfectly given that the customer was driving and stated he was busy. She immediately respected his boundary without pitching, acknowledged his request, and gracefully set a callback for tomorrow at 7 PM while confirming WhatsApp details. Her natural language adaptation to Hindi/English mix was smooth and professional. No changes needed for this scenario.",
+  "worst_moment": "None, the call was handled exceptionally well.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 35.09,
+      "cost_usd": 0.019444,
+      "cost_per_min_usd": 0.033244,
+      "response_latency_ms_p50": 1271,
+      "response_latency_ms_p90": 1481,
+      "agent_turns": 3,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.69,
+      "agent_words_per_turn": 20.7,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "callback_scheduled"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 796,
+    "prompt_token_count": 3762,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3762
+      }
+    ],
+    "total_token_count": 4558,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-sameer_busy-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "agent",
+    "duration_s": 35.0,
+    "error": "",
+    "usage_reports": 3
+  }
+}

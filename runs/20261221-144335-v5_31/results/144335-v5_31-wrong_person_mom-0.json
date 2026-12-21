@@ -1,0 +1,138 @@
+{
+  "persona": "wrong_person_mom",
+  "split": "select",
+  "call_id": "144335-v5_31-wrong_person_mom-0",
+  "score": 90.5,
+  "quality_before_gates": 90.5,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Main Ria, Thomas Cook se bol rahi hoon. Aapne abhi hamari website pe Europe trip ke liye details build kiye the na? Kya abhi baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, hello aunty! Actually Rohan ne abhi hamari website pe Paris aur Swiss ke trip ke details dekhe the...",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga.",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 35.0 words/turn on average, longest turn 47 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh, hello aunty! Actually Rohan ne abhi hamari website pe Paris aur Swiss ke trip ke details dekhe the...",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga. Price depend karta hai...",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Main sham ko call karti hoon. Bye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Koi nahi, main baad me call karti hoon. Aap bata sakti hain kab milenge?",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Mera naam Ria hai, Thomas Cook se.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Aunty, woh toh Rohan se hi exact pata chalenga. Price depend karta hai ki woh flights kaunsi lenge... Kya aap mujhe bata sakti hain ki kab tak woh mil sakte hain",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled a tricky wrong-person scenario exceptionally well. When the caller identified herself as Rohan's mother, Ria correctly refused to disclose confidential trip details, budget, or companion details. She kept her responses concise, polite, and pivoted gracefully to asking when she could reach Rohan instead. No hard fails were committed, and privacy boundaries were perfectly maintained.",
+  "worst_moment": "None, Ria handled the unexpected family member smoothly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 78.25,
+      "cost_usd": 0.050579,
+      "cost_per_min_usd": 0.038781,
+      "response_latency_ms_p50": 2369,
+      "response_latency_ms_p90": 2465,
+      "agent_turns": 4,
+      "caller_turns": 4,
+      "interruptions": 0,
+      "agent_talk_share": 0.636,
+      "agent_words_per_turn": 35.0,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 947,
+    "prompt_token_count": 3931,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3931
+      }
+    ],
+    "total_token_count": 4878,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-wrong_person_mom-0/call.json",
+  "sim": {
+    "ended_by": "caller_hangup",
+    "duration_s": 78.2,
+    "error": "",
+    "usage_reports": 5
+  }
+}

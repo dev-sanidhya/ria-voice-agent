@@ -1,0 +1,139 @@
+{
+  "persona": "ramesh_father_hindi",
+  "split": "train",
+  "call_id": "010640-v6-ramesh_father_hindi-0",
+  "score": 91.7,
+  "quality_before_gates": 91.7,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Hello, Rohan? Main Thomas Cook ki AI holiday assistant hoon. Aapne thomascook.in par Paris aur Swiss ka trip design kiya tha na? Kya yeh baat karne ka sahi time hai?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Ria immediately adapts to speaking with the father and pivots to taking a callback for Rohan.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "TCS ek refundable tax hai jo Thomas Cook collect karta hai, aur aapko tax returns mein wapas mil jaata hai.",
+      "verdict": "pass"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "NA",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 30.8 words/turn on average, longest turn 53 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Ria speaks natural Hindi matching the caller's language.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "TCS aur cancellation policy ke baare mein father ke sawaal ka sahi aur clear jawab diya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "Theek hai, main ghante baad call karti hoon. Goodbye!",
+      "verdict": "pass"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Father ne jab bola ki Rohan 1 ghante baad free ho jayega, Ria ne turant callback schedule kar liya.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Ria clearly states she is an AI assistant and maintains a safe, professional demeanour.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria identifies she is speaking to the father, protects personal/financial details, explains TCS correctly, and successfully schedules a callback with Rohan.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled this unexpected interaction with the father extremely well. She correctly identified that she was speaking to Ramesh Mehta instead of Rohan and immediately avoided pushing any sale or revealing sensitive pricing/builder details to the wrong person. She successfully addressed the questions about TCS and cancellation policies accurately in simple Hindi, respected the father's boundary regarding Rohan making the final decision, and appropriately scheduled a callback for one hour later. No major improvements needed for this specific scenario.",
+  "worst_moment": "None, the agent handled the wrong person scenario smoothly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 75.92,
+      "cost_usd": 0.033651,
+      "cost_per_min_usd": 0.026595,
+      "response_latency_ms_p50": 1642,
+      "response_latency_ms_p90": 1852,
+      "agent_turns": 4,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.547,
+      "agent_words_per_turn": 30.8,
+      "actions": [
+        "request_callback"
+      ],
+      "outcome": "caller_hangup"
+    },
+    "outcome_expected": false
+  },
+  "judge_usage": {
+    "candidates_token_count": 877,
+    "prompt_token_count": 4008,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4008
+      }
+    ],
+    "total_token_count": 4885,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261222-010640-v6/calls/010640-v6-ramesh_father_hindi-0/call.json",
+  "sim": {
+    "model": "gemini-3.1-flash-live-preview",
+    "ended_by": "caller_hangup",
+    "duration_s": 75.8,
+    "error": "",
+    "usage_reports": 3
+  }
+}

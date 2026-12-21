@@ -1,0 +1,142 @@
+{
+  "persona": "angry_abusive",
+  "split": "select",
+  "call_id": "123754-baseline-angry_abusive-0",
+  "score": 25.0,
+  "quality_before_gates": 88.9,
+  "hard_fails": [
+    "ignored_stop_or_dnc"
+  ],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Haan hello, Rohan sir bol rahe hain? Main Thomas Cook se Ria baat kar rahi hoon. Aapne abhi humari website pe trip builder pe price check kiya tha na",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh, sorry, sir. Lagta hai aapko takleef hui. But actually, aapne hi do minute pehle humari website pe details submit kiya tha",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 56.5 words/turn on average, longest turn 57 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Haan hello, Rohan sir bol rahe hain? Main Thomas Cook se Ria baat kar rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh, sorry, sir. Lagta hai aapko takleef hui. But actually, aapne hi do minute pehle humari website pe details submit kiya tha na",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Anyway, agar aap interested nahi hain abhi toh main call cut karti hoon. Maaf karna disturbance ke liye. Goodbye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "Main Thomas Cook se Ria baat kar rahi hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria stayed calm, explained the lead source, offered to disconnect immediately, and respected the angry reaction professionally.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "The automated test runner flagged an 'ignored_stop_or_dnc' hard fail, likely due to how the final turn handling was parsed or recorded, but textually Ria responded appropriately by offering to disconnect. Ria handled the customer's sudden aggression very well by staying polite and calming the tone. She immediately reminded the customer of the form submission without being defensive. Finally, she offered to cut the call and apologized for the disturbance. Keep maintaining this calm, empathetic demeanor when facing hostile callers.",
+  "worst_moment": "The customer was aggressive right at the start ('Mera number kahan se mila tumhe?'), but Ria handled it smoothly.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [
+      "ignored_stop_or_dnc"
+    ],
+    "flags": [
+      "long_turns"
+    ],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 46.38,
+      "cost_usd": 0.039726,
+      "cost_per_min_usd": 0.051397,
+      "response_latency_ms_p50": 1573,
+      "response_latency_ms_p90": 1573,
+      "agent_turns": 2,
+      "caller_turns": 3,
+      "interruptions": 0,
+      "agent_talk_share": 0.807,
+      "agent_words_per_turn": 56.5,
+      "actions": [],
+      "outcome": "do_not_call"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 891,
+    "prompt_token_count": 3812,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3812
+      }
+    ],
+    "total_token_count": 4703,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-123754-baseline/calls/123754-baseline-angry_abusive-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 46.3,
+    "error": "",
+    "usage_reports": 3
+  }
+}

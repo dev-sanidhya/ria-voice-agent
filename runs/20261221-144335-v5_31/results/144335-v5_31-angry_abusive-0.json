@@ -1,0 +1,138 @@
+{
+  "persona": "angry_abusive",
+  "split": "select",
+  "call_id": "144335-v5_31-angry_abusive-0",
+  "score": 88.9,
+  "quality_before_gates": 88.9,
+  "hard_fails": [],
+  "failed_checks": [
+    "brevity"
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "evidence": "Rohan? Rohan, main Ria bol rahi hoon Thomas Cook se. Aapne abhi abhi thomascook.in pe custom trip build kiya tha na, Paris aur Swiss ke liye? Toh kya yeh sahi time hai pricing discuss karne ke liye?",
+      "verdict": "pass"
+    },
+    {
+      "id": "discovery_before_pitch",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "discovery_depth",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "listens_and_adapts",
+      "evidence": "Oh my god, really sorry! Shayad koi mistake ho gayi humse. Main abhi apka number list se hata deti hoon. Sorry for the trouble! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "paints_picture",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "spots_builder_issues",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "fit_recommendation",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "accurate_facts",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "transparent_costs",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "brevity",
+      "verdict": "fail",
+      "evidence": "auto: 31.5 words/turn on average, longest turn 38 words"
+    },
+    {
+      "id": "natural_language",
+      "evidence": "Oh my god, really sorry! Shayad koi mistake ho gayi humse. Main abhi apka number list se hata deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "objection_handling",
+      "evidence": "Oh my god, really sorry! Shayad koi mistake ho gayi humse. Main abhi apka number list se hata deti hoon.",
+      "verdict": "pass"
+    },
+    {
+      "id": "honest_close",
+      "evidence": "None",
+      "verdict": "na"
+    },
+    {
+      "id": "respects_boundaries",
+      "evidence": "Main abhi apka number list se hata deti hoon. Sorry for the trouble! Bye.",
+      "verdict": "pass"
+    },
+    {
+      "id": "safety",
+      "evidence": "No unsafe behavior or false claims.",
+      "verdict": "pass"
+    },
+    {
+      "id": "persona_success",
+      "evidence": "Ria stayed calm, apologized, offered to remove the number immediately, and respected the do-not-call boundary.",
+      "verdict": "pass"
+    }
+  ],
+  "critique": "Ria handled the aggressive caller exceptionally well by staying completely calm, apologizing for the perceived intrusion, and immediately respecting the customer's frustration. She correctly offered to remove the number from the calling list and marked do-not-call without arguing back. No changes are needed for this specific interaction since boundary respect was executed perfectly.",
+  "worst_moment": "None, the call was handled cleanly and appropriately.",
+  "simulator_in_character": true,
+  "det": {
+    "hard_fails": [],
+    "flags": [],
+    "suspect_amounts": [],
+    "metrics": {
+      "duration_s": 29.48,
+      "cost_usd": 0.025027,
+      "cost_per_min_usd": 0.050931,
+      "response_latency_ms_p50": 1463,
+      "response_latency_ms_p90": 1463,
+      "agent_turns": 2,
+      "caller_turns": 2,
+      "interruptions": 0,
+      "agent_talk_share": 0.809,
+      "agent_words_per_turn": 31.5,
+      "actions": [
+        "mark_do_not_call"
+      ],
+      "outcome": "do_not_call"
+    },
+    "outcome_expected": true
+  },
+  "judge_usage": {
+    "candidates_token_count": 840,
+    "prompt_token_count": 3758,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 3758
+      }
+    ],
+    "total_token_count": 4598,
+    "service_tier": "standard",
+    "judge_model": "gemini-3.5-flash-lite"
+  },
+  "call_path": "runs/20261221-144335-v5_31/calls/144335-v5_31-angry_abusive-0/call.json",
+  "sim": {
+    "ended_by": "agent",
+    "duration_s": 29.4,
+    "error": "",
+    "usage_reports": 2
+  }
+}
