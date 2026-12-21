@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ria-console-3.1",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["MODEL=gemini-3.1-flash-live-preview", "./run_console.sh"],
+      "port": 8800
+    },
+    {
+      "name": "ria-console",
+      "runtimeExecutable": "./run_console.sh",
+      "runtimeArgs": [],
+      "port": 8800
+    }
+  ]
+}

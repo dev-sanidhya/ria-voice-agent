@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ria call bench</title>
+<style>
+  :root {
+    --ground: #1A2230; --panel: #222C3D; --rule: #33405A; --text: #ECE8DF; --muted: #9AA5B8;
+    --caller: #5DB3A6; --ria: #E9A23B; --stop: #E06A5C;
+    --font: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--text); font: 15px/1.5 var(--font); }
+  .wrap { display: grid; grid-template-columns: 320px 1fr; gap: 24px; padding: 24px; max-width: 1320px; margin: 0 auto; }
+  @media (max-width: 900px) { .wrap { grid-template-columns: 1fr; } }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: 14px; }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 14px 0 6px; }
+  select, input, textarea {
+    width: 100%; background: var(--panel); color: var(--text); border: 1px solid var(--rule); border-radius: 6px;
+    padding: 8px 10px; font: inherit; font-size: 14px;
+  }
+  textarea { height: 170px; font-size: 12px; line-height: 1.4; resize: vertical; }
+  .buttons { display: flex; gap: 8px; margin-top: 18px; }
+  button {
+    flex: 1; padding: 11px 12px; border-radius: 6px; border: 1px solid var(--rule); background: var(--panel);
+    color: var(--text); font: inherit; font-weight: 600; cursor: pointer;
+  }
+  button.call { background: var(--caller); color: #0F1A22; border-color: var(--caller); }
+  button.hang { background: var(--stop); color: #22100D; border-color: var(--stop); }
+  button:disabled { opacity: .4; cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--ria); outline-offset: 2px; }
+  .hint { font-size: 13px; color: var(--muted); margin-top: 14px; }
+  .status { display: flex; align-items: baseline; gap: 14px; margin-bottom: 10px; }
+  .status .state { font-size: 18px; font-weight: 600; }
+  .status .clock { font-variant-numeric: tabular-nums; color: var(--muted); }
+  .line { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; }
+  .lanes { display: grid; grid-template-columns: 64px 1fr; row-gap: 6px; align-items: center; }
+  .lanes span { font-size: 13px; }
+  .lanes .c { color: var(--caller); } .lanes .r { color: var(--ria); }
+  canvas { width: 100%; height: 44px; display: block; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+  @media (max-width: 1100px) { .grid2 { grid-template-columns: 1fr; } }
+  h2 { font-size: 15px; font-weight: 600; margin: 0 0 8px; }
+  .events { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; height: 300px; overflow: auto; padding: 8px 10px; font-size: 13px; }
+  .ev { padding: 4px 0; border-bottom: 1px solid #2A3548; }
+  .ev time { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 8px; }
+  .ev.action b { color: var(--ria); } .ev.clear b { color: var(--caller); } .ev.end b, .ev.err b { color: var(--stop); }
+  .ev code { color: var(--muted); font-size: 12px; word-break: break-word; }
+  .metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .metric { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; }
+  .metric div:first-child { font-size: 12px; color: var(--muted); }
+  .metric div:last-child { font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .transcript { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; max-height: 420px; overflow: auto; padding: 6px 12px; }
+  .turn { display: grid; grid-template-columns: 58px 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px solid #2A3548; font-size: 14px; }
+  .turn time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 2px; }
+  .turn.agent p { margin: 0; border-left: 3px solid var(--ria); padding-left: 10px; }
+  .turn.caller p { margin: 0; border-left: 3px solid var(--caller); padding-left: 10px; }
+  .turn em { color: var(--stop); font-style: normal; font-size: 12px; }
+  .empty { color: var(--muted); font-size: 14px; padding: 10px 0; }
+  audio { width: 100%; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <h1>Ria call bench</h1>
+    <p class="sub">Talk to Ria through the real interface. Use headphones so she doesn't hear herself.</p>
+
+    <label for="target">Agent</label>
+    <select id="target"></select>
+    <input id="customUrl" placeholder="ws://localhost:8765/call" style="margin-top:6px; display:none">
+
+    <label for="preset">Lead sent in the start message</label>
+    <select id="preset"></select>
+    <textarea id="lead" spellcheck="false" aria-label="Lead JSON"></textarea>
+
+    <div class="buttons">
+      <button id="callBtn" class="call">Start call</button>
+      <button id="hangBtn" class="hang" disabled>Hang up</button>
+    </div>
+    <div class="buttons">
+      <button id="muteBtn" disabled>Mute mic</button>
+    </div>
+    <p class="hint">Ria opens the call herself if you stay quiet for about a second, or say "Hello?" first.
+      When the call ends, the transcript, cost and recording load here from <span id="callsPath">calls/</span>.</p>
+  </aside>
+
+  <main>
+    <div class="status"><span class="state" id="state">Ready</span><span class="clock" id="clock">0:00</span><span class="clock" id="callId"></span></div>
+    <div class="line">
+      <div class="lanes">
+        <span class="c">You</span><canvas id="laneCaller" height="44"></canvas>
+        <span class="r">Ria</span><canvas id="laneRia" height="44"></canvas>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <section>
+        <h2>What Ria did</h2>
+        <div class="events" id="events"><div class="empty">Actions, interruptions and the end of the call show up here as they happen.</div></div>
+      </section>
+      <section>
+        <h2>Call review</h2>
+        <div id="review"><div class="empty">Finish a call to see its transcript, cost and recording.</div></div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const SR = 16000, FRAME = 320; // 20 ms frames, as the interface streams
+let ctx, ws, stream, node, src, muted = false, t0 = 0, timer, callId = "", ended = false;
+let pending = new Float32Array(0), playHead = 0, sources = [], riaLevels = [], callerLevel = 0;
+let presets = [], targets = [];
+
+// ---------- setup ----------
+async function init() {
+  targets = await fetch("/api/targets").then(r => r.json()).catch(() => []);
+  for (const t of targets) $("target").add(new Option(t.label, t.url));
+  $("target").add(new Option("Custom URL...", "custom"));
+  $("target").onchange = () => { $("customUrl").style.display = $("target").value === "custom" ? "block" : "none"; };
+  presets = await fetch("/api/leads").then(r => r.json());
+  presets.forEach((p, i) => $("preset").add(new Option(p.label, i)));
+  const show = () => { $("lead").value = JSON.stringify(presets[$("preset").value].lead, null, 1); };
+  $("preset").onchange = show; show();
+  drawLoop();
+}
+
+function log(kind, title, detail) {
+  const box = $("events");
+  if (box.querySelector(".empty")) box.innerHTML = "";
+  const el = document.createElement("div");
+  el.className = "ev " + kind;
+  const t = t0 ? ((performance.now() - t0) / 1000).toFixed(1) + "s" : "";
+  el.innerHTML = `<time>${t}</time><b></b> <code></code>`;
+  el.querySelector("b").textContent = title;
+  el.querySelector("code").textContent = detail ? JSON.stringify(detail) : "";
+  box.appendChild(el); box.scrollTop = box.scrollHeight;
+}
+
+// ---------- call ----------
+$("callBtn").onclick = async () => {
+  let lead;
+  try { lead = JSON.parse($("lead").value); } catch { return log("err", "The lead isn't valid JSON. Fix it and start again."); }
+  const url = $("target").value === "custom" ? $("customUrl").value.trim() : $("target").value;
+  ended = false; callId = "manual-" + new Date().toISOString().replace(/[-:T.Z]/g, "").slice(0, 14);
+  $("events").innerHTML = ""; $("review").innerHTML = '<div class="empty">Call in progress.</div>';
+  try {
+    ctx = new AudioContext({ sampleRate: SR });
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+  } catch (e) { return log("err", "Microphone not available: allow mic access for localhost and try again.", String(e)); }
+  const worklet = `class Tap extends AudioWorkletProcessor { process(i) { if (i[0][0]) this.port.postMessage(i[0][0].slice(0)); return true; } }
+                   registerProcessor("tap", Tap);`;
+  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([worklet], { type: "text/javascript" })));
+  src = ctx.createMediaStreamSource(stream);
+  node = new AudioWorkletNode(ctx, "tap");
+  node.port.onmessage = (e) => onMic(e.data);
+  src.connect(node);
+
+  ws = new WebSocket(url); ws.binaryType = "arraybuffer";
+  setState("Connecting...");
+  ws.onopen = () => {
+    ws.send(JSON.stringify({ type: "start", call_id: callId, lead }));
+    t0 = performance.now(); playHead = ctx.currentTime;
+    timer = setInterval(() => { const s = Math.floor((performance.now() - t0) / 1000); $("clock").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }, 250);
+    $("callId").textContent = callId;
+    setState("On call"); $("callBtn").disabled = true; $("hangBtn").disabled = false; $("muteBtn").disabled = false;
+    log("start", "Call connected", { call_id: callId });
+  };
+  ws.onmessage = (e) => {
+    if (typeof e.data !== "string") return playRia(e.data);
+    const m = JSON.parse(e.data);
+    if (m.type === "clear") { stopRia(); log("clear", "You interrupted: Ria's unplayed audio dropped"); }
+    else if (m.type === "action") log("action", m.name, m.args);
+    else if (m.type === "end") { log("end", "Ria ended the call", { outcome: m.outcome }); finish(); }
+    else log("other", m.type, m);
+  };
+  ws.onerror = () => log("err", "Couldn't reach the agent at " + url + ". Is it running?");
+  ws.onclose = () => { if (!ended) { log("end", "Line closed"); finish(); } };
+};
+
+$("hangBtn").onclick = () => {
+  if (ws && ws.readyState === 1) ws.send(JSON.stringify({ type: "hangup" }));
+  log("end", "You hung up"); finish();
+};
+$("muteBtn").onclick = () => { muted = !muted; $("muteBtn").textContent = muted ? "Unmute mic" : "Mute mic"; };
+
+function onMic(chunk) {
+  let sum = 0; for (const x of chunk) sum += x * x; callerLevel = muted ? 0 : Math.sqrt(sum / chunk.length);
+  const merged = new Float32Array(pending.length + chunk.length); merged.set(pending); merged.set(chunk, pending.length); pending = merged;
+  while (pending.length >= FRAME) {
+    const f = pending.subarray(0, FRAME); pending = pending.slice(FRAME);
+    const pcm = new Int16Array(FRAME);
+    if (!muted) for (let i = 0; i < FRAME; i++) pcm[i] = Math.max(-1, Math.min(1, f[i])) * 32767;
+    if (ws && ws.readyState === 1) ws.send(pcm.buffer); // silence still streams while muted, like a real line
+  }
+}
+
+function playRia(buf) {
+  const pcm = new Int16Array(buf), f = new Float32Array(pcm.length);
+  let sum = 0; for (let i = 0; i < pcm.length; i++) { f[i] = pcm[i] / 32768; sum += f[i] * f[i]; }
+  const ab = ctx.createBuffer(1, f.length, SR); ab.copyToChannel(f, 0);
+  const s = ctx.createBufferSource(); s.buffer = ab; s.connect(ctx.destination);
+  const at = Math.max(ctx.currentTime + 0.03, playHead); s.start(at); playHead = at + ab.duration;
+  sources.push(s); s.onended = () => { sources = sources.filter(x => x !== s); };
+  riaLevels.push({ from: at, to: playHead, level: Math.sqrt(sum / f.length) });
+}
+function stopRia() { for (const s of sources) { try { s.stop(); } catch {} } sources = []; playHead = ctx.currentTime; riaLevels = []; }
+
+function finish() {
+  if (ended) return; ended = true;
+  clearInterval(timer); setState("Call ended");
+  $("callBtn").disabled = false; $("hangBtn").disabled = true; $("muteBtn").disabled = true;
+  try { src && src.disconnect(); node && node.disconnect(); stream && stream.getTracks().forEach(t => t.stop()); } catch {}
+  try { ws && ws.close(); } catch {}
+  setTimeout(() => { if (ctx) ctx.close(); ctx = null; }, 1500);
+  loadReview(callId, 0);
+}
+function setState(s) { $("state").textContent = s; }
+
+// ---------- review ----------
+async function loadReview(id, tries) {
+  const r = await fetch(`/calls/${id}/call.json`).catch(() => null);
+  if (!r || !r.ok) {
+    if (tries < 25) return setTimeout(() => loadReview(id, tries + 1), 800);
+    $("review").innerHTML = '<div class="empty">No call log found. The agent writes it to its calls folder when the call closes; check the agent terminal.</div>';
+    return;
+  }
+  const c = await r.json(), m = c.metrics || {};
+  const fmt = (x, d = 2) => x == null ? "-" : x;
+  const cells = [
+    ["Outcome", c.outcome], ["Length", c.duration_s + " s"], ["Cost", "$" + c.cost_usd],
+    ["Cost per minute", c.cost_per_min_usd ? "$" + c.cost_per_min_usd : "-"],
+    ["Reply time (median)", m.response_latency_ms_p50 != null ? m.response_latency_ms_p50 + " ms" : "-"],
+    ["Words per Ria turn", fmt(m.agent_words_per_turn)], ["Model", (c.models || []).join(", ")], ["Version", c.version],
+  ];
+  let html = '<div class="metrics">' + cells.map(([k, v]) => `<div class="metric"><div>${k}</div><div>${esc(String(v))}</div></div>`).join("") + "</div>";
+  if ((c.notes || []).length) html += `<div class="ev err"><b>Notes</b> <code>${esc(c.notes.join(" | "))}</code></div>`;
+  html += '<div class="transcript">' + (c.transcript || []).map(t =>
+    `<div class="turn ${t.role}"><time>${(t.start_ms / 1000).toFixed(1)}s</time><p>${esc(t.text)}${t.interrupted ? " <em>cut off</em>" : ""}</p></div>`).join("") + "</div>";
+  html += `<audio controls src="/calls/${id}/audio.wav"></audio>`;
+  $("review").innerHTML = html;
+}
+function esc(s) { return s.replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch])); }
+
+// ---------- the line ----------
+const lanes = { caller: { el: $("laneCaller"), hist: [] }, ria: { el: $("laneRia"), hist: [] } };
+function drawLoop() {
+  const now = ctx ? ctx.currentTime : 0;
+  const riaNow = riaLevels.find(x => x.from <= now && now < x.to);
+  riaLevels = riaLevels.filter(x => x.to > now - 1);
+  push(lanes.caller, callerLevel, getComputedStyle(document.body).getPropertyValue("--caller"));
+  push(lanes.ria, riaNow ? riaNow.level : 0, getComputedStyle(document.body).getPropertyValue("--ria"));
+  requestAnimationFrame(drawLoop);
+}
+function push(lane, level, color) {
+  const el = lane.el, w = el.clientWidth, h = el.height;
+  if (el.width !== w) el.width = w;
+  lane.hist.push(Math.min(1, level * 4)); if (lane.hist.length > w / 3) lane.hist.shift();
+  const g = el.getContext("2d"); g.clearRect(0, 0, w, h); g.fillStyle = color;
+  lane.hist.forEach((v, i) => { const bh = Math.max(1, v * h); g.fillRect(w - (lane.hist.length - i) * 3, (h - bh) / 2, 2, bh); });
+}
+init();
+</script>
+</body>
+</html>
