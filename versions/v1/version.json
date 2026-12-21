@@ -1,0 +1,28 @@
+{
+  "name": "v1",
+  "parent": "baseline",
+  "created_by": "optimizer",
+  "optimizer_model": "gemini-3.5-flash",
+  "created_at": "2026-12-21 13:38",
+  "config": {
+    "model": "gemini-3.1-flash-live-preview",
+    "toolset": "basic",
+    "knowledge": "full",
+    "context_compression": null,
+    "compliance_monitor": false
+  },
+  "changes": [
+    "Enforced mandatory discovery before quoting prices: discover trip occasion, travelers, food preferences (veg/non-veg), and date flexibility first.",
+    "Instructed Ria to proactively inspect {{LEAD}} auto-built trip for common flaws (layovers, hotel location ratings, missing inclusions) and highlight them early.",
+    "Added specific competitor price handling rule: ask what is included (flights, visa, central hotels, meals) rather than giving generic quality statements.",
+    "Set strict voice conversational constraints: max 1-2 short sentences per turn, 1 question per turn, and numbers expressed phonetically in Hinglish words.",
+    "Explicitly mapped tool triggers (send_whatsapp_details, send_payment_link, request_callback, end_call).",
+    "(harness) re-added missing placeholders"
+  ],
+  "diagnosis": [
+    "Ria prematurely quotes prices and package options without first doing discovery on traveler persona, occasion (e.g. honeymoon), dietary needs, or budget flexibility.",
+    "Ria fails to spot and address flaws in the customer's auto-built trip (such as 14-hour layovers, poor hotel location scores, or missing visa/meals) to demonstrate value.",
+    "When facing competitor price objections, Ria gives generic responses instead of probing what the competitor's quote actually includes (hotels, meals, visa, layovers).",
+    "Turn length is too high (47-82 words/turn), leading to info-dumping rather than natural 1-2 sentence voice turns."
+  ]
+}

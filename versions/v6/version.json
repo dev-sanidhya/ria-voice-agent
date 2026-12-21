@@ -1,0 +1,26 @@
+{
+  "name": "v6",
+  "parent": "v5",
+  "created_by": "engineer",
+  "summary": "Candidate, not yet evaluated: v5 + two prompt rules from listening to v5 calls. Same config as v5 (gemini-live-1). Evaluate with: python -m improve.evaluate --version v6 --split all (needs gemini-live-1 quota).",
+  "changes": [
+    "Never estimate a cost that is not in the facts (v5 invented a visa estimate 'bees se pachees hazaar')",
+    "Builder-flaw step made explicit: name the 1-2 problems yourself, right after discovery and before any price (v5 named the Kuwait flight but let the caller raise the layover)"
+  ],
+  "config": {
+    "voice": "Kore",
+    "language_code": "en-IN",
+    "toolset": "guarded",
+    "knowledge": "factsheet",
+    "vad": {
+      "end": "HIGH",
+      "silence_ms": 400
+    },
+    "context_compression": {
+      "trigger_tokens": 24000,
+      "target_tokens": 12000
+    },
+    "compliance_monitor": true,
+    "model": "gemini-live-1"
+  }
+}

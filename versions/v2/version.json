@@ -1,0 +1,24 @@
+{
+  "name": "v2",
+  "parent": "v1",
+  "created_by": "optimizer",
+  "optimizer_model": "gemini-3.5-flash",
+  "created_at": "2026-12-21 13:50",
+  "config": {
+    "model": "gemini-3.1-flash-live-preview",
+    "toolset": "basic",
+    "knowledge": "full",
+    "context_compression": null,
+    "compliance_monitor": false
+  },
+  "changes": [
+    "Enforced a strict brevity limit of max 20 words / 1-2 short sentences per turn for natural speech-to-speech cadence.",
+    "Made explicit builder flaw detection mandatory: Ria must inspect {{LEAD}} for bad layovers, hotel location ratings, or missing inclusions, and mention the exact flaw to the customer before pitching options.",
+    "Reinforced single-question discovery turns and strict tool usage rules (saying goodbye before end_call).",
+    "(harness) re-added missing placeholders"
+  ],
+  "diagnosis": [
+    "Turn length exceeded target brevity limits (words/turn reached 40-45 words instead of staying under 25 words).",
+    "Ria failed to explicitly point out specific flaws (e.g., long layovers, poor hotel location scores, missing visa/transfers) from the customer's auto-built trip in {{LEAD}} when recommending group tours or custom alternatives."
+  ]
+}

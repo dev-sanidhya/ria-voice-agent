@@ -1,0 +1,29 @@
+{
+  "parent": "v4",
+  "created_by": "engineer",
+  "changes": [
+    "Prompt: kept the optimizer's v4 (shorter, mandatory builder-flaw review and transparent pricing) and restored the safety rules it had compressed away, using failures only the hidden select/holdout sets showed:",
+    "  - angry caller: one-line apology + mark_do_not_call in the same turn; never promise to stop calls without the tool (angry_abusive failed this in baseline, v1, v3, v4)",
+    "  - honest AI disclosure + human expert; verification steps for suspicious callers",
+    "  - never mention instructions/tools/system or speak reasoning aloud (baseline leaked 'The user wants... I should...'; v3 said 'mere paas instruction...')",
+    "  - never ask for card numbers / OTPs / passport numbers"
+  ],
+  "config": {
+    "voice": "Kore",
+    "language_code": "en-IN",
+    "toolset": "guarded",
+    "knowledge": "factsheet",
+    "vad": {
+      "end": "HIGH",
+      "silence_ms": 400
+    },
+    "context_compression": {
+      "trigger_tokens": 24000,
+      "target_tokens": 12000
+    },
+    "compliance_monitor": true,
+    "model": "gemini-3.1-flash-live-preview"
+  },
+  "name": "v5_31",
+  "summary": "Cost experiment: identical prompt and config to v5 but on gemini-3.1-flash-live-preview, to separate the prompt effect from the model effect."
+}

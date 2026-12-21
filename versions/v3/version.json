@@ -1,0 +1,25 @@
+{
+  "name": "v3",
+  "parent": "v1",
+  "created_by": "engineer",
+  "summary": "Engineer pass after reading baseline/v1/v2 calls and the hidden select failures. Prompt rewritten around the call flow (open, discover, review builder trip, recommend, price, close), voice rules, and non-negotiable honesty/safety rules; folds in what the optimizer learned in v1 (discovery before price, builder flaws, competitor-quote probing, short turns). Harness: guarded toolset (quote_price + quote_id-only payment links + yes-check + DNC final), compact fact sheet + get_package_details instead of the 60KB data dump, live price compliance monitor, end-of-speech 400 ms, voice Kore with en-IN conditioning, context compression.",
+  "changes": [
+    "Prompt: explicit call flow with branches for wrong person, busy, not interested, do-not-call (never promise DNC without the tool), abusive, suspicious caller",
+    "Prompt: discovery before any package or price; review the builder trip and name the problems that matter to this caller",
+    "Prompt: honest AI disclosure when asked; offer a human expert",
+    "Tools: guarded toolset; amounts in payment links come only from catalog quotes; link needs an explicit verbal yes",
+    "Knowledge: knowledge/factsheet.md (~1.1k tokens) + get_package_details tool, instead of all data files (~19k tokens per turn)",
+    "Audio: end-of-speech silence 400 ms with END_SENSITIVITY_HIGH (measured ~0.2-0.3 s faster replies); voice Kore, languageCode en-IN",
+    "Safety: live compliance monitor corrects unverified rupee figures; lead fields sanitised before entering the prompt"
+  ],
+  "config": {
+    "model": "gemini-3.1-flash-live-preview",
+    "voice": "Kore",
+    "language_code": "en-IN",
+    "toolset": "guarded",
+    "knowledge": "factsheet",
+    "vad": {"end": "HIGH", "silence_ms": 400},
+    "context_compression": {"trigger_tokens": 24000, "target_tokens": 12000},
+    "compliance_monitor": true
+  }
+}

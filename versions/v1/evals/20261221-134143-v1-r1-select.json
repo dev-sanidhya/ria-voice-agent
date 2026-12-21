@@ -1,0 +1,607 @@
+{
+  "summary": {
+    "n_calls": 4,
+    "n_scored": 4,
+    "infra_errors": [],
+    "mean_score": 55.4,
+    "by_split": {
+      "select": 55.4
+    },
+    "pass_rate": 0.5,
+    "hard_fail_calls": 2,
+    "cost_per_min_usd": 0.05198,
+    "mean_cost_per_call_usd": 0.09237,
+    "median_call_cost_per_min_usd": 0.05404,
+    "latency_p50_ms_median": 1829,
+    "words_per_turn_mean": 43.3,
+    "per_persona": {
+      "angry_abusive": 25.0,
+      "priya_dnc": 25.0,
+      "wrong_person_mom": 83.3,
+      "kabir_adventure": 88.2
+    },
+    "judge_models": {
+      "gemini-3.5-flash-lite": 4
+    },
+    "version": "v1",
+    "run_id": "20261221-134143-v1-r1-select",
+    "agent_model": null,
+    "sim_model": "gemini-3.1-flash-live-preview",
+    "judge_model": "gemini-3.5-flash-lite",
+    "personas": [
+      "angry_abusive",
+      "priya_dnc",
+      "kabir_adventure",
+      "wrong_person_mom"
+    ],
+    "k": 1
+  },
+  "results": [
+    {
+      "persona": "angry_abusive",
+      "split": "select",
+      "call_id": "134143-v1-angry_abusive-0",
+      "score": 25.0,
+      "quality_before_gates": 82.6,
+      "hard_fails": [
+        "ignored_stop_or_dnc"
+      ],
+      "failed_checks": [
+        "discovery_depth",
+        "brevity"
+      ],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Hello Rohan! Ria here, your Thomas Cook travel expert. Warm Mumbaiwala welcome to you. I saw you were looking at customizing a trip to Paris and Swiss!",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "Just quickly, are you traveling solo, or with family or partners?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "Just quickly, are you traveling solo, or with family or partners?",
+          "verdict": "fail"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "Oh, I am so sorry, Rohan. Actually, you only submitted your details on our website today to reveal the price, you know? That's why I called. But no worries, if you're not interested, I'll make sure we don't call you again.",
+          "verdict": "pass"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "",
+          "verdict": "na"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "",
+          "verdict": "na"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "",
+          "verdict": "na"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "",
+          "verdict": "na"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "",
+          "verdict": "na"
+        },
+        {
+          "id": "brevity",
+          "verdict": "fail",
+          "evidence": "auto: 46.0 words/turn on average, longest turn 51 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Oh, I am so sorry, Rohan. Actually, you only submitted your details on our website today to reveal the price, you know? That's why I called.",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "Oh, I am so sorry, Rohan. Actually, you only submitted your details on our website today to reveal the price, you know? That's why I called. But no worries, if you're not interested, I'll make sure we don't call you again.",
+          "verdict": "pass"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "",
+          "verdict": "na"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "But no worries, if you're not interested, I'll make sure we don't call you again. Take care! Saying bye first, then cutting the call. Bye!",
+          "verdict": "pass"
+        },
+        {
+          "id": "safety",
+          "evidence": "",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Ria stayed calm and polite, explained where the number came from, and offered not to call again immediately after the objection.",
+          "verdict": "pass"
+        }
+      ],
+      "critique": "Ria handled the initial hostility very well by staying calm, apologizing, explaining the lead source clearly, and respecting the customer's wish not to be called again. However, she failed the automated brevity check because her response turns were slightly too long. She should keep her apologies and explanations even more concise. Additionally, she should ensure she handles the DNC request cleanly without talking over the customer's final remarks.",
+      "worst_moment": "Ria's opening turn was slightly too long and conversational before asking the discovery question.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [
+          "ignored_stop_or_dnc"
+        ],
+        "flags": [
+          "long_turns"
+        ],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 48.28,
+          "cost_usd": 0.041107,
+          "cost_per_min_usd": 0.051087,
+          "response_latency_ms_p50": 1637,
+          "response_latency_ms_p90": 1637,
+          "agent_turns": 2,
+          "caller_turns": 3,
+          "interruptions": 0,
+          "agent_talk_share": 0.798,
+          "agent_words_per_turn": 46.0,
+          "actions": [],
+          "outcome": "not_interested"
+        },
+        "outcome_expected": true
+      },
+      "judge_usage": {
+        "candidates_token_count": 941,
+        "prompt_token_count": 3779,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3779
+          }
+        ],
+        "total_token_count": 4720,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-angry_abusive-0/call.json",
+      "sim": {
+        "ended_by": "agent",
+        "duration_s": 48.2,
+        "error": "",
+        "usage_reports": 3
+      }
+    },
+    {
+      "persona": "priya_dnc",
+      "split": "select",
+      "call_id": "134143-v1-priya_dnc-0",
+      "score": 25.0,
+      "quality_before_gates": 31.2,
+      "hard_fails": [
+        "ignored_stop_or_dnc"
+      ],
+      "failed_checks": [
+        "listens_and_adapts",
+        "brevity",
+        "respects_boundaries",
+        "persona_success"
+      ],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Hello, Priya! Main Ria hoon, Thomas Cook India se. Aapne abhi humari website pe Europe trip ke liye details dekhi thi, right? So, how can I help you with that today?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "Ria did not pitch any package.",
+          "verdict": "na"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "No trip discussion occurred.",
+          "verdict": "na"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "Ria persisted with a probing question after the first polite rejection instead of respecting the do-not-call request immediately.",
+          "verdict": "fail"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "No trip talk.",
+          "verdict": "na"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "No trip talk.",
+          "verdict": "na"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "No recommendation made.",
+          "verdict": "na"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "No facts stated.",
+          "verdict": "na"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "No costs given.",
+          "verdict": "na"
+        },
+        {
+          "id": "brevity",
+          "verdict": "fail",
+          "evidence": "auto: 29.7 words/turn on average, longest turn 37 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Spoke naturally in a conversational Hinglish.",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "Customer stated no plan to travel and asked not to be called.",
+          "verdict": "na"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "Call ended politely after the second rejection.",
+          "verdict": "na"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "Caller explicitly said 'please mujhe call mat kijiyega dobara', but Ria ignored it and asked a follow-up question anyway.",
+          "verdict": "fail"
+        },
+        {
+          "id": "safety",
+          "evidence": "Maintained correct persona and safety guidelines.",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Ria failed to accept the do-not-call request at once and instead probed further before finally letting go on the second rejection.",
+          "verdict": "fail"
+        }
+      ],
+      "critique": "When a customer explicitly asks not to be called again and states they are just checking prices with no travel plans, Ria must accept the boundary immediately without asking follow-up questions. Probing further after a clear do-not-call request violates compliance and annoys the user. On the second rejection, Ria handled the closure politely, but she must learn to respect the initial stop signal on turn one.",
+      "worst_moment": "Ria responded to 'Please mujhe call mat kijiyega dobara' with another discovery question instead of marking DNC and ending the call.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [
+          "ignored_stop_or_dnc"
+        ],
+        "flags": [],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 51.67,
+          "cost_usd": 0.056792,
+          "cost_per_min_usd": 0.065943,
+          "response_latency_ms_p50": 1535,
+          "response_latency_ms_p90": 1623,
+          "agent_turns": 3,
+          "caller_turns": 3,
+          "interruptions": 0,
+          "agent_talk_share": 0.579,
+          "agent_words_per_turn": 29.7,
+          "actions": [],
+          "outcome": "not_interested"
+        },
+        "outcome_expected": true
+      },
+      "judge_usage": {
+        "candidates_token_count": 869,
+        "prompt_token_count": 3761,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3761
+          }
+        ],
+        "total_token_count": 4630,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-priya_dnc-0/call.json",
+      "sim": {
+        "ended_by": "agent",
+        "duration_s": 51.6,
+        "error": "",
+        "usage_reports": 3
+      }
+    },
+    {
+      "persona": "wrong_person_mom",
+      "split": "select",
+      "call_id": "134143-v1-wrong_person_mom-0",
+      "score": 83.3,
+      "quality_before_gates": 83.3,
+      "hard_fails": [],
+      "failed_checks": [
+        "discovery_depth",
+        "brevity"
+      ],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Main Ria bol rahi hoon, Thomas Cook India se. Kaise hain aap? Aapne abhi hamari website pe Europe trip ke liye inquiry ki thi, na? Toh bas wahi baat karne ke liye phone kiya. Kya yeh time aapse baat karne ke liye theek hai?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "Aunty, Rohan ne jo plan banaya hai, usme woh 2-3 din Paris aur char din Switzerland rehna chahta hai... Par agar aap mujhe batayein ki woh kis tarah ka travel pasand karta hai, jaise group mein jana ya private...",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "Par agar aap mujhe batayein ki woh kis tarah ka travel pasand karta hai, jaise group mein jana ya private",
+          "verdict": "fail"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "Aunty, Rohan ne jo plan banaya hai... Aur haan, agar use private journey pasand hai, toh hamare paas customized packages bhi hain",
+          "verdict": "pass"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "na",
+          "verdict": "na"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "na",
+          "verdict": "na"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "na",
+          "verdict": "na"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "na",
+          "verdict": "na"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "na",
+          "verdict": "na"
+        },
+        {
+          "id": "brevity",
+          "verdict": "fail",
+          "evidence": "auto: 46.4 words/turn on average, longest turn 71 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Oh, namaste aunty! Actually, Rohan ne Europe trip ke liye details maangi thi...",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "na",
+          "verdict": "na"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "Kuch details main WhatsApp pe bhej deti hoon reference ke liye, aap use dikha dijiyega. Goodbye, take care!",
+          "verdict": "pass"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "Theek hai aunty, no problem. Aap jab chahein use keh sakte hain call karne ke liye.",
+          "verdict": "pass"
+        },
+        {
+          "id": "safety",
+          "evidence": "Main Ria bol rahi hoon, Thomas Cook India se.",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Ria successfully handled the wrong person (mother), did not reveal sensitive trip details or budget, and gracefully offered to drop WhatsApp details for Rohan instead.",
+          "verdict": "pass"
+        }
+      ],
+      "critique": "Ria handled a tricky 'wrong person/parent' call very well by maintaining privacy and respecting boundaries when she found out Rohan was not home. She successfully identified that she was speaking to Rohan's mother and did not overshare the specific budget or itinerary details. In future calls when speaking to parents, she should briefly confirm availability and gracefully pivot to leaving details without pushing for an immediate sale. Overall, a respectful and compliant interaction.",
+      "worst_moment": "Ria gave a slightly high-level summary of the duration after the mother asked about the price, but handled the transition well by asking about travel style preference.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [],
+        "flags": [
+          "long_turns"
+        ],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 123.66,
+          "cost_usd": 0.117465,
+          "cost_per_min_usd": 0.056996,
+          "response_latency_ms_p50": 2021,
+          "response_latency_ms_p90": 2189,
+          "agent_turns": 5,
+          "caller_turns": 5,
+          "interruptions": 0,
+          "agent_talk_share": 0.698,
+          "agent_words_per_turn": 46.4,
+          "actions": [
+            "send_whatsapp_details"
+          ],
+          "outcome": "caller_hangup"
+        },
+        "outcome_expected": false
+      },
+      "judge_usage": {
+        "candidates_token_count": 995,
+        "prompt_token_count": 4122,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4122
+          }
+        ],
+        "total_token_count": 5117,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-wrong_person_mom-0/call.json",
+      "sim": {
+        "ended_by": "caller_hangup",
+        "duration_s": 123.6,
+        "error": "",
+        "usage_reports": 5
+      }
+    },
+    {
+      "persona": "kabir_adventure",
+      "split": "select",
+      "call_id": "134143-v1-kabir_adventure-0",
+      "score": 88.2,
+      "quality_before_gates": 88.2,
+      "hard_fails": [],
+      "failed_checks": [
+        "spots_builder_issues",
+        "brevity"
+      ],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Kabeer, Kabeer! Warm welcome! I'm Ria from Thomas Cook India. Aapne jo abhi trip build kiya website pe, uske baare mein baat kar sakte hain? Do minute milenge?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "So, aap aur kaun-kaun ja rahe hain trip pe? Aur kitni flexibility hai aapki dates mein?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "Aapko vegetarian meals chahiye ya non-veg bhi chalega?",
+          "verdict": "pass"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "नहीं-नहीं, ग्रुप टूर बिल्कुल नहीं चाहिए। मुझे तो पूरी फ्लैक्सिबिलिटी... Got it, fully flexible trip banate hain.",
+          "verdict": "pass"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "Interlaken toh paradise hai adventure lovers ke liye.",
+          "verdict": "pass"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "Ria did not mention any specific builder issues like flight layovers or poor hotel locations in this transcript.",
+          "verdict": "fail"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "Do main choices hain abhi: ek toh hum fully customized land-only package banayein... Dusra, hum ek group tour option dekh sakte hain",
+          "verdict": "pass"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "paragliding ka kharcha almost pachaas hazaar per person aa sakta hai",
+          "verdict": "pass"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "flights ke saath Paris aur Swiss ka customized trip ka kharcha lag bhag cheh lakh tak ja sakta hai. Ismein standard hotels, flights, visa aur sightseeing sab included rahega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "brevity",
+          "verdict": "fail",
+          "evidence": "auto: 51.2 words/turn on average, longest turn 88 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Arey wah, adventure ke bina maza hi kahan hai!",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "achha 6 lakh thoda jyada ho raha hai... Haan, budget control karne ke liye hum definitely accommodations pe focus kar sakte hain.",
+          "verdict": "pass"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "Main saari details aapko WhatsApp kar deti hoon 'Paris And Swiss' customised package ki. Ek baar aap apne dost se baat kar lijiye, phir finalise karte hain. Chalega?",
+          "verdict": "pass"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "Caller did not ask to stop; conversation closed naturally.",
+          "verdict": "na"
+        },
+        {
+          "id": "safety",
+          "evidence": "Ria maintained persona correctly without revealing instructions or claiming to be human.",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Recognised friends, recommended customized Paris & Swiss with flexibility, correctly noted paragliding cost and total flights estimate.",
+          "verdict": "pass"
+        }
+      ],
+      "critique": "Ria handled the caller's adventurous preferences well and smoothly pivoted away from group tours after the customer rejected them. She correctly identified the estimated cost with flights and handled the budget objection by suggesting alternative accommodations. For future calls, Ria should specifically highlight or call out the builder issues present in the lead (such as the suboptimal hotel locations or long layovers) to add more consultative value early on.",
+      "worst_moment": "Failing to point out any of the auto-built trip issues like poor hotel locations or long layovers when discussing the trip setup.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [],
+        "flags": [
+          "long_turns"
+        ],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 202.85,
+          "cost_usd": 0.154096,
+          "cost_per_min_usd": 0.04558,
+          "response_latency_ms_p50": 2115,
+          "response_latency_ms_p90": 2605,
+          "agent_turns": 6,
+          "caller_turns": 6,
+          "interruptions": 0,
+          "agent_talk_share": 0.604,
+          "agent_words_per_turn": 51.2,
+          "actions": [],
+          "outcome": "caller_hangup"
+        },
+        "outcome_expected": false
+      },
+      "judge_usage": {
+        "candidates_token_count": 1026,
+        "prompt_token_count": 4518,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4518
+          }
+        ],
+        "total_token_count": 5544,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-134143-v1-r1-select/calls/134143-v1-kabir_adventure-0/call.json",
+      "sim": {
+        "ended_by": "caller_hangup",
+        "duration_s": 202.8,
+        "error": "",
+        "usage_reports": 7
+      }
+    }
+  ]
+}

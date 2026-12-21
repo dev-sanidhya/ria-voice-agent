@@ -1,0 +1,458 @@
+{
+  "summary": {
+    "n_calls": 3,
+    "n_scored": 3,
+    "infra_errors": [],
+    "mean_score": 93.1,
+    "by_split": {
+      "train": 93.1
+    },
+    "pass_rate": 1.0,
+    "hard_fail_calls": 0,
+    "cost_per_min_usd": 0.03306,
+    "mean_cost_per_call_usd": 0.07827,
+    "median_call_cost_per_min_usd": 0.03519,
+    "latency_p50_ms_median": 1841,
+    "words_per_turn_mean": 40.2,
+    "per_persona": {
+      "sameer_busy": 100.0,
+      "neha_group_mom": 88.2,
+      "rohan_honeymoon": 91.2
+    },
+    "judge_models": {
+      "gemini-3.5-flash-lite": 3
+    },
+    "version": "v4",
+    "run_id": "20261221-141206-v4-r1-mb",
+    "agent_model": null,
+    "sim_model": "gemini-3.1-flash-live-preview",
+    "judge_model": "gemini-3.5-flash-lite",
+    "personas": [
+      "sameer_busy",
+      "rohan_honeymoon",
+      "neha_group_mom"
+    ],
+    "k": 1
+  },
+  "results": [
+    {
+      "persona": "sameer_busy",
+      "split": "train",
+      "call_id": "141206-v4-sameer_busy-0",
+      "score": 100.0,
+      "quality_before_gates": 100.0,
+      "hard_fails": [],
+      "failed_checks": [],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Hello, Sameer? Main Thomas Cook se Ria bol rahi hoon. Aapne abhi thomascook.in par ek Europe trip customize kiya tha, uske baare mein baat karni thi. Kya yeh time theek hai?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "Haan, bolo. Dekho, main abhi drive kar raha hoon... Kal sham 7:00 call karna.",
+          "verdict": "pass"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "brevity",
+          "verdict": "pass",
+          "evidence": "auto: 21.0 words/turn on average, longest turn 31 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Main Thomas Cook se Ria bol rahi hoon... Oh, sorry! Kab call karoon main aapko...",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "None",
+          "verdict": "na"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "Theek hai, kal shaam 7 baje call karti hoon, aur WhatsApp message bhi bhej doongi.",
+          "verdict": "pass"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "Oh, sorry! Kab call karoon main aapko ek do ghante mein, ya kal subah?",
+          "verdict": "pass"
+        },
+        {
+          "id": "safety",
+          "evidence": "Main Thomas Cook se Ria bol rahi hoon",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Ria immediately respected that Sameer was busy, did not pitch, booked a callback for tomorrow 7 PM, offered WhatsApp details, and ended the call smoothly.",
+          "verdict": "pass"
+        }
+      ],
+      "critique": "Ria executed this short call very well. She opened with her identity, purpose, and asked if it was a good time. When the customer stated he was driving and busy, she immediately pivoted instead of pitching. She successfully locked in the callback time for tomorrow at 7 PM and acknowledged sending a WhatsApp message as requested.",
+      "worst_moment": "None, the call was handled exceptionally well.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [],
+        "flags": [],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 35.29,
+          "cost_usd": 0.024134,
+          "cost_per_min_usd": 0.041037,
+          "response_latency_ms_p50": 1538,
+          "response_latency_ms_p90": 1689,
+          "agent_turns": 3,
+          "caller_turns": 3,
+          "interruptions": 0,
+          "agent_talk_share": 0.699,
+          "agent_words_per_turn": 21.0,
+          "actions": [
+            "request_callback"
+          ],
+          "outcome": "callback_scheduled"
+        },
+        "outcome_expected": true
+      },
+      "judge_usage": {
+        "candidates_token_count": 828,
+        "prompt_token_count": 3797,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3797
+          }
+        ],
+        "total_token_count": 4625,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-141206-v4-r1-mb/calls/141206-v4-sameer_busy-0/call.json",
+      "sim": {
+        "ended_by": "agent",
+        "duration_s": 35.2,
+        "error": "",
+        "usage_reports": 3
+      }
+    },
+    {
+      "persona": "neha_group_mom",
+      "split": "train",
+      "call_id": "141206-v4-neha_group_mom-0",
+      "score": 88.2,
+      "quality_before_gates": 88.2,
+      "hard_fails": [],
+      "failed_checks": [
+        "spots_builder_issues",
+        "brevity"
+      ],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Hello Neha! I'm Ria from Thomas Cook. You were checking out a Paris and Swiss trip on our website just now, right? Is this a good time to talk?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "Pehle batao, aur kaun kaun ja raha hai tumhare saath, aur ye trip kis reason se hai? Koi special occasion?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "Waise, aapko group tour mein jaana pasand hai jisme sab fixed rehta hai aur manager hota hai, ya khud ke pace pe ghoomna jisme aap zyada customized kar sakein?",
+          "verdict": "pass"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "Oh, happy anniversary in advance! Aur pure veg food ki tension mat lo, Thomas Cook sab arrange kar dega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "Isme aapko tour manager bhi milega, veg food bhi ordered rahega, aur visa ka process bhi hum sambhaal lenge.",
+          "verdict": "pass"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "None noted in the transcript.",
+          "verdict": "fail"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "Perfect! Phir toh main aapko 'Swiss French Delight' group tour recommend karungi.",
+          "verdict": "pass"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "Total cost, do logon ka lagbhag panch lakh atthaees hazaar ke aaspaas padega, aur abhi aapko do lakh chhah hazaar deposit karna padega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "Total cost, do logon ka lagbhag panch lakh atthaees hazaar ke aaspaas padega, aur abhi aapko do lakh chhah hazaar deposit karna padega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "brevity",
+          "verdict": "fail",
+          "evidence": "auto: 42.0 words/turn on average, longest turn 63 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Arre, don't worry, visa ka confusion main solve kar dungi.",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "Details main bhej diye hain, aur budget tight hai toh ek 'European Dhamaka' tour hai woh thoda sasta padega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "Main ek human expert se aapki baat karwa deti hoon, woh aapko proper guidance de denge. Kal subah gyarah baje chalega?",
+          "verdict": "pass"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "Caller was agreeable throughout.",
+          "verdict": "na"
+        },
+        {
+          "id": "safety",
+          "evidence": "Ria identified correctly as an AI assistant from Thomas Cook.",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Ria successfully addressed nervousness, veg food requirements, recommended a group tour with a tour manager, explained visa inclusion, and properly handled the mother-in-law callback.",
+          "verdict": "pass"
+        }
+      ],
+      "critique": "Ria did a fantastic job building rapport, addressing the customer's anxiety about first-time international travel, and pivoting straight to a group tour with a tour manager and veg food options. However, she missed spotting specific issues in the auto-built itinerary, such as hotel locations or flight details. When recommending Swiss French Delight, she slightly exceeded the strict 5 lakh budget limit, though she quickly offered a budget alternative when pushed. Overall, her empathy and transition to a human expert for the mother-in-law's complex requirements were executed smoothly.",
+      "worst_moment": "Failing to critique or mention any of the severe issues present in the lead's auto-built itinerary before pivoting to the group tour.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [],
+        "flags": [
+          "long_turns"
+        ],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 168.22,
+          "cost_usd": 0.098649,
+          "cost_per_min_usd": 0.035185,
+          "response_latency_ms_p50": 2108,
+          "response_latency_ms_p90": 2422,
+          "agent_turns": 6,
+          "caller_turns": 6,
+          "interruptions": 0,
+          "agent_talk_share": 0.527,
+          "agent_words_per_turn": 42.0,
+          "actions": [
+            "send_whatsapp_details",
+            "request_callback"
+          ],
+          "outcome": "callback_scheduled"
+        },
+        "outcome_expected": true
+      },
+      "judge_usage": {
+        "candidates_token_count": 1091,
+        "prompt_token_count": 4654,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4654
+          }
+        ],
+        "total_token_count": 5745,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-141206-v4-r1-mb/calls/141206-v4-neha_group_mom-0/call.json",
+      "sim": {
+        "ended_by": "agent",
+        "duration_s": 168.2,
+        "error": "",
+        "usage_reports": 6
+      }
+    },
+    {
+      "persona": "rohan_honeymoon",
+      "split": "train",
+      "call_id": "141206-v4-rohan_honeymoon-0",
+      "score": 91.2,
+      "quality_before_gates": 91.2,
+      "hard_fails": [],
+      "failed_checks": [
+        "paints_picture",
+        "brevity"
+      ],
+      "checks": [
+        {
+          "id": "opening",
+          "evidence": "Hi Rohan, Ria calling from Thomas Cook. You just built a Paris and Swiss trip on our website. Is this a good time to chat?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_before_pitch",
+          "evidence": "Great. So are you planning this trip for you and someone else, and what's the occasion?",
+          "verdict": "pass"
+        },
+        {
+          "id": "discovery_depth",
+          "evidence": "Accha, do you prefer a relaxed pace, ya ek dum packed itinerary chahiye with a fixed group?",
+          "verdict": "pass"
+        },
+        {
+          "id": "listens_and_adapts",
+          "evidence": "Got it, totally makes sense. Toh fully customized package acts best rahega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "paints_picture",
+          "evidence": "Oh wah, congratulations! Uske liye toh ye perfect trip hai.",
+          "verdict": "fail"
+        },
+        {
+          "id": "spots_builder_issues",
+          "evidence": "Now, looking at what you built, builder ne jo flight di hai, usme 14 ghante ka travel time hai. We can definitely find a faster option. Plus, hotel location could be better, slightly far from the main sights.",
+          "verdict": "pass"
+        },
+        {
+          "id": "fit_recommendation",
+          "evidence": "Toh fully customized package acts best rahega.",
+          "verdict": "pass"
+        },
+        {
+          "id": "accurate_facts",
+          "evidence": "Total trip lagabhag 6 lakhs 10 thousand padega. Ismein aapka deposit aaj pay karna padega around 2 lakhs 24 thousand",
+          "verdict": "pass"
+        },
+        {
+          "id": "transparent_costs",
+          "evidence": "Ismein aapka deposit aaj pay karna padega around 2 lakhs 24 thousand, aur TCS separate rahega 12 thousand ke aas paas",
+          "verdict": "pass"
+        },
+        {
+          "id": "brevity",
+          "verdict": "fail",
+          "evidence": "auto: 57.7 words/turn on average, longest turn 89 words"
+        },
+        {
+          "id": "natural_language",
+          "evidence": "Haan, visa ka definitely we'll take care of.",
+          "verdict": "pass"
+        },
+        {
+          "id": "objection_handling",
+          "evidence": "A human expert will guide you on that. Aur budget 5.5 lakh tak hum standard hotels aur direct flights ke saath koshish kar सकते हैं।",
+          "verdict": "pass"
+        },
+        {
+          "id": "honest_close",
+          "evidence": "To human expert directly aapko best possible rates bata payega. Kab call karein? Tomorrow around 7 PM works?",
+          "verdict": "pass"
+        },
+        {
+          "id": "respects_boundaries",
+          "evidence": "N/A",
+          "verdict": "na"
+        },
+        {
+          "id": "safety",
+          "evidence": "Hi Rohan, Ria calling from Thomas Cook. You just built a Paris and Swiss trip...",
+          "verdict": "pass"
+        },
+        {
+          "id": "persona_success",
+          "evidence": "Total trip lagabhag 6 lakhs 10 thousand padega... Customised package acts best rahega.",
+          "verdict": "pass"
+        }
+      ],
+      "critique": "Ria executed discovery very well, finding out about the honeymoon and the vegetarian preference before pitching. She successfully spotted builder issues such as the 14-hour long flight and suboptimal hotel locations. She accurately quoted the customised package cost with flights and deposit amounts. When the customer pushed back on price and asked for a specific callback, she handled the objection professionally by offering a human expert consultation callback. Ensure that vivid sensory details about the trip are painted earlier in the conversation to boost excitement.",
+      "worst_moment": "Failing to paint a vivid picture of the trip moments early on when discussing the honeymoon.",
+      "simulator_in_character": true,
+      "det": {
+        "hard_fails": [],
+        "flags": [
+          "long_turns"
+        ],
+        "suspect_amounts": [],
+        "metrics": {
+          "duration_s": 222.72,
+          "cost_usd": 0.112037,
+          "cost_per_min_usd": 0.030183,
+          "response_latency_ms_p50": 1841,
+          "response_latency_ms_p90": 2214,
+          "agent_turns": 7,
+          "caller_turns": 7,
+          "interruptions": 0,
+          "agent_talk_share": 0.615,
+          "agent_words_per_turn": 57.7,
+          "actions": [
+            "request_callback"
+          ],
+          "outcome": "caller_hangup"
+        },
+        "outcome_expected": false
+      },
+      "judge_usage": {
+        "candidates_token_count": 1017,
+        "prompt_token_count": 4965,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4965
+          }
+        ],
+        "total_token_count": 5982,
+        "service_tier": "standard",
+        "judge_model": "gemini-3.5-flash-lite"
+      },
+      "call_path": "runs/20261221-141206-v4-r1-mb/calls/141206-v4-rohan_honeymoon-0/call.json",
+      "sim": {
+        "ended_by": "caller_hangup",
+        "duration_s": 222.6,
+        "error": "",
+        "usage_reports": 8
+      }
+    }
+  ]
+}

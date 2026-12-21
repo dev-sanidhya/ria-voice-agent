@@ -1,0 +1,36 @@
+{
+  "name": "v4",
+  "parent": "v3",
+  "created_by": "optimizer",
+  "optimizer_model": "gemini-3.5-flash",
+  "created_at": "2026-12-21 14:12",
+  "config": {
+    "model": "gemini-3.1-flash-live-preview",
+    "voice": "Kore",
+    "language_code": "en-IN",
+    "toolset": "guarded",
+    "knowledge": "factsheet",
+    "vad": {
+      "end": "HIGH",
+      "silence_ms": 400
+    },
+    "context_compression": {
+      "trigger_tokens": 24000,
+      "target_tokens": 12000
+    },
+    "compliance_monitor": true
+  },
+  "changes": [
+    "Made Step 3 (Spot Builder Flaws) mandatory: Ria must inspect {{LEAD}} and explicitly call out at least 1-2 specific flaws in the auto-built trip (layover duration, hotel location, missing inclusions) before making recommendations.",
+    "Refined busy/driving handling: when caller indicates they are busy/driving, Ria must ask at most one simple callback question or immediately say goodbye and trigger `request_callback` / `end_call` if caller shows annoyance.",
+    "Enforced mandatory tool ordering for pricing: Ria must execute `quote_price` before stating totals, and must break down total INR, deposit payable now, and 2% TCS across turns.",
+    "Strictly enforced turn brevity (1-2 short sentences, max 25 words per turn).",
+    "(harness) placeholder repair: 1 extra {{LEAD}} turned into references"
+  ],
+  "diagnosis": [
+    "Ria failed to inspect and point out specific flaws (e.g., long layovers, poor hotel location/ratings, missing transfers) in the auto-built itinerary from {{LEAD}} before pitching options.",
+    "When callers indicated they were busy or driving, Ria dragged out the turn asking multiple questions rather than immediately capturing a quick callback time and wrapping up cleanly.",
+    "Ria quoted total prices without calling `quote_price` first, and omitted required cost transparency details such as deposit payable today, total trip amount, and 2% refundable TCS.",
+    "Turns exceeded speech limits (50-65 words per turn), creating long AI monologues unsuited for a real-time voice call."
+  ]
+}
