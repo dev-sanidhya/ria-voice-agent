@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+# live call logs from run_agent.sh / the console (local testing)
+calls/
+# evaluation runs: keep the JSON logs, judge results and summaries as evidence; the audio is too big for git
+# (recordings/ holds a curated set with audio)
+runs/**/*.wav
