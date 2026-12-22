@@ -14,7 +14,7 @@ calls/<id>/audio.wav + call.json with unchanged usage reports). 48 h window, ~6 
 - Headline: held-out quality 45/48 -> 100/86, hard-fail calls 4/14 -> 0/11, $/min 0.0544 -> 0.0345 (-37%),
   latency p50 1.85 s -> 1.19 s.
 - 22 Dec: committed as dev-sanidhya on main in 10 small commits (no remote yet). Chat exported via the app's Export
-  to ~/Downloads/session-export-1797884089207.zip. Next: create the GitHub repo (private, share access) or zip it.
+  to ~/Downloads/session-export-1797884089207.zip. Pushed to private repo github.com/dev-sanidhya/ria-voice-agent (main). Next: share access with the recruiter or send a zip.
 
 ## Architecture
 - ria/: raw-WebSocket Gemini Live client; Call bridge (barge-in -> clear, line-aligned recorder, opening cue, silence
