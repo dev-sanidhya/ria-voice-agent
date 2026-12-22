@@ -1,8 +1,8 @@
 # NOTES
 
 All numbers below come from the call logs in this repo: simulated real-audio calls, scored by the judge described
-below, with cost from Gemini's own usage reports. Time spent: about 6.5 hours of building plus about 3 hours of
-calls running in the background. See the end of this file.
+below, with cost from Gemini's own usage reports. Time spent: about 5 hours of building, plus my own testing and
+review. See the end of this file.
 
 ## How it works, and why it's built this way
 
@@ -302,6 +302,10 @@ about 4 minutes. The aggressive compression I considered would drop the early di
 
 ## Time spent
 
-About 6.5 hours of hands-on building and debugging, spread over one long session. About 3 more hours were simulated
-calls running in the background (calls are real-time), and some of it went to waiting out free-tier limits. The
-full AI chat export of this session is included unedited.
+About 5 hours of building, measured from the AI session timestamps:
+
+- 21 Dec: about 0.9 h reading the assignment and planning, then about 3.2 h building, evaluating and writing the docs.
+- 22 Dec: about 1 h on the edge-case and bug hunt, plus about 0.1 h for the commit and the repo.
+
+The simulated calls ran inside these windows (they run in real time), so they add no time on top. On top of this
+came my own time testing in the console and reviewing. The full AI chat export is included unedited.
